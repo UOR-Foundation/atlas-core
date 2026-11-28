@@ -99,3 +99,9 @@ Feature: app
     Given the model in app/src/CodeRules.lex.tex
     When prism-code check has Lean's kernel prove its 7 theorems
     Then the verdict on the code hypothesis is fixed before the run
+
+  @ATL-16 @build
+  Scenario: A first set of exact integer operations: rounding a shift is within half a step with ties to even, the integer square root is exact, and hard selection among cells commutes with all four generators
+    Given the model in app/src/ExactOps.lex.tex
+    When prism-code check has Lean's kernel prove its 6 theorems
+    Then the integer engine has a proved reference for its first operations

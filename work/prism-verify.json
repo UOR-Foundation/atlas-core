@@ -2,17 +2,17 @@
   "schema": "prism/report/1",
   "ok": true,
   "command": "verify",
-  "durationMs": 141472,
+  "durationMs": 153837,
   "summary": {
-    "modulesChecked": 15,
+    "modulesChecked": 16,
     "lexiconEntriesBound": 20,
-    "theoremsDeclared": 104,
-    "theoremsVerified": 104,
+    "theoremsDeclared": 110,
+    "theoremsVerified": 110,
     "contractViolations": 0,
     "contractRoot": ".",
     "spec": "template/2",
-    "idsRegistered": 16,
-    "scenarios": 16,
+    "idsRegistered": 17,
+    "scenarios": 17,
     "authorities": 0,
     "claims": 0,
     "designViolations": 0,
@@ -420,6 +420,36 @@
           "axioms": []
         },
         {
+          "name": "PrismAtlasClaim.ExactOps.hard_selection_commutes_with_the_context_rotation",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.ExactOps.hard_selection_commutes_with_the_first_involution",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.ExactOps.hard_selection_commutes_with_the_scope_rotation",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.ExactOps.hard_selection_commutes_with_the_second_involution",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.ExactOps.rounding_a_shift_is_within_half_a_step_and_ties_go_to_even",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.ExactOps.the_integer_square_root_is_exact_below_1024",
+          "status": "proved",
+          "axioms": []
+        },
+        {
           "name": "PrismAtlasClaim.Limits.one_belt_cell_holds_fewer_than_14_bits",
           "status": "proved",
           "axioms": []
@@ -620,7 +650,7 @@
           ]
         }
       ],
-      "semantic_id": "614108a7b6b694572720fc9f8b3688fdfe9e701354c0a0fa24f1be2982193a05",
+      "semantic_id": "65e5611d7c4c75fd2f64886f5062236da1e1a7262da26ae784d7545d9a98c524",
       "kernel": "blake3:2f254140590074724ca1a8033080e0ae0834a018e06481ad7ccf7de9b80f175a",
       "library": "blake3:f5502e3d8e4fd563f8bd352b427883149abd5dca0e6c47002fe686a5ddeae995",
       "reason": null
@@ -628,11 +658,11 @@
     "sources": {
       "present": true,
       "matchesSnapshot": true,
-      "semantic_id": "614108a7b6b694572720fc9f8b3688fdfe9e701354c0a0fa24f1be2982193a05",
+      "semantic_id": "65e5611d7c4c75fd2f64886f5062236da1e1a7262da26ae784d7545d9a98c524",
       "lexlean": "blake3:4f302c18e02a46b0d015c57bd389a0754b301ec876aa7a637f786c4562274ecb",
       "reason": null
     },
-    "address": "blake3:fa4a77f8768364f40dab6f3375f1a46046e7034212fd358cf2257852defd899b",
+    "address": "blake3:582f6d81145a2a8586af1ec824ffd83515a8fafdaa0ea4b28af0e4497efb3107",
     "page": "authored"
   },
   "diagnostics": []

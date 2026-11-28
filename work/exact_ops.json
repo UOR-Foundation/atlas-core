@@ -1,0 +1,110 @@
+{
+ "arithmetic": "integers only",
+ "inner_product_values_among_generated_vectors_doubled": [
+  -8,
+  -4,
+  0,
+  4,
+  8
+ ],
+ "inner_product_values_among_cells_doubled": [
+  -8,
+  -4,
+  0,
+  4,
+  8
+ ],
+ "periods_of_exact_maps_found": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  12,
+  14,
+  15,
+  18,
+  20,
+  24,
+  30
+ ],
+ "least_common_multiple_of_periods": 2520,
+ "exact_position_marking": {
+  "1": {
+   "coordinates": 8,
+   "periods": [
+    30
+   ],
+   "distinct_positions": 30
+  },
+  "2": {
+   "coordinates": 16,
+   "periods": [
+    30,
+    14
+   ],
+   "distinct_positions": 210
+  },
+  "3": {
+   "coordinates": 24,
+   "periods": [
+    30,
+    14,
+    24
+   ],
+   "distinct_positions": 840
+  },
+  "4": {
+   "coordinates": 32,
+   "periods": [
+    30,
+    14,
+    24,
+    18
+   ],
+   "distinct_positions": 2520
+  },
+  "6": {
+   "coordinates": 48,
+   "periods": [
+    30,
+    14,
+    24,
+    18,
+    30,
+    30
+   ],
+   "distinct_positions": 2520
+  },
+  "8": {
+   "coordinates": 64,
+   "periods": [
+    30,
+    14,
+    24,
+    18,
+    30,
+    30,
+    30,
+    30
+   ],
+   "distinct_positions": 2520
+  }
+ },
+ "periods_inside_the_atlas_group": [
+  1,
+  2,
+  3,
+  4,
+  6,
+  8,
+  12,
+  24
+ ],
+ "frame_constant_doubled": 96
+}
