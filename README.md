@@ -74,6 +74,20 @@ Expected: 53 theorems declared, 53 proved. `npx prism-code@0.11.8 build --json` 
 
 
 
+## Cross-references
+
+One issue in each open source repository records how it fits:
+
+- https://github.com/UOR-Foundation/lexlean/issues/641
+- https://github.com/UOR-Foundation/f1/issues/8
+- https://github.com/UOR-Foundation/uor-matmul/issues/46
+- https://github.com/UOR-Foundation/uor-r4/issues/4368
+- https://github.com/Hologram-Technologies/prism-hologram-ai/issues/174
+- https://github.com/afflom/atlas-explorer/issues/1
+- https://github.com/afflom/UOR-Atlas-UTQC/issues/1
+
+`atlas-12288`, `atlas-embeddings` and `research` are archived and read-only, so they carry no note.
+
 ## Provenance
 
 Produced in an agent session (Claude Code) for the UOR Foundation, 2026-11-28. Source repositories were read, not modified. The files under `prism-init/atlas-claim/` that come from the Prism template keep the template's licences; no licence has been chosen yet for the rest.
