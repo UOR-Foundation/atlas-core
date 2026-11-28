@@ -1,0 +1,44 @@
+{
+  "schema": "prism/report/1",
+  "ok": true,
+  "command": "build",
+  "durationMs": 90030,
+  "summary": {
+    "modulesChecked": 10,
+    "lexiconEntriesBound": 20,
+    "theoremsDeclared": 53,
+    "theoremsVerified": 53,
+    "contractViolations": 0,
+    "contractRoot": ".",
+    "spec": "template/2",
+    "idsRegistered": 11,
+    "scenarios": 11,
+    "authorities": 0,
+    "claims": 0,
+    "designViolations": 0,
+    "briefViolations": 0,
+    "vectorsPassed": 1,
+    "vectorsTotal": 1,
+    "carries": {
+      "snapshot": true,
+      "sources": true,
+      "proof": true
+    },
+    "page": "authored",
+    "design": {
+      "components": 15,
+      "sheet": "blake3:209aaf73f38bdb5cde07e99b31f5a235c0e3e0c0e4e61d1246b9401a3a5b909a",
+      "runtime": "blake3:b274f5e2adb899eb9ac57d5d862331761fb64389f766b06a7bf197c5e1fb1d3d"
+    },
+    "holospace": {
+      "run": "npx prism-code@0.11.8 run",
+      "link": "https://hologram-technologies.github.io/holospace-shell/space.html#app=blake3:729f035f84ad17cc56cb8563ea122b68048afbe323942c8f7ef490f3c7342363",
+      "choose": "app/.prism/build/atlas-claim.holo"
+    },
+    "artifact": "app/.prism/build/atlas-claim.holo",
+    "address": "blake3:729f035f84ad17cc56cb8563ea122b68048afbe323942c8f7ef490f3c7342363",
+    "bytes": 1175405,
+    "site": "app/.prism/site"
+  },
+  "diagnostics": []
+}

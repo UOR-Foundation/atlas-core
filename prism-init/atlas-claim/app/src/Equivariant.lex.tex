@@ -1,0 +1,294 @@
+\begin{lexlean}{Equivariant}
+\useglossary{lexlean.std.bool@1.2.0}
+\useglossary{lexlean.std.nat@1.2.0}
+\useglossary{prism.arch@1.0.0}
+\importmodule{Bridge}
+\importmodule{Classes}
+\importmodule{E8}
+\title{Text application model}
+\begin{semanticmodule}
+definition{name: image, parameters: [c : Nat], result: E8::V8, body: (if (c <? 48) then (if (c <? 24) then (if (c <? 12) then (if (c <? 6) then (if (c <? 3) then (if (c <? 1) then (E8::mk 0 2 0 2 2 2 2 2) else (if (c <? 2) then (E8::mk 0 2 2 0 2 2 2 2) else (E8::mk 2 4 2 0 2 2 2 2))) else (if (c <? 4) then (E8::mk 4 2 2 0 2 2 2 2) else (if (c <? 5) then (E8::mk 4 2 4 2 2 2 2 2) else (E8::mk 4 2 2 4 2 2 2 2)))) else (if (c <? 9) then (if (c <? 7) then (E8::mk 2 0 2 4 2 2 2 2) else (if (c <? 8) then (E8::mk 0 2 2 4 2 2 2 2) else (E8::mk 4 4 2 2 2 2 2 2))) else (if (c <? 10) then (E8::mk 4 0 2 2 2 2 2 2) else (if (c <? 11) then (E8::mk 2 2 4 4 2 2 2 2) else (E8::mk 2 2 0 4 2 2 2 2))))) else (if (c <? 18) then (if (c <? 15) then (if (c <? 13) then (E8::mk 0 0 2 2 2 2 2 2) else (if (c <? 14) then (E8::mk 0 4 2 2 2 2 2 2) else (E8::mk 2 2 0 0 2 2 2 2))) else (if (c <? 16) then (E8::mk 2 2 4 0 2 2 2 2) else (if (c <? 17) then (E8::mk 0 2 4 2 2 2 2 2) else (E8::mk 2 4 0 2 2 2 2 2)))) else (if (c <? 21) then (if (c <? 19) then (E8::mk 2 0 2 0 2 2 2 2) else (if (c <? 20) then (E8::mk 2 4 4 2 2 2 2 2) else (E8::mk 4 2 0 2 2 2 2 2))) else (if (c <? 22) then (E8::mk 2 0 4 2 2 2 2 2) else (if (c <? 23) then (E8::mk 2 4 2 4 2 2 2 2) else (E8::mk 2 0 0 2 2 2 2 2)))))) else (if (c <? 36) then (if (c <? 30) then (if (c <? 27) then (if (c <? 25) then (E8::mk 3 3 3 1 3 3 3 1) else (if (c <? 26) then (E8::mk 4 2 2 2 4 2 2 2) else (E8::mk 3 1 3 3 3 1 3 3))) else (if (c <? 28) then (E8::mk 2 2 2 4 2 2 2 4) else (if (c <? 29) then (E8::mk 1 1 1 3 1 1 1 3) else (E8::mk 0 2 2 2 0 2 2 2)))) else (if (c <? 33) then (if (c <? 31) then (E8::mk 1 3 1 1 1 3 1 1) else (if (c <? 32) then (E8::mk 2 2 2 0 2 2 2 0) else (E8::mk 1 1 3 3 1 1 3 3))) else (if (c <? 34) then (E8::mk 1 3 1 3 1 3 1 3) else (if (c <? 35) then (E8::mk 1 1 1 1 1 1 1 1) else (E8::mk 1 3 3 1 1 3 3 1))))) else (if (c <? 42) then (if (c <? 39) then (if (c <? 37) then (E8::mk 3 3 1 1 3 3 1 1) else (if (c <? 38) then (E8::mk 3 1 3 1 3 1 3 1) else (E8::mk 3 3 3 3 3 3 3 3))) else (if (c <? 40) then (E8::mk 3 1 1 3 3 1 1 3) else (if (c <? 41) then (E8::mk 3 1 1 1 3 1 1 1) else (E8::mk 2 2 4 2 2 2 4 2)))) else (if (c <? 45) then (if (c <? 43) then (E8::mk 3 3 1 3 3 3 1 3) else (if (c <? 44) then (E8::mk 2 0 2 2 2 0 2 2) else (E8::mk 1 3 3 3 1 3 3 3))) else (if (c <? 46) then (E8::mk 2 2 0 2 2 2 0 2) else (if (c <? 47) then (E8::mk 1 1 3 1 1 1 3 1) else (E8::mk 2 4 2 2 2 4 2 2))))))) else (if (c <? 72) then (if (c <? 60) then (if (c <? 54) then (if (c <? 51) then (if (c <? 49) then (E8::mk 2 2 2 2 2 0 2 4) else (if (c <? 50) then (E8::mk 2 2 2 2 0 2 2 4) else (E8::mk 2 2 2 2 0 2 0 2))) else (if (c <? 52) then (E8::mk 2 2 2 2 0 2 2 0) else (if (c <? 53) then (E8::mk 2 2 2 2 2 4 2 0) else (E8::mk 2 2 2 2 4 2 2 0)))) else (if (c <? 57) then (if (c <? 55) then (E8::mk 2 2 2 2 4 2 4 2) else (if (c <? 56) then (E8::mk 2 2 2 2 4 2 2 4) else (E8::mk 2 2 2 2 2 2 0 0))) else (if (c <? 58) then (E8::mk 2 2 2 2 2 2 4 0) else (if (c <? 59) then (E8::mk 2 2 2 2 4 4 2 2) else (E8::mk 2 2 2 2 4 0 2 2))))) else (if (c <? 66) then (if (c <? 63) then (if (c <? 61) then (E8::mk 2 2 2 2 2 2 4 4) else (if (c <? 62) then (E8::mk 2 2 2 2 2 2 0 4) else (E8::mk 2 2 2 2 0 0 2 2))) else (if (c <? 64) then (E8::mk 2 2 2 2 0 4 2 2) else (if (c <? 65) then (E8::mk 2 2 2 2 2 4 2 4) else (E8::mk 2 2 2 2 2 0 0 2)))) else (if (c <? 69) then (if (c <? 67) then (E8::mk 2 2 2 2 0 2 4 2) else (if (c <? 68) then (E8::mk 2 2 2 2 2 4 0 2) else (E8::mk 2 2 2 2 2 0 2 0))) else (if (c <? 70) then (E8::mk 2 2 2 2 2 4 4 2) else (if (c <? 71) then (E8::mk 2 2 2 2 4 2 0 2) else (E8::mk 2 2 2 2 2 0 4 2)))))) else (if (c <? 84) then (if (c <? 78) then (if (c <? 75) then (if (c <? 73) then (E8::mk 3 1 3 3 1 3 1 1) else (if (c <? 74) then (E8::mk 2 2 2 4 2 2 2 0) else (E8::mk 1 1 1 3 3 3 3 1))) else (if (c <? 76) then (E8::mk 0 2 2 2 4 2 2 2) else (if (c <? 77) then (E8::mk 1 3 1 1 3 1 3 3) else (E8::mk 2 2 2 0 2 2 2 4)))) else (if (c <? 81) then (if (c <? 79) then (E8::mk 3 3 3 1 1 1 1 3) else (if (c <? 80) then (E8::mk 4 2 2 2 0 2 2 2) else (E8::mk 1 1 1 1 3 3 3 3))) else (if (c <? 82) then (E8::mk 1 3 3 1 3 1 1 3) else (if (c <? 83) then (E8::mk 3 3 1 1 1 1 3 3) else (E8::mk 3 1 3 1 1 3 1 3))))) else (if (c <? 90) then (if (c <? 87) then (if (c <? 85) then (E8::mk 3 3 3 3 1 1 1 1) else (if (c <? 86) then (E8::mk 3 1 1 3 1 3 3 1) else (E8::mk 1 1 3 3 3 3 1 1))) else (if (c <? 88) then (E8::mk 1 3 1 3 3 1 3 1) else (if (c <? 89) then (E8::mk 3 3 1 3 1 1 3 1) else (E8::mk 2 0 2 2 2 4 2 2)))) else (if (c <? 93) then (if (c <? 91) then (E8::mk 1 3 3 3 3 1 1 1) else (if (c <? 92) then (E8::mk 2 2 0 2 2 2 4 2) else (E8::mk 1 1 3 1 3 3 1 3))) else (if (c <? 94) then (E8::mk 2 4 2 2 2 0 2 2) else (if (c <? 95) then (E8::mk 3 1 1 1 1 3 3 3) else (E8::mk 2 2 4 2 2 2 0 2))))))))}
+
+definition{name: half, parameters: [c : Nat], result: Nat, body: (prim quotient (Classes::context c) 2 0 : Nat)}
+
+definition{name: turn, parameters: [c : Nat], result: Nat, body: (prim remainder (prim subtract ((Classes::scope c) + 4) (half c) : Nat) 4 0 : Nat)}
+
+definition{name: vertex, parameters: [c : Nat], result: Nat, body: ((prim multiply ((prim multiply ((prim multiply (Classes::gray (turn c)) 4 : Nat) + (Classes::gray (half c))) 2 : Nat) + (prim remainder (Classes::context c) 2 0 : Nat)) 3 : Nat) + (Classes::modality c))}
+
+definition{name: halfTurn, parameters: [c : Nat], result: Nat, body: (Classes::tau (Classes::tau (Classes::tau (Classes::tau c))))}
+
+definition{name: sameProduct, parameters: [u : E8::V8, v : E8::V8, s : E8::V8, t : E8::V8], result: Bool, body: (((E8::product u v) + (prim multiply 2 ((E8::total s) + (E8::total t)) : Nat)) =? ((E8::product s t) + (prim multiply 2 ((E8::total u) + (E8::total v)) : Nat)))}
+
+definition{
+  name: vertexDiffersBelow,
+  parameters: [c : Nat, fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => (((c =? rest) || (not ((vertex c) =? (vertex rest)))) && (vertexDiffersBelow c rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: vertexIsBijection,
+  parameters: [fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => ((((vertex rest) <? 96) && (vertexDiffersBelow rest 96)) && (vertexIsBijection rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: imagesAreRoots,
+  parameters: [fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => ((E8::isRoot (image rest)) && (imagesAreRoots rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: imageDiffersBelow,
+  parameters: [c : Nat, fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => (((c =? rest) || (not (E8::equal (image c) (image rest)))) && (imageDiffersBelow c rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: injective,
+  parameters: [fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => ((imageDiffersBelow rest 96) && (injective rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: hits,
+  parameters: [v : E8::V8, fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => false | Nat.succ rest => ((E8::equal (image rest) v) || (hits v rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: hitsOpposite,
+  parameters: [v : E8::V8, fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => false | Nat.succ rest => ((E8::opposite (image rest) v) || (hitsOpposite v rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: coversInstance,
+  parameters: [fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => (((hits (E8::rep (E8::instanceClass rest)) 96) && (hitsOpposite (E8::rep (E8::instanceClass rest)) 96)) && (coversInstance rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: edgeCountBelow,
+  parameters: [a : Nat, fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((if (Bridge::atlasEdge (vertex a) (vertex rest)) then 1 else 0) + (edgeCountBelow a rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: edgeCount,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((edgeCountBelow rest 96) + (edgeCount rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: edgesKeptBelow,
+  parameters: [a : Nat, fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => (((not (Bridge::atlasEdge (vertex a) (vertex rest))) || (Bridge::minusOne (image a) (image rest))) && (edgesKeptBelow a rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: edgesKept,
+  parameters: [fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => ((edgesKeptBelow rest 96) && (edgesKept rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: sigmaGraphBelow,
+  parameters: [a : Nat, fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => ((((Bridge::atlasEdge (vertex a) (vertex rest)) && (Bridge::atlasEdge (vertex (Classes::sigma a)) (vertex (Classes::sigma rest)))) || ((not (Bridge::atlasEdge (vertex a) (vertex rest))) && (not (Bridge::atlasEdge (vertex (Classes::sigma a)) (vertex (Classes::sigma rest)))))) && (sigmaGraphBelow a rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: sigmaKeepsGraph,
+  parameters: [fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => ((sigmaGraphBelow rest 96) && (sigmaKeepsGraph rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: sigmaProductBelow,
+  parameters: [a : Nat, fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => ((sameProduct (image a) (image rest) (image (Classes::sigma a)) (image (Classes::sigma rest))) && (sigmaProductBelow a rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: sigmaKeepsProducts,
+  parameters: [fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => ((sigmaProductBelow rest 96) && (sigmaKeepsProducts rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: tauGraphBelow,
+  parameters: [a : Nat, fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => ((((Bridge::atlasEdge (vertex a) (vertex rest)) && (Bridge::atlasEdge (vertex (Classes::tau a)) (vertex (Classes::tau rest)))) || ((not (Bridge::atlasEdge (vertex a) (vertex rest))) && (not (Bridge::atlasEdge (vertex (Classes::tau a)) (vertex (Classes::tau rest)))))) && (tauGraphBelow a rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: tauKeepsGraph,
+  parameters: [fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => ((tauGraphBelow rest 96) && (tauKeepsGraph rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: tauProductBelow,
+  parameters: [a : Nat, fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => ((sameProduct (image a) (image rest) (image (Classes::tau a)) (image (Classes::tau rest))) && (tauProductBelow a rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: tauKeepsProducts,
+  parameters: [fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => ((tauProductBelow rest 96) && (tauKeepsProducts rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: muGraphBelow,
+  parameters: [a : Nat, fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => ((((Bridge::atlasEdge (vertex a) (vertex rest)) && (Bridge::atlasEdge (vertex (Classes::mu a)) (vertex (Classes::mu rest)))) || ((not (Bridge::atlasEdge (vertex a) (vertex rest))) && (not (Bridge::atlasEdge (vertex (Classes::mu a)) (vertex (Classes::mu rest)))))) && (muGraphBelow a rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: muKeepsGraph,
+  parameters: [fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => ((muGraphBelow rest 96) && (muKeepsGraph rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: muProductBelow,
+  parameters: [a : Nat, fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => ((sameProduct (image a) (image rest) (image (Classes::mu a)) (image (Classes::mu rest))) && (muProductBelow a rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: muKeepsProducts,
+  parameters: [fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => ((muProductBelow rest 96) && (muKeepsProducts rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: negationIsHalfTurn,
+  parameters: [fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => ((E8::opposite (image rest) (image (halfTurn rest))) && (negationIsHalfTurn rest))),
+  recursive_argument: fuel
+}
+
+theorem{
+  name: classes_and_vertices_are_in_bijection,
+  parameters: [],
+  statement: ((vertexIsBijection 96) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: the_three_transforms_are_symmetries_of_the_graph,
+  parameters: [],
+  statement: ((((sigmaKeepsGraph 96) && (tauKeepsGraph 96)) && (muKeepsGraph 96)) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: the_graph_has_256_edges,
+  parameters: [],
+  statement: ((edgeCount 96) = 512),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: the_map_is_a_bijection_onto_the_48_class_instance,
+  parameters: [],
+  statement: ((((imagesAreRoots 96) && (injective 96)) && (coversInstance 48)) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: every_edge_goes_to_inner_product_minus_one,
+  parameters: [],
+  statement: ((edgesKept 96) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: sigma_preserves_every_inner_product,
+  parameters: [],
+  statement: ((sigmaKeepsProducts 96) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: tau_preserves_every_inner_product,
+  parameters: [],
+  statement: ((tauKeepsProducts 96) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: negation_is_the_half_turn_of_the_context,
+  parameters: [],
+  statement: ((negationIsHalfTurn 96) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: the_modality_reflection_does_not_preserve_inner_products,
+  parameters: [],
+  statement: ((muKeepsProducts 96) = false),
+  proof: decide{},
+  axioms: []
+}
+\end{semanticmodule}
+\end{lexlean}

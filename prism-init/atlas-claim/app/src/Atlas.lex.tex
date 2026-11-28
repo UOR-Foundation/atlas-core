@@ -1,0 +1,269 @@
+\begin{lexlean}{Atlas}
+\useglossary{lexlean.std.bool@1.2.0}
+\useglossary{lexlean.std.nat@1.2.0}
+\useglossary{prism.arch@1.0.0}
+\title{Text application model}
+\begin{semanticmodule}
+structure{name: V4, type_parameters: [], parameters: [], fields: [{name: a, type: Nat}, {name: b, type: Nat}, {name: c, type: Nat}, {name: d, type: Nat}]}
+
+definition{name: mk, parameters: [a : Nat, b : Nat, c : Nat, d : Nat], result: V4, body: (record V4 {a := a, b := b, c := c, d := d})}
+
+definition{name: eqV, parameters: [u : V4, v : V4], result: Bool, body: ((((project u a) =? (project v a)) && ((project u b) =? (project v b))) && (((project u c) =? (project v c)) && ((project u d) =? (project v d))))}
+
+definition{name: root, parameters: [x : Nat], result: V4, body: (if (x =? 0) then (mk 2 2 1 1) else (if (x =? 1) then (mk 2 0 1 1) else (if (x =? 2) then (mk 0 2 1 1) else (if (x =? 3) then (mk 0 0 1 1) else (if (x =? 4) then (mk 2 1 2 1) else (if (x =? 5) then (mk 2 1 0 1) else (if (x =? 6) then (mk 0 1 2 1) else (if (x =? 7) then (mk 0 1 0 1) else (if (x =? 8) then (mk 2 1 1 2) else (if (x =? 9) then (mk 2 1 1 0) else (if (x =? 10) then (mk 0 1 1 2) else (if (x =? 11) then (mk 0 1 1 0) else (if (x =? 12) then (mk 1 2 2 1) else (if (x =? 13) then (mk 1 2 0 1) else (if (x =? 14) then (mk 1 0 2 1) else (if (x =? 15) then (mk 1 0 0 1) else (if (x =? 16) then (mk 1 2 1 2) else (if (x =? 17) then (mk 1 2 1 0) else (if (x =? 18) then (mk 1 0 1 2) else (if (x =? 19) then (mk 1 0 1 0) else (if (x =? 20) then (mk 1 1 2 2) else (if (x =? 21) then (mk 1 1 2 0) else (if (x =? 22) then (mk 1 1 0 2) else (if (x =? 23) then (mk 1 1 0 0) else (mk 1 1 1 1)))))))))))))))))))))))))}
+
+definition{name: nonzero, parameters: [x : Nat], result: Nat, body: (if (x =? 1) then 0 else 1)}
+
+definition{name: isRoot, parameters: [v : V4], result: Bool, body: ((((nonzero (project v a)) + (nonzero (project v b))) + ((nonzero (project v c)) + (nonzero (project v d)))) =? 2)}
+
+definition{name: permute, parameters: [p : Nat, v : V4], result: V4, body: (if (p =? 0) then (mk (project v a) (project v b) (project v c) (project v d)) else (if (p =? 1) then (mk (project v a) (project v b) (project v d) (project v c)) else (if (p =? 2) then (mk (project v a) (project v c) (project v b) (project v d)) else (if (p =? 3) then (mk (project v a) (project v c) (project v d) (project v b)) else (if (p =? 4) then (mk (project v a) (project v d) (project v b) (project v c)) else (if (p =? 5) then (mk (project v a) (project v d) (project v c) (project v b)) else (if (p =? 6) then (mk (project v b) (project v a) (project v c) (project v d)) else (if (p =? 7) then (mk (project v b) (project v a) (project v d) (project v c)) else (if (p =? 8) then (mk (project v b) (project v c) (project v a) (project v d)) else (if (p =? 9) then (mk (project v b) (project v c) (project v d) (project v a)) else (if (p =? 10) then (mk (project v b) (project v d) (project v a) (project v c)) else (if (p =? 11) then (mk (project v b) (project v d) (project v c) (project v a)) else (if (p =? 12) then (mk (project v c) (project v a) (project v b) (project v d)) else (if (p =? 13) then (mk (project v c) (project v a) (project v d) (project v b)) else (if (p =? 14) then (mk (project v c) (project v b) (project v a) (project v d)) else (if (p =? 15) then (mk (project v c) (project v b) (project v d) (project v a)) else (if (p =? 16) then (mk (project v c) (project v d) (project v a) (project v b)) else (if (p =? 17) then (mk (project v c) (project v d) (project v b) (project v a)) else (if (p =? 18) then (mk (project v d) (project v a) (project v b) (project v c)) else (if (p =? 19) then (mk (project v d) (project v a) (project v c) (project v b)) else (if (p =? 20) then (mk (project v d) (project v b) (project v a) (project v c)) else (if (p =? 21) then (mk (project v d) (project v b) (project v c) (project v a)) else (if (p =? 22) then (mk (project v d) (project v c) (project v a) (project v b)) else (if (p =? 23) then (mk (project v d) (project v c) (project v b) (project v a)) else v))))))))))))))))))))))))}
+
+definition{name: flip, parameters: [bit : Nat, x : Nat], result: Nat, body: (if (bit =? 1) then (prim subtract 2 x : Nat) else x)}
+
+definition{name: bitOf, parameters: [s : Nat, k : Nat], result: Nat, body: (prim remainder (prim quotient s k 0 : Nat) 2 0 : Nat)}
+
+definition{name: signs, parameters: [s : Nat, v : V4], result: V4, body: (mk (flip (bitOf s 1) (project v a)) (flip (bitOf s 2) (project v b)) (flip (bitOf s 4) (project v c)) (flip (bitOf s 8) (project v d)))}
+
+definition{name: act, parameters: [p : Nat, s : Nat, v : V4], result: V4, body: (signs s (permute p v))}
+
+definition{
+  name: rootsAreRoots,
+  parameters: [fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => ((isRoot (root rest)) && (rootsAreRoots rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: differsBelow,
+  parameters: [i : Nat, fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => (((i =? rest) || (not (eqV (root i) (root rest)))) && (differsBelow i rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: rootsDistinct,
+  parameters: [fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => ((differsBelow rest 24) && (rootsDistinct rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: keepsRoots,
+  parameters: [p : Nat, s : Nat, fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => ((isRoot (act p s (root rest))) && (keepsRoots p s rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: countSigns,
+  parameters: [p : Nat, fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((if (keepsRoots p rest 24) then 1 else 0) + (countSigns p rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: countSymmetries,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((countSigns rest 16) + (countSymmetries rest))),
+  recursive_argument: fuel
+}
+
+definition{name: modelA, parameters: [x : Nat], result: V4, body: (if (x =? 0) then (mk 2 1 1 2) else (if (x =? 1) then (mk 0 1 1 2) else (if (x =? 2) then (mk 2 1 1 0) else (if (x =? 3) then (mk 0 1 1 0) else (if (x =? 4) then (mk 1 0 1 2) else (if (x =? 5) then (mk 1 2 1 2) else (if (x =? 6) then (mk 1 0 1 0) else (if (x =? 7) then (mk 1 2 1 0) else (mk 1 1 1 1)))))))))}
+
+definition{name: modelB, parameters: [x : Nat], result: V4, body: (if (x =? 0) then (mk 2 1 1 2) else (if (x =? 1) then (mk 0 1 1 2) else (if (x =? 2) then (mk 2 1 1 0) else (if (x =? 3) then (mk 1 1 2 2) else (if (x =? 4) then (mk 1 0 1 2) else (if (x =? 5) then (mk 1 2 1 2) else (if (x =? 6) then (mk 1 0 1 0) else (if (x =? 7) then (mk 1 2 1 0) else (mk 1 1 1 1)))))))))}
+
+definition{name: address, parameters: [x : Nat], result: Nat, body: (prim remainder ((prim multiply 5 x : Nat) + 3) 8 0 : Nat)}
+
+definition{name: modelH, parameters: [x : Nat], result: V4, body: (modelA (address x))}
+
+definition{name: nullSpace, parameters: [x : Nat], result: V4, body: (if (x =? 0) then (mk 2 1 1 1) else (if (x =? 1) then (mk 0 1 1 1) else (if (x =? 2) then (mk 1 2 1 1) else (if (x =? 3) then (mk 1 0 1 1) else (if (x =? 4) then (mk 1 1 2 1) else (if (x =? 5) then (mk 1 1 0 1) else (if (x =? 6) then (mk 1 1 1 2) else (if (x =? 7) then (mk 1 1 1 0) else (mk 1 1 1 1)))))))))}
+
+definition{name: spaceAtlas, parameters: [], result: Nat, body: 0}
+
+definition{name: spaceNull, parameters: [], result: Nat, body: 1}
+
+definition{name: spaceAddressed, parameters: [], result: Nat, body: 2}
+
+definition{name: space, parameters: [sp : Nat, x : Nat], result: V4, body: (if (sp =? 0) then (root x) else (if (sp =? 1) then (nullSpace x) else (root (address x))))}
+
+definition{name: model, parameters: [m : Nat, x : Nat], result: V4, body: (if (m =? 0) then (modelA x) else (if (m =? 1) then (modelB x) else (modelH x)))}
+
+definition{
+  name: reproduces,
+  parameters: [sp : Nat, m : Nat, p : Nat, s : Nat, fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => ((eqV (act p s (space sp rest)) (model m rest)) && (reproduces sp m p s rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: someSign,
+  parameters: [sp : Nat, m : Nat, p : Nat, fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => false | Nat.succ rest => ((reproduces sp m p rest 8) || (someSign sp m p rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: someMap,
+  parameters: [sp : Nat, m : Nat, fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => false | Nat.succ rest => ((someSign sp m rest 16) || (someMap sp m rest))),
+  recursive_argument: fuel
+}
+
+definition{name: isProjection, parameters: [sp : Nat, m : Nat], result: Bool, body: (someMap sp m 24)}
+
+definition{
+  name: addressDiffersBelow,
+  parameters: [i : Nat, fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => (((i =? rest) || (not ((address i) =? (address rest)))) && (addressDiffersBelow i rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: addressInjective,
+  parameters: [fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => ((addressDiffersBelow rest 8) && (addressInjective rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: occursInA,
+  parameters: [v : V4, fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => false | Nat.succ rest => ((eqV v (modelA rest)) || (occursInA v rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: sameStates,
+  parameters: [fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => ((occursInA (modelH rest) 8) && (sameStates rest))),
+  recursive_argument: fuel
+}
+
+definition{name: readout, parameters: [v : V4], result: Nat, body: (((prim multiply 3 (project v a) : Nat) + (prim multiply 5 (project v b) : Nat)) + ((prim multiply 7 (project v c) : Nat) + (prim multiply 11 (project v d) : Nat)))}
+
+definition{
+  name: outputsReproduced,
+  parameters: [fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => (((readout (act 9 6 (root rest))) =? (readout (modelA rest))) && (outputsReproduced rest))),
+  recursive_argument: fuel
+}
+
+theorem{
+  name: t1_block_has_24_roots,
+  parameters: [],
+  statement: ((rootsAreRoots 24) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: t1_roots_are_distinct,
+  parameters: [],
+  statement: ((rootsDistinct 24) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: t1_all_384_signed_permutations_keep_the_roots,
+  parameters: [],
+  statement: ((countSymmetries 24) = 384),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: t1_parameter_chain,
+  parameters: [],
+  statement: ((((prim multiply 8 3 : Nat) =? 24) && (((prim multiply 4 24 : Nat) =? 96) && (((prim multiply 96 128 : Nat) =? 12288) && ((prim multiply 48 256 : Nat) =? 12288)))) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: t1_group_order_arithmetic,
+  parameters: [],
+  statement: ((((prim multiply 75600 4608 : Nat) =? 348364800) && ((prim multiply 348364800 2 : Nat) =? 696729600)) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: t2_atlas_space_projects_onto_model_a,
+  parameters: [],
+  statement: ((isProjection (spaceAtlas) 0) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: t2_null_space_does_not_project_onto_model_a,
+  parameters: [],
+  statement: ((isProjection (spaceNull) 0) = false),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: t3_address_is_injective,
+  parameters: [],
+  statement: ((addressInjective 8) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: t3_addressed_model_has_the_same_states,
+  parameters: [],
+  statement: ((sameStates 8) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: t3_addressed_model_is_not_a_projection,
+  parameters: [],
+  statement: ((isProjection (spaceAtlas) 2) = false),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: t3_addressing_space_and_model_alike_keeps_the_projection,
+  parameters: [],
+  statement: ((isProjection (spaceAddressed) 2) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: t4_fixed_map_reproduces_every_output,
+  parameters: [],
+  statement: ((outputsReproduced 8) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: t4_no_map_reaches_model_b,
+  parameters: [],
+  statement: ((isProjection (spaceAtlas) 1) = false),
+  proof: decide{},
+  axioms: []
+}
+\end{semanticmodule}
+\end{lexlean}

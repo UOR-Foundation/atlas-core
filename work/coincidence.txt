@@ -1,0 +1,25 @@
+35 models, 105 settings (width, layers, heads)
+settings of the form 2^a*3^b: 73 of 105
+Atlas numbers of the form 2^a*3^b: 11 of 13 ; pool size 72
+Atlas set: models with any hit 16, models with width AND (layers or heads) hit 1, total hits 20
+    EleutherAI_pythia-1.4b (2048, 24, 16) hits [24]
+    HuggingFaceTB_SmolLM2-1.7B (2048, 24, 32) hits [24]
+    Qwen_Qwen2.5-0.5B (896, 24, 14) hits [24]
+    Qwen_Qwen2.5-1.5B (1536, 28, 12) hits [12]
+    Qwen_Qwen2.5-14B (5120, 48, 40) hits [48]
+    google-bert_bert-base-uncased (768, 12, 12) hits [12, 12]
+    google-bert_bert-large-uncased (1024, 24, 16) hits [24]
+    openai-community_gpt2-medium (1024, 24, 16) hits [24]
+    openai-community_gpt2-xl (1600, 48, 25) hits [48]
+    openai-community_gpt2 (768, 12, 12) hits [12, 12]
+    tiiuae_Falcon3-7B-Base (3072, 28, 12) hits [12]
+    tiiuae_falcon-40b (8192, 60, 128) hits [128]
+    unsloth_Llama-3.2-3B (3072, 28, 24) hits [24]
+    unsloth_gemma-2-27b (4608, 46, 32) hits [4608]
+    unsloth_gemma-2-2b (2304, 26, 8) hits [8]
+    GPT-3 davinci (Brown et al. 2020, Table 2.1; not a fetched config) (12288, 96, 96) hits [12288, 96, 96]
+models with any hit: observed 16, null median 8, null 95th percentile 19, share of random sets doing at least as well 0.138
+models with a width-plus-depth double hit: observed 1, null median 0, null 95th percentile 3, share of random sets doing at least as well 0.302
+total hits: observed 20, null median 9, null 95th percentile 28, share of random sets doing at least as well 0.166
+share of random sets that contain both 12288 and 96: 0.0188
+widths equal to heads x a power of two: 30 of 35

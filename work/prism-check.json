@@ -1,0 +1,25 @@
+{
+  "schema": "prism/report/1",
+  "ok": true,
+  "command": "check",
+  "durationMs": 661,
+  "summary": {
+    "modulesChecked": 10,
+    "lexiconEntriesBound": 20,
+    "theoremsDeclared": 53,
+    "theoremsVerified": 53,
+    "contractViolations": 0,
+    "contractRoot": ".",
+    "spec": "template/2",
+    "idsRegistered": 11,
+    "scenarios": 11,
+    "authorities": 0,
+    "claims": 0,
+    "designViolations": 0,
+    "briefViolations": 0,
+    "reused": {
+      "model": "blake3:b1ebc0053be6296b4713596bea6a5b69699b3de44bb5da037f6932cb399e31ce"
+    }
+  },
+  "diagnostics": []
+}

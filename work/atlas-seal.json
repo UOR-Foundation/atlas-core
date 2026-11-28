@@ -1,0 +1,14 @@
+{
+ "holo": "blake3:729f035f84ad17cc56cb8563ea122b68048afbe323942c8f7ef490f3c7342363",
+ "atlas_core_manifest": "blake3:b5f1bc9228d25eb73fa62cfc62ff656a31d95f10ac3b542afdb440b863535b47",
+ "modules": {
+  "App.lex.tex": "blake3:b5dbc8ae1b8fde3929a0b90f1fff474a8192286c2238dfcaaabd096b4fdfaa00",
+  "Atlas.lex.tex": "blake3:5d6c4ac9f4e23af67114a1f69c698add3cd77d78677aee9c574634bc5780cc27",
+  "Bridge.lex.tex": "blake3:ef8315ef7108407c7781cae16f86f7c1ce23bc5add5fd8b81ad6b12e8ffcca95",
+  "Classes.lex.tex": "blake3:0b7c9eb78de594623374ecc9c8c8c0aae002f427748f230ef7db13bd99e191df",
+  "E8.lex.tex": "blake3:59580e3a73ee2a500d619667c65d070895b05720844c440d0ca6a6e9c8ea41e9",
+  "Equivariant.lex.tex": "blake3:feabfd76e94bd69295a39cebf449ce4377e9714c7c74f0a8917535154d9dab4a",
+  "Limits.lex.tex": "blake3:7763f923206cd8b9650206c0d9014f8728fa9d7d9cec927db9d7b059131a95d6",
+  "Verdict.lex.tex": "blake3:dfde5ce4b041efcb4287ad2f48f25360fc1ca8f8f33f219d54635508c51d9a0f"
+ }
+}

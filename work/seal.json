@@ -1,0 +1,17 @@
+{
+ "sealed_at": "2026-11-28 11:55:03",
+ "result_rows_in_log_at_seal": 0,
+ "results_file_exists_at_seal": false,
+ "files": {
+  "phase4/platos_key.py": "blake3:0ac5a4fd074f4235e1cc98fb695e45ea5f7bf904ec54c9e20a53c74a4da80a5f",
+  "phase4/facts.jsonl": "blake3:8a5c7d7787a51bc8eb814b8148cc236b5b8b018afdb1a5f6f4e3e8683afe70a8",
+  "phase4/build_facts.py": "blake3:87af17df8820883890daada5bf0f53c5c1b12f851239d68b73b291fbca460a5c",
+  "prism-init/atlas-claim/app/src/Verdict.lex.tex": "blake3:dfde5ce4b041efcb4287ad2f48f25360fc1ca8f8f33f219d54635508c51d9a0f",
+  "prism-init/atlas-claim/app/src/Atlas.lex.tex": "blake3:5d6c4ac9f4e23af67114a1f69c698add3cd77d78677aee9c574634bc5780cc27",
+  "prism-init/atlas-claim/app/src/E8.lex.tex": "blake3:59580e3a73ee2a500d619667c65d070895b05720844c440d0ca6a6e9c8ea41e9",
+  "prism-init/atlas-claim/app/.prism/build/atlas-claim.holo": "blake3:55d4a811a4e368810ca4de4045bfd6fb7316b74e935d11d30fb360f262bd35fa"
+ },
+ "build_identities": {
+  "address": "blake3:55d4a811a4e368810ca4de4045bfd6fb7316b74e935d11d30fb360f262bd35fa"
+ }
+}

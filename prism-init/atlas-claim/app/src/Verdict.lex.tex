@@ -1,0 +1,85 @@
+\begin{lexlean}{Verdict}
+\useglossary{lexlean.std.bool@1.2.0}
+\useglossary{lexlean.std.nat@1.2.0}
+\useglossary{prism.arch@1.0.0}
+\title{Text application model}
+\begin{semanticmodule}
+definition{name: supported, parameters: [], result: Nat, body: 0}
+
+definition{name: refuted, parameters: [], result: Nat, body: 1}
+
+definition{name: notTestable, parameters: [], result: Nat, body: 2}
+
+definition{name: notInterpreted, parameters: [], result: Nat, body: 3}
+
+definition{name: pairPasses, parameters: [rotation : Nat, control : Nat, ceiling : Nat], result: Bool, body: (((prim multiply 10 control : Nat) <? rotation) && (ceiling <=? (prim multiply 2 rotation : Nat)))}
+
+definition{name: gatePasses, parameters: [passing : Nat, pairs : Nat], result: Nat, body: (if ((1 <=? pairs) && ((prim multiply 2 pairs : Nat) <=? (prim multiply 3 passing : Nat))) then 1 else 0)}
+
+definition{name: e2Verdict, parameters: [gate : Nat, anglesBeating : Nat, gapPeak : Nat], result: Nat, body: (if (gate =? 0) then (notInterpreted) else (if ((1 <=? anglesBeating) && ((gapPeak =? 48) || (gapPeak =? 96))) then (supported) else (refuted)))}
+
+definition{name: e3Verdict, parameters: [], result: Nat, body: (notTestable)}
+
+definition{name: e4Verdict, parameters: [gate : Nat, observed : Nat, nullP95 : Nat], result: Nat, body: (if (gate =? 0) then (notInterpreted) else (if (nullP95 <? observed) then (supported) else (refuted)))}
+
+definition{name: atlasVerdict, parameters: [gate : Nat, e2 : Nat, e3 : Nat], result: Nat, body: (if (gate =? 0) then (notInterpreted) else (if ((e2 =? 1) || (e3 =? 1)) then (refuted) else (if ((e2 =? 0) && (e3 =? 0)) then (supported) else (notTestable))))}
+
+definition{name: breaksControlMargin, parameters: [rotation : Nat, control : Nat, ceiling : Nat], result: Bool, body: ((pairPasses rotation control ceiling) && (rotation <=? (prim multiply 10 control : Nat)))}
+
+definition{name: breaksGateBlocks, parameters: [anglesBeating : Nat, gapPeak : Nat], result: Bool, body: (not ((e2Verdict 0 anglesBeating gapPeak) =? 3))}
+
+definition{name: breaksPeakRule, parameters: [gate : Nat, anglesBeating : Nat, gapPeak : Nat], result: Bool, body: (((e2Verdict gate anglesBeating gapPeak) =? 0) && (not ((gapPeak =? 48) || (gapPeak =? 96))))}
+
+definition{name: breaksNeverSupported, parameters: [gate : Nat, anglesBeating : Nat, gapPeak : Nat], result: Bool, body: ((atlasVerdict gate (e2Verdict gate anglesBeating gapPeak) (e3Verdict)) =? 0)}
+
+definition{name: breaksE2RefutesAtlas, parameters: [anglesBeating : Nat, gapPeak : Nat], result: Bool, body: (((e2Verdict 1 anglesBeating gapPeak) =? 1) && (not ((atlasVerdict 1 (e2Verdict 1 anglesBeating gapPeak) (e3Verdict)) =? 1)))}
+
+theorem{
+  name: a_passing_pair_beats_ten_times_its_control,
+  parameters: [rotation : Nat, control : Nat, ceiling : Nat],
+  statement: ((breaksControlMargin rotation control ceiling) = false),
+  proof: linear_arithmetic{definitions: [breaksControlMargin, pairPasses]},
+  axioms: [Quot.sound, propext]
+}
+
+theorem{
+  name: a_failed_gate_leaves_e2_uninterpreted,
+  parameters: [anglesBeating : Nat, gapPeak : Nat],
+  statement: ((breaksGateBlocks anglesBeating gapPeak) = false),
+  proof: linear_arithmetic{definitions: [breaksGateBlocks, e2Verdict, notInterpreted, refuted, supported]},
+  axioms: [Quot.sound, propext]
+}
+
+theorem{
+  name: e2_support_needs_a_peak_at_48_or_96,
+  parameters: [gate : Nat, anglesBeating : Nat, gapPeak : Nat],
+  statement: ((breaksPeakRule gate anglesBeating gapPeak) = false),
+  proof: linear_arithmetic{definitions: [breaksPeakRule, e2Verdict, notInterpreted, refuted, supported]},
+  axioms: [Quot.sound, propext]
+}
+
+theorem{
+  name: the_atlas_claim_cannot_be_supported_while_e3_is_untestable,
+  parameters: [gate : Nat, anglesBeating : Nat, gapPeak : Nat],
+  statement: ((breaksNeverSupported gate anglesBeating gapPeak) = false),
+  proof: linear_arithmetic{definitions: [atlasVerdict, breaksNeverSupported, e2Verdict, e3Verdict, notInterpreted, notTestable, refuted, supported]},
+  axioms: [Quot.sound, propext]
+}
+
+theorem{
+  name: a_refuted_e2_refutes_the_atlas_claim,
+  parameters: [anglesBeating : Nat, gapPeak : Nat],
+  statement: ((breaksE2RefutesAtlas anglesBeating gapPeak) = false),
+  proof: linear_arithmetic{definitions: [atlasVerdict, breaksE2RefutesAtlas, e2Verdict, e3Verdict, notInterpreted, notTestable, refuted, supported]},
+  axioms: [Quot.sound, propext]
+}
+
+theorem{
+  name: the_published_platos_key_medians_pass_the_pair_rule,
+  parameters: [],
+  statement: ((pairPasses 410 22 550) = true),
+  proof: decide{},
+  axioms: []
+}
+\end{semanticmodule}
+\end{lexlean}

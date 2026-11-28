@@ -1,0 +1,73 @@
+\begin{lexlean}{Limits}
+\useglossary{lexlean.std.bool@1.2.0}
+\useglossary{lexlean.std.nat@1.2.0}
+\useglossary{prism.arch@1.0.0}
+\title{Text application model}
+\begin{semanticmodule}
+definition{name: beltAddress, parameters: [page : Nat, byte : Nat], result: Nat, body: ((prim multiply 256 page : Nat) + byte)}
+
+definition{name: pageOf, parameters: [address : Nat], result: Nat, body: (prim quotient address 256 0 : Nat)}
+
+definition{name: byteOf, parameters: [address : Nat], result: Nat, body: (prim remainder address 256 0 : Nat)}
+
+definition{name: classOfByte, parameters: [byte : Nat], result: Nat, body: (prim remainder byte 96 0 : Nat)}
+
+definition{
+  name: bytesRoundTrip,
+  parameters: [page : Nat, fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => ((((pageOf (beltAddress page rest)) =? page) && ((byteOf (beltAddress page rest)) =? rest)) && (bytesRoundTrip page rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: pagesRoundTrip,
+  parameters: [fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => ((bytesRoundTrip rest 256) && (pagesRoundTrip rest))),
+  recursive_argument: fuel
+}
+
+definition{name: breaksExtent, parameters: [page : Nat, byte : Nat], result: Bool, body: (((page <? 48) && (byte <? 256)) && (not ((beltAddress page byte) <? 12288)))}
+
+theorem{
+  name: the_belt_address_is_lossless,
+  parameters: [],
+  statement: ((pagesRoundTrip 48) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: the_belt_has_exactly_12288_addresses,
+  parameters: [page : Nat, byte : Nat],
+  statement: ((breaksExtent page byte) = false),
+  proof: linear_arithmetic{definitions: [beltAddress, breaksExtent]},
+  axioms: [Quot.sound, propext]
+}
+
+theorem{
+  name: the_last_belt_address_is_12287,
+  parameters: [],
+  statement: ((beltAddress 47 255) = 12287),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: the_class_of_a_byte_loses_information,
+  parameters: [],
+  statement: ((((classOfByte 0) =? (classOfByte 96)) && (96 <? 256)) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: one_belt_cell_holds_fewer_than_14_bits,
+  parameters: [],
+  statement: ((12288 <? 16384) = true),
+  proof: decide{},
+  axioms: []
+}
+\end{semanticmodule}
+\end{lexlean}

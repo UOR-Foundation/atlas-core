@@ -1,0 +1,336 @@
+{
+  "schema": "prism/report/1",
+  "ok": true,
+  "command": "verify",
+  "durationMs": 89979,
+  "summary": {
+    "modulesChecked": 10,
+    "lexiconEntriesBound": 20,
+    "theoremsDeclared": 53,
+    "theoremsVerified": 53,
+    "contractViolations": 0,
+    "contractRoot": ".",
+    "spec": "template/2",
+    "idsRegistered": 11,
+    "scenarios": 11,
+    "authorities": 0,
+    "claims": 0,
+    "designViolations": 0,
+    "briefViolations": 0,
+    "artifact": "app/.prism/build/atlas-claim.holo",
+    "identitiesVerified": true,
+    "vectorsPassed": 1,
+    "vectorsTotal": 1,
+    "sealed": {
+      "passed": true
+    },
+    "vectors": {
+      "passed": true,
+      "replayed": 1,
+      "total": 1
+    },
+    "level": "P0",
+    "reproved": {
+      "passed": true,
+      "theorems": [
+        {
+          "name": "PrismAtlasClaim.App.answers_with_the_request",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Atlas.t1_all_384_signed_permutations_keep_the_roots",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Atlas.t1_block_has_24_roots",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Atlas.t1_group_order_arithmetic",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Atlas.t1_parameter_chain",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Atlas.t1_roots_are_distinct",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Atlas.t2_atlas_space_projects_onto_model_a",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Atlas.t2_null_space_does_not_project_onto_model_a",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Atlas.t3_address_is_injective",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Atlas.t3_addressed_model_has_the_same_states",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Atlas.t3_addressed_model_is_not_a_projection",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Atlas.t3_addressing_space_and_model_alike_keeps_the_projection",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Atlas.t4_fixed_map_reproduces_every_output",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Atlas.t4_no_map_reaches_model_b",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Bridge.atlas_graph_has_256_edges_and_degrees_five_or_six",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Bridge.bridge_image_is_exactly_the_48_class_instance",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Bridge.bridge_images_are_e8_roots",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Bridge.bridge_is_injective",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Bridge.bridge_is_not_induced_every_image_root_has_20_partners",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Bridge.bridge_sends_every_edge_to_inner_product_minus_one",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Bridge.bridge_sends_the_mirror_to_the_negative_root",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Classes.classes_and_vertices_are_in_bijection",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Classes.mu_is_a_symmetry_of_the_atlas_graph",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Classes.sigma_is_a_symmetry_of_the_atlas_graph",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Classes.tau_commutes_with_the_mirror_on_no_class",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Classes.tau_is_a_symmetry_of_the_atlas_graph",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Classes.the_transforms_have_orders_four_eight_and_two",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.E8.atlas_blocks_are_four_d4_blocks_of_12",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.E8.atlas_instance_has_48_distinct_classes",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.E8.atlas_instance_is_tight_20_inside_24_outside",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.E8.e8_all_120_representatives_are_roots",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.E8.e8_every_class_has_56_neighbours",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.E8.e8_the_120_classes_are_distinct",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Equivariant.classes_and_vertices_are_in_bijection",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Equivariant.every_edge_goes_to_inner_product_minus_one",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Equivariant.negation_is_the_half_turn_of_the_context",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Equivariant.sigma_preserves_every_inner_product",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Equivariant.tau_preserves_every_inner_product",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Equivariant.the_graph_has_256_edges",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Equivariant.the_map_is_a_bijection_onto_the_48_class_instance",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Equivariant.the_modality_reflection_does_not_preserve_inner_products",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Equivariant.the_three_transforms_are_symmetries_of_the_graph",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Limits.one_belt_cell_holds_fewer_than_14_bits",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Limits.the_belt_address_is_lossless",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Limits.the_belt_has_exactly_12288_addresses",
+          "status": "proved",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "PrismAtlasClaim.Limits.the_class_of_a_byte_loses_information",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Limits.the_last_belt_address_is_12287",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Verdict.a_failed_gate_leaves_e2_uninterpreted",
+          "status": "proved",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "PrismAtlasClaim.Verdict.a_passing_pair_beats_ten_times_its_control",
+          "status": "proved",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "PrismAtlasClaim.Verdict.a_refuted_e2_refutes_the_atlas_claim",
+          "status": "proved",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "PrismAtlasClaim.Verdict.e2_support_needs_a_peak_at_48_or_96",
+          "status": "proved",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "PrismAtlasClaim.Verdict.the_atlas_claim_cannot_be_supported_while_e3_is_untestable",
+          "status": "proved",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "PrismAtlasClaim.Verdict.the_published_platos_key_medians_pass_the_pair_rule",
+          "status": "proved",
+          "axioms": []
+        }
+      ],
+      "semantic_id": "a645ce7757b09ebbfcff238d832ed8dcae6aeb40b6ff8d30cf7eb77d26443afd",
+      "kernel": "blake3:2f254140590074724ca1a8033080e0ae0834a018e06481ad7ccf7de9b80f175a",
+      "library": "blake3:f5502e3d8e4fd563f8bd352b427883149abd5dca0e6c47002fe686a5ddeae995",
+      "reason": null
+    },
+    "sources": {
+      "present": true,
+      "matchesSnapshot": true,
+      "semantic_id": "a645ce7757b09ebbfcff238d832ed8dcae6aeb40b6ff8d30cf7eb77d26443afd",
+      "lexlean": "blake3:4f302c18e02a46b0d015c57bd389a0754b301ec876aa7a637f786c4562274ecb",
+      "reason": null
+    },
+    "address": "blake3:729f035f84ad17cc56cb8563ea122b68048afbe323942c8f7ef490f3c7342363",
+    "page": "authored"
+  },
+  "diagnostics": []
+}

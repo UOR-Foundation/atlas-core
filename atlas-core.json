@@ -1,0 +1,2701 @@
+{
+ "address": "blake3:b5f1bc9228d25eb73fa62cfc62ff656a31d95f10ac3b542afdb440b863535b47",
+ "object": {
+  "cells": [
+   {
+    "address": "blake3:0ddb17360d6c47a2d233908e20e9a9825e64ba5e7e190f547d8c80925cb71d7d",
+    "coordinate": {
+     "class": 0,
+     "context": 0,
+     "label": {
+      "d45": -1,
+      "e1": 0,
+      "e2": 0,
+      "e3": 0,
+      "e6": 0,
+      "e7": 0
+     },
+     "modality": 0,
+     "root_doubled": [
+      -2,
+      0,
+      -2,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scope": 0,
+     "vertex": 0
+    }
+   },
+   {
+    "address": "blake3:1e191c448b04e10304063a9f3c0a7e40d9a7a801433c558cd89e10e630be0615",
+    "coordinate": {
+     "class": 1,
+     "context": 1,
+     "label": {
+      "d45": -1,
+      "e1": 0,
+      "e2": 0,
+      "e3": 0,
+      "e6": 0,
+      "e7": 1
+     },
+     "modality": 0,
+     "root_doubled": [
+      -2,
+      0,
+      0,
+      -2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scope": 0,
+     "vertex": 3
+    }
+   },
+   {
+    "address": "blake3:2b054617ca0512378f9cb164efd540b7bdb5b590b96ffcbc9c4850343cdfad19",
+    "coordinate": {
+     "class": 2,
+     "context": 2,
+     "label": {
+      "d45": -1,
+      "e1": 1,
+      "e2": 0,
+      "e3": 0,
+      "e6": 1,
+      "e7": 0
+     },
+     "modality": 0,
+     "root_doubled": [
+      0,
+      2,
+      0,
+      -2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scope": 0,
+     "vertex": 54
+    }
+   },
+   {
+    "address": "blake3:7835d296d7b84e2f065b1aca44fc7c2554bcdebc3e20970c3a9bcde2971f7d3b",
+    "coordinate": {
+     "class": 3,
+     "context": 3,
+     "label": {
+      "d45": -1,
+      "e1": 1,
+      "e2": 0,
+      "e3": 0,
+      "e6": 1,
+      "e7": 1
+     },
+     "modality": 0,
+     "root_doubled": [
+      2,
+      0,
+      0,
+      -2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scope": 0,
+     "vertex": 57
+    }
+   },
+   {
+    "address": "blake3:f24853e01a3d578cac28c00fb97ee451af7442815b8f47000c2604b1ab1e6d3f",
+    "coordinate": {
+     "class": 4,
+     "context": 4,
+     "label": {
+      "d45": -1,
+      "e1": 1,
+      "e2": 1,
+      "e3": 1,
+      "e6": 1,
+      "e7": 0
+     },
+     "modality": 0,
+     "root_doubled": [
+      2,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scope": 0,
+     "vertex": 90
+    }
+   },
+   {
+    "address": "blake3:b1b2840dca0e79fcf9f88f18b74caea944ced60163bc92f24ef1becec1495514",
+    "coordinate": {
+     "class": 5,
+     "context": 5,
+     "label": {
+      "d45": -1,
+      "e1": 1,
+      "e2": 1,
+      "e3": 1,
+      "e6": 1,
+      "e7": 1
+     },
+     "modality": 0,
+     "root_doubled": [
+      2,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scope": 0,
+     "vertex": 93
+    }
+   },
+   {
+    "address": "blake3:3434b694b14ebbba47fce9c24662837e14a2f7c24aaca341f864ff5fc3cd315a",
+    "coordinate": {
+     "class": 6,
+     "context": 6,
+     "label": {
+      "d45": -1,
+      "e1": 0,
+      "e2": 1,
+      "e3": 1,
+      "e6": 0,
+      "e7": 0
+     },
+     "modality": 0,
+     "root_doubled": [
+      0,
+      -2,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scope": 0,
+     "vertex": 36
+    }
+   },
+   {
+    "address": "blake3:21df5b7e7432ebac5c8fbe53dff4c6647a3917c35c304a13a89bb13de9064b6d",
+    "coordinate": {
+     "class": 7,
+     "context": 7,
+     "label": {
+      "d45": -1,
+      "e1": 0,
+      "e2": 1,
+      "e3": 1,
+      "e6": 0,
+      "e7": 1
+     },
+     "modality": 0,
+     "root_doubled": [
+      -2,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scope": 0,
+     "vertex": 39
+    }
+   },
+   {
+    "address": "blake3:f2180c0c9f56850a43a5798343933465eefcd59d41ff05c2192109a0c463c6a4",
+    "coordinate": {
+     "class": 8,
+     "context": 0,
+     "label": {
+      "d45": 0,
+      "e1": 0,
+      "e2": 0,
+      "e3": 0,
+      "e6": 0,
+      "e7": 0
+     },
+     "modality": 1,
+     "root_doubled": [
+      2,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scope": 0,
+     "vertex": 1
+    }
+   },
+   {
+    "address": "blake3:d3cdfa810964adfc72fedc8c53eb8962a9ff86575150361a37f9f6a7895e0cf7",
+    "coordinate": {
+     "class": 9,
+     "context": 1,
+     "label": {
+      "d45": 0,
+      "e1": 0,
+      "e2": 0,
+      "e3": 0,
+      "e6": 0,
+      "e7": 1
+     },
+     "modality": 1,
+     "root_doubled": [
+      2,
+      -2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scope": 0,
+     "vertex": 4
+    }
+   },
+   {
+    "address": "blake3:d152eaab1d7283451b9ca54aa53384cbc19d562f8b6123b14ab28b909304430a",
+    "coordinate": {
+     "class": 10,
+     "context": 2,
+     "label": {
+      "d45": 0,
+      "e1": 1,
+      "e2": 0,
+      "e3": 0,
+      "e6": 1,
+      "e7": 0
+     },
+     "modality": 1,
+     "root_doubled": [
+      0,
+      0,
+      2,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scope": 0,
+     "vertex": 55
+    }
+   },
+   {
+    "address": "blake3:c7201dbc72e0c6e90f31730580f9d0304ecc3820b6350d9f8f2f1e9b4aa4cfab",
+    "coordinate": {
+     "class": 11,
+     "context": 3,
+     "label": {
+      "d45": 0,
+      "e1": 1,
+      "e2": 0,
+      "e3": 0,
+      "e6": 1,
+      "e7": 1
+     },
+     "modality": 1,
+     "root_doubled": [
+      0,
+      0,
+      -2,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scope": 0,
+     "vertex": 58
+    }
+   },
+   {
+    "address": "blake3:0ecab4dab41a60c92d425b473daf7ff99edc6461707ae237bf143dd095476f03",
+    "coordinate": {
+     "class": 12,
+     "context": 4,
+     "label": {
+      "d45": 0,
+      "e1": 1,
+      "e2": 1,
+      "e3": 1,
+      "e6": 1,
+      "e7": 0
+     },
+     "modality": 1,
+     "root_doubled": [
+      -2,
+      -2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scope": 0,
+     "vertex": 91
+    }
+   },
+   {
+    "address": "blake3:612421a1672c8af6d2715d8c2f0f2296ab95c8f0fd51103c30bfcf6de335659c",
+    "coordinate": {
+     "class": 13,
+     "context": 5,
+     "label": {
+      "d45": 0,
+      "e1": 1,
+      "e2": 1,
+      "e3": 1,
+      "e6": 1,
+      "e7": 1
+     },
+     "modality": 1,
+     "root_doubled": [
+      -2,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scope": 0,
+     "vertex": 94
+    }
+   },
+   {
+    "address": "blake3:7f68e3403aed6b2c7d8bc09399582b992c4a3d87dbf586fe1ec6a9749354e383",
+    "coordinate": {
+     "class": 14,
+     "context": 6,
+     "label": {
+      "d45": 0,
+      "e1": 0,
+      "e2": 1,
+      "e3": 1,
+      "e6": 0,
+      "e7": 0
+     },
+     "modality": 1,
+     "root_doubled": [
+      0,
+      0,
+      -2,
+      -2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scope": 0,
+     "vertex": 37
+    }
+   },
+   {
+    "address": "blake3:2796877a824d6045966f0fdc043036b2e3b6f8c23028f52ac2f12f19986d1f3d",
+    "coordinate": {
+     "class": 15,
+     "context": 7,
+     "label": {
+      "d45": 0,
+      "e1": 0,
+      "e2": 1,
+      "e3": 1,
+      "e6": 0,
+      "e7": 1
+     },
+     "modality": 1,
+     "root_doubled": [
+      0,
+      0,
+      2,
+      -2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scope": 0,
+     "vertex": 40
+    }
+   },
+   {
+    "address": "blake3:ea316038f6cfde7eb27a1970b2f5db870c361b86b32ddb3492dd6ed5616c3025",
+    "coordinate": {
+     "class": 16,
+     "context": 0,
+     "label": {
+      "d45": 1,
+      "e1": 0,
+      "e2": 0,
+      "e3": 0,
+      "e6": 0,
+      "e7": 0
+     },
+     "modality": 2,
+     "root_doubled": [
+      -2,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scope": 0,
+     "vertex": 2
+    }
+   },
+   {
+    "address": "blake3:0837be9a59069690bf665b4a4ec80690f2ad05bd2d799bc6dbe7ef583bb7bbd9",
+    "coordinate": {
+     "class": 17,
+     "context": 1,
+     "label": {
+      "d45": 1,
+      "e1": 0,
+      "e2": 0,
+      "e3": 0,
+      "e6": 0,
+      "e7": 1
+     },
+     "modality": 2,
+     "root_doubled": [
+      0,
+      2,
+      -2,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scope": 0,
+     "vertex": 5
+    }
+   },
+   {
+    "address": "blake3:c5039faaa1b503f131141f3fc7c6ecb6d58c3f508375f26a84a480d11347a0fa",
+    "coordinate": {
+     "class": 18,
+     "context": 2,
+     "label": {
+      "d45": 1,
+      "e1": 1,
+      "e2": 0,
+      "e3": 0,
+      "e6": 1,
+      "e7": 0
+     },
+     "modality": 2,
+     "root_doubled": [
+      0,
+      -2,
+      0,
+      -2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scope": 0,
+     "vertex": 56
+    }
+   },
+   {
+    "address": "blake3:05b9f9f3502a59bb4d6f0e11612d74441d1d80689c56c35307814075bdb72d7a",
+    "coordinate": {
+     "class": 19,
+     "context": 3,
+     "label": {
+      "d45": 1,
+      "e1": 1,
+      "e2": 0,
+      "e3": 0,
+      "e6": 1,
+      "e7": 1
+     },
+     "modality": 2,
+     "root_doubled": [
+      0,
+      2,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scope": 0,
+     "vertex": 59
+    }
+   },
+   {
+    "address": "blake3:0cdf06a810c0b10bdc13a35ac8804d2139cd61e38ab865294c2292b767ab3869",
+    "coordinate": {
+     "class": 20,
+     "context": 4,
+     "label": {
+      "d45": 1,
+      "e1": 1,
+      "e2": 1,
+      "e3": 1,
+      "e6": 1,
+      "e7": 0
+     },
+     "modality": 2,
+     "root_doubled": [
+      2,
+      0,
+      -2,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scope": 0,
+     "vertex": 92
+    }
+   },
+   {
+    "address": "blake3:2afda63da616c788500ae09150f7278966b001657a096ddc17f3938570f7fa51",
+    "coordinate": {
+     "class": 21,
+     "context": 5,
+     "label": {
+      "d45": 1,
+      "e1": 1,
+      "e2": 1,
+      "e3": 1,
+      "e6": 1,
+      "e7": 1
+     },
+     "modality": 2,
+     "root_doubled": [
+      0,
+      -2,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scope": 0,
+     "vertex": 95
+    }
+   },
+   {
+    "address": "blake3:51c623dda0dd93a21facfdef6fd370914dbe3861ea65dac3f75f23f37d50aab6",
+    "coordinate": {
+     "class": 22,
+     "context": 6,
+     "label": {
+      "d45": 1,
+      "e1": 0,
+      "e2": 1,
+      "e3": 1,
+      "e6": 0,
+      "e7": 0
+     },
+     "modality": 2,
+     "root_doubled": [
+      0,
+      2,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scope": 0,
+     "vertex": 38
+    }
+   },
+   {
+    "address": "blake3:7d0f89e4357d85105991e18cac14a4ff2393c3d47e1e7600d13625214683421e",
+    "coordinate": {
+     "class": 23,
+     "context": 7,
+     "label": {
+      "d45": 1,
+      "e1": 0,
+      "e2": 1,
+      "e3": 1,
+      "e6": 0,
+      "e7": 1
+     },
+     "modality": 2,
+     "root_doubled": [
+      0,
+      -2,
+      -2,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "scope": 0,
+     "vertex": 41
+    }
+   },
+   {
+    "address": "blake3:6768eace1cc43d349c1f0cc404f2afae7ba3066563ed70c22628f4d768f3fb3c",
+    "coordinate": {
+     "class": 24,
+     "context": 0,
+     "label": {
+      "d45": -1,
+      "e1": 0,
+      "e2": 1,
+      "e3": 0,
+      "e6": 0,
+      "e7": 0
+     },
+     "modality": 0,
+     "root_doubled": [
+      1,
+      1,
+      1,
+      -1,
+      1,
+      1,
+      1,
+      -1
+     ],
+     "scope": 1,
+     "vertex": 24
+    }
+   },
+   {
+    "address": "blake3:64a3e71d49062597593d8459e1966c68f89a5431bf9640831400e1d9f1931b15",
+    "coordinate": {
+     "class": 25,
+     "context": 1,
+     "label": {
+      "d45": -1,
+      "e1": 0,
+      "e2": 1,
+      "e3": 0,
+      "e6": 0,
+      "e7": 1
+     },
+     "modality": 0,
+     "root_doubled": [
+      2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+     ],
+     "scope": 1,
+     "vertex": 27
+    }
+   },
+   {
+    "address": "blake3:f782126d9b67bc6337fbff38fdf4ad8697eb0c4042b339fff61dda0f440038df",
+    "coordinate": {
+     "class": 26,
+     "context": 2,
+     "label": {
+      "d45": -1,
+      "e1": 0,
+      "e2": 0,
+      "e3": 0,
+      "e6": 1,
+      "e7": 0
+     },
+     "modality": 0,
+     "root_doubled": [
+      1,
+      -1,
+      1,
+      1,
+      1,
+      -1,
+      1,
+      1
+     ],
+     "scope": 1,
+     "vertex": 6
+    }
+   },
+   {
+    "address": "blake3:55a67ef5b6bd8d87898df5f04cdccf965021c889b8dbf45345af03c9f9fde257",
+    "coordinate": {
+     "class": 27,
+     "context": 3,
+     "label": {
+      "d45": -1,
+      "e1": 0,
+      "e2": 0,
+      "e3": 0,
+      "e6": 1,
+      "e7": 1
+     },
+     "modality": 0,
+     "root_doubled": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      2
+     ],
+     "scope": 1,
+     "vertex": 9
+    }
+   },
+   {
+    "address": "blake3:30511d73176402e15ef8e054e75db7e9198b2d65d088c291cb80ca20881774e6",
+    "coordinate": {
+     "class": 28,
+     "context": 4,
+     "label": {
+      "d45": -1,
+      "e1": 1,
+      "e2": 0,
+      "e3": 1,
+      "e6": 1,
+      "e7": 0
+     },
+     "modality": 0,
+     "root_doubled": [
+      -1,
+      -1,
+      -1,
+      1,
+      -1,
+      -1,
+      -1,
+      1
+     ],
+     "scope": 1,
+     "vertex": 66
+    }
+   },
+   {
+    "address": "blake3:6277bc5b80c93d6fa74bc53ee2d77d15378b229df585115d1f4c33a2b2887a3f",
+    "coordinate": {
+     "class": 29,
+     "context": 5,
+     "label": {
+      "d45": -1,
+      "e1": 1,
+      "e2": 0,
+      "e3": 1,
+      "e6": 1,
+      "e7": 1
+     },
+     "modality": 0,
+     "root_doubled": [
+      -2,
+      0,
+      0,
+      0,
+      -2,
+      0,
+      0,
+      0
+     ],
+     "scope": 1,
+     "vertex": 69
+    }
+   },
+   {
+    "address": "blake3:1595e438ba9bfaf7955f7bb4711a9d06bcbf59bd2a849558af858c36f81ea445",
+    "coordinate": {
+     "class": 30,
+     "context": 6,
+     "label": {
+      "d45": -1,
+      "e1": 1,
+      "e2": 1,
+      "e3": 1,
+      "e6": 0,
+      "e7": 0
+     },
+     "modality": 0,
+     "root_doubled": [
+      -1,
+      1,
+      -1,
+      -1,
+      -1,
+      1,
+      -1,
+      -1
+     ],
+     "scope": 1,
+     "vertex": 84
+    }
+   },
+   {
+    "address": "blake3:36aa46cae8b474f7db1eaa3d097580bcdefab05b05c876772d121f9859eb4419",
+    "coordinate": {
+     "class": 31,
+     "context": 7,
+     "label": {
+      "d45": -1,
+      "e1": 1,
+      "e2": 1,
+      "e3": 1,
+      "e6": 0,
+      "e7": 1
+     },
+     "modality": 0,
+     "root_doubled": [
+      0,
+      0,
+      0,
+      -2,
+      0,
+      0,
+      0,
+      -2
+     ],
+     "scope": 1,
+     "vertex": 87
+    }
+   },
+   {
+    "address": "blake3:f17cee9c3b7b37c5c883ceab89878cae97836a648aa5e2c71ccd5ad069ec5851",
+    "coordinate": {
+     "class": 32,
+     "context": 0,
+     "label": {
+      "d45": 0,
+      "e1": 0,
+      "e2": 1,
+      "e3": 0,
+      "e6": 0,
+      "e7": 0
+     },
+     "modality": 1,
+     "root_doubled": [
+      -1,
+      -1,
+      1,
+      1,
+      -1,
+      -1,
+      1,
+      1
+     ],
+     "scope": 1,
+     "vertex": 25
+    }
+   },
+   {
+    "address": "blake3:a4817710e39101a90870acb6f3699885b85f80b09e16a7435748c316447ed566",
+    "coordinate": {
+     "class": 33,
+     "context": 1,
+     "label": {
+      "d45": 0,
+      "e1": 0,
+      "e2": 1,
+      "e3": 0,
+      "e6": 0,
+      "e7": 1
+     },
+     "modality": 1,
+     "root_doubled": [
+      -1,
+      1,
+      -1,
+      1,
+      -1,
+      1,
+      -1,
+      1
+     ],
+     "scope": 1,
+     "vertex": 28
+    }
+   },
+   {
+    "address": "blake3:73a7ab6b49e855757c821163b352646e50a5ec7b3bb57aca4eeb5419b0fc93d8",
+    "coordinate": {
+     "class": 34,
+     "context": 2,
+     "label": {
+      "d45": 0,
+      "e1": 0,
+      "e2": 0,
+      "e3": 0,
+      "e6": 1,
+      "e7": 0
+     },
+     "modality": 1,
+     "root_doubled": [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+     ],
+     "scope": 1,
+     "vertex": 7
+    }
+   },
+   {
+    "address": "blake3:da144b46b544e5631d72078a5fd2750031ba55054d47440c1d88194e51a85c9d",
+    "coordinate": {
+     "class": 35,
+     "context": 3,
+     "label": {
+      "d45": 0,
+      "e1": 0,
+      "e2": 0,
+      "e3": 0,
+      "e6": 1,
+      "e7": 1
+     },
+     "modality": 1,
+     "root_doubled": [
+      -1,
+      1,
+      1,
+      -1,
+      -1,
+      1,
+      1,
+      -1
+     ],
+     "scope": 1,
+     "vertex": 10
+    }
+   },
+   {
+    "address": "blake3:2ca1d9935414a4bd6fe03eab81abfc838f37ec0578156ee88c37dad73eef16ab",
+    "coordinate": {
+     "class": 36,
+     "context": 4,
+     "label": {
+      "d45": 0,
+      "e1": 1,
+      "e2": 0,
+      "e3": 1,
+      "e6": 1,
+      "e7": 0
+     },
+     "modality": 1,
+     "root_doubled": [
+      1,
+      1,
+      -1,
+      -1,
+      1,
+      1,
+      -1,
+      -1
+     ],
+     "scope": 1,
+     "vertex": 67
+    }
+   },
+   {
+    "address": "blake3:0766cbf27258abd2319a271aaa4e781b14d3393d5f22c578fa7d5606a768801b",
+    "coordinate": {
+     "class": 37,
+     "context": 5,
+     "label": {
+      "d45": 0,
+      "e1": 1,
+      "e2": 0,
+      "e3": 1,
+      "e6": 1,
+      "e7": 1
+     },
+     "modality": 1,
+     "root_doubled": [
+      1,
+      -1,
+      1,
+      -1,
+      1,
+      -1,
+      1,
+      -1
+     ],
+     "scope": 1,
+     "vertex": 70
+    }
+   },
+   {
+    "address": "blake3:5ca2501ca72e8d4901c8553f91e166b99421eb4adabd1d42aabe5b07f11d9c12",
+    "coordinate": {
+     "class": 38,
+     "context": 6,
+     "label": {
+      "d45": 0,
+      "e1": 1,
+      "e2": 1,
+      "e3": 1,
+      "e6": 0,
+      "e7": 0
+     },
+     "modality": 1,
+     "root_doubled": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "scope": 1,
+     "vertex": 85
+    }
+   },
+   {
+    "address": "blake3:38bded701dc26788fb89562bbcb677af9eb653434fc5638ba4715dbdb440413b",
+    "coordinate": {
+     "class": 39,
+     "context": 7,
+     "label": {
+      "d45": 0,
+      "e1": 1,
+      "e2": 1,
+      "e3": 1,
+      "e6": 0,
+      "e7": 1
+     },
+     "modality": 1,
+     "root_doubled": [
+      1,
+      -1,
+      -1,
+      1,
+      1,
+      -1,
+      -1,
+      1
+     ],
+     "scope": 1,
+     "vertex": 88
+    }
+   },
+   {
+    "address": "blake3:0d7cc2048705014ec72c954c9bc9535c3ea383939c0bb7173ac563bdcf651255",
+    "coordinate": {
+     "class": 40,
+     "context": 0,
+     "label": {
+      "d45": 1,
+      "e1": 0,
+      "e2": 1,
+      "e3": 0,
+      "e6": 0,
+      "e7": 0
+     },
+     "modality": 2,
+     "root_doubled": [
+      1,
+      -1,
+      -1,
+      -1,
+      1,
+      -1,
+      -1,
+      -1
+     ],
+     "scope": 1,
+     "vertex": 26
+    }
+   },
+   {
+    "address": "blake3:1bd9eaa1af58eb8cc2534effd1f20128ce5f807a34085d9d9d1400dae429bbe1",
+    "coordinate": {
+     "class": 41,
+     "context": 1,
+     "label": {
+      "d45": 1,
+      "e1": 0,
+      "e2": 1,
+      "e3": 0,
+      "e6": 0,
+      "e7": 1
+     },
+     "modality": 2,
+     "root_doubled": [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0
+     ],
+     "scope": 1,
+     "vertex": 29
+    }
+   },
+   {
+    "address": "blake3:18f0b4d906237a93b12a1c340ef78427d2924f08f0c15e37c26632f4b5623051",
+    "coordinate": {
+     "class": 42,
+     "context": 2,
+     "label": {
+      "d45": 1,
+      "e1": 0,
+      "e2": 0,
+      "e3": 0,
+      "e6": 1,
+      "e7": 0
+     },
+     "modality": 2,
+     "root_doubled": [
+      1,
+      1,
+      -1,
+      1,
+      1,
+      1,
+      -1,
+      1
+     ],
+     "scope": 1,
+     "vertex": 8
+    }
+   },
+   {
+    "address": "blake3:ecf467b782373b1dabcdce5632f048b90cb9ff7192a949ec2bd4c593f6f3de57",
+    "coordinate": {
+     "class": 43,
+     "context": 3,
+     "label": {
+      "d45": 1,
+      "e1": 0,
+      "e2": 0,
+      "e3": 0,
+      "e6": 1,
+      "e7": 1
+     },
+     "modality": 2,
+     "root_doubled": [
+      0,
+      -2,
+      0,
+      0,
+      0,
+      -2,
+      0,
+      0
+     ],
+     "scope": 1,
+     "vertex": 11
+    }
+   },
+   {
+    "address": "blake3:0bd7a47ecbdc5838fcc7ac5b53a48a815bffb3941f37f667e0261251287f0251",
+    "coordinate": {
+     "class": 44,
+     "context": 4,
+     "label": {
+      "d45": 1,
+      "e1": 1,
+      "e2": 0,
+      "e3": 1,
+      "e6": 1,
+      "e7": 0
+     },
+     "modality": 2,
+     "root_doubled": [
+      -1,
+      1,
+      1,
+      1,
+      -1,
+      1,
+      1,
+      1
+     ],
+     "scope": 1,
+     "vertex": 68
+    }
+   },
+   {
+    "address": "blake3:097633eff75b72474e253c6413b06424953dedcd9ecebd92ad4d5256b879aab3",
+    "coordinate": {
+     "class": 45,
+     "context": 5,
+     "label": {
+      "d45": 1,
+      "e1": 1,
+      "e2": 0,
+      "e3": 1,
+      "e6": 1,
+      "e7": 1
+     },
+     "modality": 2,
+     "root_doubled": [
+      0,
+      0,
+      -2,
+      0,
+      0,
+      0,
+      -2,
+      0
+     ],
+     "scope": 1,
+     "vertex": 71
+    }
+   },
+   {
+    "address": "blake3:335c892973a06d2709d31f9fb5e0a45b09d38f6b123fa1b40bd4225747e06466",
+    "coordinate": {
+     "class": 46,
+     "context": 6,
+     "label": {
+      "d45": 1,
+      "e1": 1,
+      "e2": 1,
+      "e3": 1,
+      "e6": 0,
+      "e7": 0
+     },
+     "modality": 2,
+     "root_doubled": [
+      -1,
+      -1,
+      1,
+      -1,
+      -1,
+      -1,
+      1,
+      -1
+     ],
+     "scope": 1,
+     "vertex": 86
+    }
+   },
+   {
+    "address": "blake3:216bcc3363560666dd5e6238a82c17563e5d9b9ff26fb09788a4121f219b079b",
+    "coordinate": {
+     "class": 47,
+     "context": 7,
+     "label": {
+      "d45": 1,
+      "e1": 1,
+      "e2": 1,
+      "e3": 1,
+      "e6": 0,
+      "e7": 1
+     },
+     "modality": 2,
+     "root_doubled": [
+      0,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0
+     ],
+     "scope": 1,
+     "vertex": 89
+    }
+   },
+   {
+    "address": "blake3:4cc0dc5c6dad00ae8271208335dd1da8f0ea00addfc47175d35f9ce30e6e86d3",
+    "coordinate": {
+     "class": 48,
+     "context": 0,
+     "label": {
+      "d45": -1,
+      "e1": 1,
+      "e2": 1,
+      "e3": 0,
+      "e6": 0,
+      "e7": 0
+     },
+     "modality": 0,
+     "root_doubled": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      -2,
+      0,
+      2
+     ],
+     "scope": 2,
+     "vertex": 72
+    }
+   },
+   {
+    "address": "blake3:3d9ef4c775c674aa60307d94e046b748f58ef2c6628da8188858b65211b46dff",
+    "coordinate": {
+     "class": 49,
+     "context": 1,
+     "label": {
+      "d45": -1,
+      "e1": 1,
+      "e2": 1,
+      "e3": 0,
+      "e6": 0,
+      "e7": 1
+     },
+     "modality": 0,
+     "root_doubled": [
+      0,
+      0,
+      0,
+      0,
+      -2,
+      0,
+      0,
+      2
+     ],
+     "scope": 2,
+     "vertex": 75
+    }
+   },
+   {
+    "address": "blake3:f9471b87e39b4371642dbbc1ddfbfaf5a3172ca0afc934565f0784755c5dc8a5",
+    "coordinate": {
+     "class": 50,
+     "context": 2,
+     "label": {
+      "d45": -1,
+      "e1": 0,
+      "e2": 1,
+      "e3": 0,
+      "e6": 1,
+      "e7": 0
+     },
+     "modality": 0,
+     "root_doubled": [
+      0,
+      0,
+      0,
+      0,
+      -2,
+      0,
+      -2,
+      0
+     ],
+     "scope": 2,
+     "vertex": 30
+    }
+   },
+   {
+    "address": "blake3:7df2e8790cce0442e1407382ee6510a92ad311d5e22303cbcfca6f21e003fd85",
+    "coordinate": {
+     "class": 51,
+     "context": 3,
+     "label": {
+      "d45": -1,
+      "e1": 0,
+      "e2": 1,
+      "e3": 0,
+      "e6": 1,
+      "e7": 1
+     },
+     "modality": 0,
+     "root_doubled": [
+      0,
+      0,
+      0,
+      0,
+      -2,
+      0,
+      0,
+      -2
+     ],
+     "scope": 2,
+     "vertex": 33
+    }
+   },
+   {
+    "address": "blake3:bc74d700a7e1f460b55d0d7109d731501f5e9d354c28b11a56e9476bb16b0ed8",
+    "coordinate": {
+     "class": 52,
+     "context": 4,
+     "label": {
+      "d45": -1,
+      "e1": 0,
+      "e2": 0,
+      "e3": 1,
+      "e6": 1,
+      "e7": 0
+     },
+     "modality": 0,
+     "root_doubled": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      -2
+     ],
+     "scope": 2,
+     "vertex": 18
+    }
+   },
+   {
+    "address": "blake3:e59af66582cffbff3bda2c46103a69e76104ed9643466cfbfd21d49f5974601f",
+    "coordinate": {
+     "class": 53,
+     "context": 5,
+     "label": {
+      "d45": -1,
+      "e1": 0,
+      "e2": 0,
+      "e3": 1,
+      "e6": 1,
+      "e7": 1
+     },
+     "modality": 0,
+     "root_doubled": [
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      -2
+     ],
+     "scope": 2,
+     "vertex": 21
+    }
+   },
+   {
+    "address": "blake3:3f82bb307c8d06d278da6f38473f79066886086b39a205969aae77f9e4c2e00e",
+    "coordinate": {
+     "class": 54,
+     "context": 6,
+     "label": {
+      "d45": -1,
+      "e1": 1,
+      "e2": 0,
+      "e3": 1,
+      "e6": 0,
+      "e7": 0
+     },
+     "modality": 0,
+     "root_doubled": [
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      2,
+      0
+     ],
+     "scope": 2,
+     "vertex": 60
+    }
+   },
+   {
+    "address": "blake3:3c1f8d66857037e7ad439518a9c29ba2c090a691ba24fa770e204f79574dd3bd",
+    "coordinate": {
+     "class": 55,
+     "context": 7,
+     "label": {
+      "d45": -1,
+      "e1": 1,
+      "e2": 0,
+      "e3": 1,
+      "e6": 0,
+      "e7": 1
+     },
+     "modality": 0,
+     "root_doubled": [
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      2
+     ],
+     "scope": 2,
+     "vertex": 63
+    }
+   },
+   {
+    "address": "blake3:851d9380d44ebe8d38c764d39c8007a4acc0ce44bb888a427fc2b85eb602e3db",
+    "coordinate": {
+     "class": 56,
+     "context": 0,
+     "label": {
+      "d45": 0,
+      "e1": 1,
+      "e2": 1,
+      "e3": 0,
+      "e6": 0,
+      "e7": 0
+     },
+     "modality": 1,
+     "root_doubled": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -2,
+      -2
+     ],
+     "scope": 2,
+     "vertex": 73
+    }
+   },
+   {
+    "address": "blake3:aa084f97a27640cf438aafcf320e802d13c03ca0d7498cc59e4dd5eaef37f239",
+    "coordinate": {
+     "class": 57,
+     "context": 1,
+     "label": {
+      "d45": 0,
+      "e1": 1,
+      "e2": 1,
+      "e3": 0,
+      "e6": 0,
+      "e7": 1
+     },
+     "modality": 1,
+     "root_doubled": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      -2
+     ],
+     "scope": 2,
+     "vertex": 76
+    }
+   },
+   {
+    "address": "blake3:c1cb43050b88f8433d19a625f92538c443836a431f76d78ad9c016491822d9b4",
+    "coordinate": {
+     "class": 58,
+     "context": 2,
+     "label": {
+      "d45": 0,
+      "e1": 0,
+      "e2": 1,
+      "e3": 0,
+      "e6": 1,
+      "e7": 0
+     },
+     "modality": 1,
+     "root_doubled": [
+      0,
+      0,
+      0,
+      0,
+      2,
+      2,
+      0,
+      0
+     ],
+     "scope": 2,
+     "vertex": 31
+    }
+   },
+   {
+    "address": "blake3:bd02121b484c01f4cbe1d1c3389ed86a18340f3b603f6d659c0a2878849557d1",
+    "coordinate": {
+     "class": 59,
+     "context": 3,
+     "label": {
+      "d45": 0,
+      "e1": 0,
+      "e2": 1,
+      "e3": 0,
+      "e6": 1,
+      "e7": 1
+     },
+     "modality": 1,
+     "root_doubled": [
+      0,
+      0,
+      0,
+      0,
+      2,
+      -2,
+      0,
+      0
+     ],
+     "scope": 2,
+     "vertex": 34
+    }
+   },
+   {
+    "address": "blake3:a92a6531686ab862c7aff2f8ef43324c873c8a8978a39ac835580a10b2b888f2",
+    "coordinate": {
+     "class": 60,
+     "context": 4,
+     "label": {
+      "d45": 0,
+      "e1": 0,
+      "e2": 0,
+      "e3": 1,
+      "e6": 1,
+      "e7": 0
+     },
+     "modality": 1,
+     "root_doubled": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      2
+     ],
+     "scope": 2,
+     "vertex": 19
+    }
+   },
+   {
+    "address": "blake3:7892eff4f1c3da02af30946588412c3451ce0227ae2acc1efc2d369dddef55d7",
+    "coordinate": {
+     "class": 61,
+     "context": 5,
+     "label": {
+      "d45": 0,
+      "e1": 0,
+      "e2": 0,
+      "e3": 1,
+      "e6": 1,
+      "e7": 1
+     },
+     "modality": 1,
+     "root_doubled": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -2,
+      2
+     ],
+     "scope": 2,
+     "vertex": 22
+    }
+   },
+   {
+    "address": "blake3:48883818d09e69ec3614a06c1533e2fbf1abd4afb2422ccd94d9c85dbae33d89",
+    "coordinate": {
+     "class": 62,
+     "context": 6,
+     "label": {
+      "d45": 0,
+      "e1": 1,
+      "e2": 0,
+      "e3": 1,
+      "e6": 0,
+      "e7": 0
+     },
+     "modality": 1,
+     "root_doubled": [
+      0,
+      0,
+      0,
+      0,
+      -2,
+      -2,
+      0,
+      0
+     ],
+     "scope": 2,
+     "vertex": 61
+    }
+   },
+   {
+    "address": "blake3:92e1d99c11ae5d937bde2cd096463278ae06a13c610da0ebfabd21a8cf1cf4fb",
+    "coordinate": {
+     "class": 63,
+     "context": 7,
+     "label": {
+      "d45": 0,
+      "e1": 1,
+      "e2": 0,
+      "e3": 1,
+      "e6": 0,
+      "e7": 1
+     },
+     "modality": 1,
+     "root_doubled": [
+      0,
+      0,
+      0,
+      0,
+      -2,
+      2,
+      0,
+      0
+     ],
+     "scope": 2,
+     "vertex": 64
+    }
+   },
+   {
+    "address": "blake3:25d0163886520dd6125b1fda49327ca29296716291eeabc8bf328bb8e41e3998",
+    "coordinate": {
+     "class": 64,
+     "context": 0,
+     "label": {
+      "d45": 1,
+      "e1": 1,
+      "e2": 1,
+      "e3": 0,
+      "e6": 0,
+      "e7": 0
+     },
+     "modality": 2,
+     "root_doubled": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      2
+     ],
+     "scope": 2,
+     "vertex": 74
+    }
+   },
+   {
+    "address": "blake3:b4cb90298619b92d29ff641c0ef41a09eae05b4404bbfbc426b17cabc07948ce",
+    "coordinate": {
+     "class": 65,
+     "context": 1,
+     "label": {
+      "d45": 1,
+      "e1": 1,
+      "e2": 1,
+      "e3": 0,
+      "e6": 0,
+      "e7": 1
+     },
+     "modality": 2,
+     "root_doubled": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      -2,
+      -2,
+      0
+     ],
+     "scope": 2,
+     "vertex": 77
+    }
+   },
+   {
+    "address": "blake3:08250ffdd6969bde7004b653a9948ee4e241239ad54ad388ad4928843d8de9fc",
+    "coordinate": {
+     "class": 66,
+     "context": 2,
+     "label": {
+      "d45": 1,
+      "e1": 0,
+      "e2": 1,
+      "e3": 0,
+      "e6": 1,
+      "e7": 0
+     },
+     "modality": 2,
+     "root_doubled": [
+      0,
+      0,
+      0,
+      0,
+      -2,
+      0,
+      2,
+      0
+     ],
+     "scope": 2,
+     "vertex": 32
+    }
+   },
+   {
+    "address": "blake3:92d29595bcc9bd04395860473ec1149c834e4ce296d54ac605aaebf334449ca6",
+    "coordinate": {
+     "class": 67,
+     "context": 3,
+     "label": {
+      "d45": 1,
+      "e1": 0,
+      "e2": 1,
+      "e3": 0,
+      "e6": 1,
+      "e7": 1
+     },
+     "modality": 2,
+     "root_doubled": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      -2,
+      0
+     ],
+     "scope": 2,
+     "vertex": 35
+    }
+   },
+   {
+    "address": "blake3:a2a6fcafb146b1da6b87296de5a92ceebcde5056a3cadbe8459dffd07b090743",
+    "coordinate": {
+     "class": 68,
+     "context": 4,
+     "label": {
+      "d45": 1,
+      "e1": 0,
+      "e2": 0,
+      "e3": 1,
+      "e6": 1,
+      "e7": 0
+     },
+     "modality": 2,
+     "root_doubled": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      -2,
+      0,
+      -2
+     ],
+     "scope": 2,
+     "vertex": 20
+    }
+   },
+   {
+    "address": "blake3:aa57cbfc8f444d21866aac02ae7e2e56ecace031c59c4ab62e75fa09ed0e024b",
+    "coordinate": {
+     "class": 69,
+     "context": 5,
+     "label": {
+      "d45": 1,
+      "e1": 0,
+      "e2": 0,
+      "e3": 1,
+      "e6": 1,
+      "e7": 1
+     },
+     "modality": 2,
+     "root_doubled": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      2,
+      0
+     ],
+     "scope": 2,
+     "vertex": 23
+    }
+   },
+   {
+    "address": "blake3:a4cf133656ee283090a49da974218c20943cb56f33e4cbcf647e7cda0bb39778",
+    "coordinate": {
+     "class": 70,
+     "context": 6,
+     "label": {
+      "d45": 1,
+      "e1": 1,
+      "e2": 0,
+      "e3": 1,
+      "e6": 0,
+      "e7": 0
+     },
+     "modality": 2,
+     "root_doubled": [
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      -2,
+      0
+     ],
+     "scope": 2,
+     "vertex": 62
+    }
+   },
+   {
+    "address": "blake3:0a92f5846fbac33062f2a60516b7ac9d303a87a9c69d9169f7493c6411fcb991",
+    "coordinate": {
+     "class": 71,
+     "context": 7,
+     "label": {
+      "d45": 1,
+      "e1": 1,
+      "e2": 0,
+      "e3": 1,
+      "e6": 0,
+      "e7": 1
+     },
+     "modality": 2,
+     "root_doubled": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      -2,
+      2,
+      0
+     ],
+     "scope": 2,
+     "vertex": 65
+    }
+   },
+   {
+    "address": "blake3:bba95bbff20a91e94af9b8cb7df96c9499a426804895b6feb0a5a6e123dffa68",
+    "coordinate": {
+     "class": 72,
+     "context": 0,
+     "label": {
+      "d45": -1,
+      "e1": 1,
+      "e2": 0,
+      "e3": 0,
+      "e6": 0,
+      "e7": 0
+     },
+     "modality": 0,
+     "root_doubled": [
+      1,
+      -1,
+      1,
+      1,
+      -1,
+      1,
+      -1,
+      -1
+     ],
+     "scope": 3,
+     "vertex": 48
+    }
+   },
+   {
+    "address": "blake3:58d3ac06912062b1ef48a583b767236baea2832ae718bb245b32e0415e1fe224",
+    "coordinate": {
+     "class": 73,
+     "context": 1,
+     "label": {
+      "d45": -1,
+      "e1": 1,
+      "e2": 0,
+      "e3": 0,
+      "e6": 0,
+      "e7": 1
+     },
+     "modality": 0,
+     "root_doubled": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      -2
+     ],
+     "scope": 3,
+     "vertex": 51
+    }
+   },
+   {
+    "address": "blake3:8a181a00d83b3f174b2465645f748a50bae03d3ea29971d6fd853b7d08091dcc",
+    "coordinate": {
+     "class": 74,
+     "context": 2,
+     "label": {
+      "d45": -1,
+      "e1": 1,
+      "e2": 1,
+      "e3": 0,
+      "e6": 1,
+      "e7": 0
+     },
+     "modality": 0,
+     "root_doubled": [
+      -1,
+      -1,
+      -1,
+      1,
+      1,
+      1,
+      1,
+      -1
+     ],
+     "scope": 3,
+     "vertex": 78
+    }
+   },
+   {
+    "address": "blake3:d174232476ea882f0af81a5c5f7d61597599f318abe3235515582b97e89fe4a1",
+    "coordinate": {
+     "class": 75,
+     "context": 3,
+     "label": {
+      "d45": -1,
+      "e1": 1,
+      "e2": 1,
+      "e3": 0,
+      "e6": 1,
+      "e7": 1
+     },
+     "modality": 0,
+     "root_doubled": [
+      -2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+     ],
+     "scope": 3,
+     "vertex": 81
+    }
+   },
+   {
+    "address": "blake3:beebb217c1765beeeb2cd5514b2a84ac520d276e18fbd3c948e45b4a0511eaa4",
+    "coordinate": {
+     "class": 76,
+     "context": 4,
+     "label": {
+      "d45": -1,
+      "e1": 0,
+      "e2": 1,
+      "e3": 1,
+      "e6": 1,
+      "e7": 0
+     },
+     "modality": 0,
+     "root_doubled": [
+      -1,
+      1,
+      -1,
+      -1,
+      1,
+      -1,
+      1,
+      1
+     ],
+     "scope": 3,
+     "vertex": 42
+    }
+   },
+   {
+    "address": "blake3:bba12f95d10871906b7b3b55b9817820ace86fb966897bc7b47eed49f2ac283e",
+    "coordinate": {
+     "class": 77,
+     "context": 5,
+     "label": {
+      "d45": -1,
+      "e1": 0,
+      "e2": 1,
+      "e3": 1,
+      "e6": 1,
+      "e7": 1
+     },
+     "modality": 0,
+     "root_doubled": [
+      0,
+      0,
+      0,
+      -2,
+      0,
+      0,
+      0,
+      2
+     ],
+     "scope": 3,
+     "vertex": 45
+    }
+   },
+   {
+    "address": "blake3:050eabba150b89c2527c9a42c1cc686adc6a55eacab72ae0d91e364d275ef0af",
+    "coordinate": {
+     "class": 78,
+     "context": 6,
+     "label": {
+      "d45": -1,
+      "e1": 0,
+      "e2": 0,
+      "e3": 1,
+      "e6": 0,
+      "e7": 0
+     },
+     "modality": 0,
+     "root_doubled": [
+      1,
+      1,
+      1,
+      -1,
+      -1,
+      -1,
+      -1,
+      1
+     ],
+     "scope": 3,
+     "vertex": 12
+    }
+   },
+   {
+    "address": "blake3:eaccc95cea3bfc0dea8af6c48431870ed0827d25df1b44ade55b248f38ba3c11",
+    "coordinate": {
+     "class": 79,
+     "context": 7,
+     "label": {
+      "d45": -1,
+      "e1": 0,
+      "e2": 0,
+      "e3": 1,
+      "e6": 0,
+      "e7": 1
+     },
+     "modality": 0,
+     "root_doubled": [
+      2,
+      0,
+      0,
+      0,
+      -2,
+      0,
+      0,
+      0
+     ],
+     "scope": 3,
+     "vertex": 15
+    }
+   },
+   {
+    "address": "blake3:790c4624426a669885e7eb9e57b556187267defd853746630a4bed44dc1a2c9d",
+    "coordinate": {
+     "class": 80,
+     "context": 0,
+     "label": {
+      "d45": 0,
+      "e1": 1,
+      "e2": 0,
+      "e3": 0,
+      "e6": 0,
+      "e7": 0
+     },
+     "modality": 1,
+     "root_doubled": [
+      -1,
+      -1,
+      -1,
+      -1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "scope": 3,
+     "vertex": 49
+    }
+   },
+   {
+    "address": "blake3:7e07d72645b0a9c95e3160843e5c5156b7c5a4413537c2f1ac39aea48d752f6f",
+    "coordinate": {
+     "class": 81,
+     "context": 1,
+     "label": {
+      "d45": 0,
+      "e1": 1,
+      "e2": 0,
+      "e3": 0,
+      "e6": 0,
+      "e7": 1
+     },
+     "modality": 1,
+     "root_doubled": [
+      -1,
+      1,
+      1,
+      -1,
+      1,
+      -1,
+      -1,
+      1
+     ],
+     "scope": 3,
+     "vertex": 52
+    }
+   },
+   {
+    "address": "blake3:7174040e22b65ea7e8199c4e5e0de07a3f454f7a6a829e27247658121b90485a",
+    "coordinate": {
+     "class": 82,
+     "context": 2,
+     "label": {
+      "d45": 0,
+      "e1": 1,
+      "e2": 1,
+      "e3": 0,
+      "e6": 1,
+      "e7": 0
+     },
+     "modality": 1,
+     "root_doubled": [
+      1,
+      1,
+      -1,
+      -1,
+      -1,
+      -1,
+      1,
+      1
+     ],
+     "scope": 3,
+     "vertex": 79
+    }
+   },
+   {
+    "address": "blake3:64d1f75200775b6de38d06b8916ae67998b42fcb0b8a67bcd57b06cc1d3580de",
+    "coordinate": {
+     "class": 83,
+     "context": 3,
+     "label": {
+      "d45": 0,
+      "e1": 1,
+      "e2": 1,
+      "e3": 0,
+      "e6": 1,
+      "e7": 1
+     },
+     "modality": 1,
+     "root_doubled": [
+      1,
+      -1,
+      1,
+      -1,
+      -1,
+      1,
+      -1,
+      1
+     ],
+     "scope": 3,
+     "vertex": 82
+    }
+   },
+   {
+    "address": "blake3:c1e178b93a15eb5e762d81fd868f746d525f84b868777874c18b3da5aad6d29f",
+    "coordinate": {
+     "class": 84,
+     "context": 4,
+     "label": {
+      "d45": 0,
+      "e1": 0,
+      "e2": 1,
+      "e3": 1,
+      "e6": 1,
+      "e7": 0
+     },
+     "modality": 1,
+     "root_doubled": [
+      1,
+      1,
+      1,
+      1,
+      -1,
+      -1,
+      -1,
+      -1
+     ],
+     "scope": 3,
+     "vertex": 43
+    }
+   },
+   {
+    "address": "blake3:43fb96df03ac73a5e6c2c5f9bcdd4fd69a351768de382357dc6339105d1cc9d2",
+    "coordinate": {
+     "class": 85,
+     "context": 5,
+     "label": {
+      "d45": 0,
+      "e1": 0,
+      "e2": 1,
+      "e3": 1,
+      "e6": 1,
+      "e7": 1
+     },
+     "modality": 1,
+     "root_doubled": [
+      1,
+      -1,
+      -1,
+      1,
+      -1,
+      1,
+      1,
+      -1
+     ],
+     "scope": 3,
+     "vertex": 46
+    }
+   },
+   {
+    "address": "blake3:2a04846c5b6817c19312cc90f6eddbe5395d7004a21d9b1f3564fe33cdd943b7",
+    "coordinate": {
+     "class": 86,
+     "context": 6,
+     "label": {
+      "d45": 0,
+      "e1": 0,
+      "e2": 0,
+      "e3": 1,
+      "e6": 0,
+      "e7": 0
+     },
+     "modality": 1,
+     "root_doubled": [
+      -1,
+      -1,
+      1,
+      1,
+      1,
+      1,
+      -1,
+      -1
+     ],
+     "scope": 3,
+     "vertex": 13
+    }
+   },
+   {
+    "address": "blake3:47414837444930e203930c1aa24b11b2b2faedb11d5534c6111fe101fce5b281",
+    "coordinate": {
+     "class": 87,
+     "context": 7,
+     "label": {
+      "d45": 0,
+      "e1": 0,
+      "e2": 0,
+      "e3": 1,
+      "e6": 0,
+      "e7": 1
+     },
+     "modality": 1,
+     "root_doubled": [
+      -1,
+      1,
+      -1,
+      1,
+      1,
+      -1,
+      1,
+      -1
+     ],
+     "scope": 3,
+     "vertex": 16
+    }
+   },
+   {
+    "address": "blake3:681382723e2396c3485e8842bdd630379c96dac771ce46b4ef0ab64e6b6547cb",
+    "coordinate": {
+     "class": 88,
+     "context": 0,
+     "label": {
+      "d45": 1,
+      "e1": 1,
+      "e2": 0,
+      "e3": 0,
+      "e6": 0,
+      "e7": 0
+     },
+     "modality": 2,
+     "root_doubled": [
+      1,
+      1,
+      -1,
+      1,
+      -1,
+      -1,
+      1,
+      -1
+     ],
+     "scope": 3,
+     "vertex": 50
+    }
+   },
+   {
+    "address": "blake3:ebde9bac561f27914c1954ed4ee95c1dd9dc599c49f1a9a18fe032de38154d68",
+    "coordinate": {
+     "class": 89,
+     "context": 1,
+     "label": {
+      "d45": 1,
+      "e1": 1,
+      "e2": 0,
+      "e3": 0,
+      "e6": 0,
+      "e7": 1
+     },
+     "modality": 2,
+     "root_doubled": [
+      0,
+      -2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0
+     ],
+     "scope": 3,
+     "vertex": 53
+    }
+   },
+   {
+    "address": "blake3:f9e3a2afa514ebad6dde44c406645bda4ad71d31e661e3a47c06d0c6f82d4b3a",
+    "coordinate": {
+     "class": 90,
+     "context": 2,
+     "label": {
+      "d45": 1,
+      "e1": 1,
+      "e2": 1,
+      "e3": 0,
+      "e6": 1,
+      "e7": 0
+     },
+     "modality": 2,
+     "root_doubled": [
+      -1,
+      1,
+      1,
+      1,
+      1,
+      -1,
+      -1,
+      -1
+     ],
+     "scope": 3,
+     "vertex": 80
+    }
+   },
+   {
+    "address": "blake3:ff3e94b62ab130f5ebd0f67d276cfd8503d53c01da257cad214d12f7405aa803",
+    "coordinate": {
+     "class": 91,
+     "context": 3,
+     "label": {
+      "d45": 1,
+      "e1": 1,
+      "e2": 1,
+      "e3": 0,
+      "e6": 1,
+      "e7": 1
+     },
+     "modality": 2,
+     "root_doubled": [
+      0,
+      0,
+      -2,
+      0,
+      0,
+      0,
+      2,
+      0
+     ],
+     "scope": 3,
+     "vertex": 83
+    }
+   },
+   {
+    "address": "blake3:dae9ad23599a9a642876b50c943a5b42944bda0c177d70c9401de3e9dc35c2b5",
+    "coordinate": {
+     "class": 92,
+     "context": 4,
+     "label": {
+      "d45": 1,
+      "e1": 0,
+      "e2": 1,
+      "e3": 1,
+      "e6": 1,
+      "e7": 0
+     },
+     "modality": 2,
+     "root_doubled": [
+      -1,
+      -1,
+      1,
+      -1,
+      1,
+      1,
+      -1,
+      1
+     ],
+     "scope": 3,
+     "vertex": 44
+    }
+   },
+   {
+    "address": "blake3:563c34efd79006cc215561da7e8fb806f29c5d9f59519ab2133d0f8103ad7b24",
+    "coordinate": {
+     "class": 93,
+     "context": 5,
+     "label": {
+      "d45": 1,
+      "e1": 0,
+      "e2": 1,
+      "e3": 1,
+      "e6": 1,
+      "e7": 1
+     },
+     "modality": 2,
+     "root_doubled": [
+      0,
+      2,
+      0,
+      0,
+      0,
+      -2,
+      0,
+      0
+     ],
+     "scope": 3,
+     "vertex": 47
+    }
+   },
+   {
+    "address": "blake3:ad286e711ac022c6b713c574d38afc4fdbdd61d09f4ca9cbf717a1c0eb1a5cbc",
+    "coordinate": {
+     "class": 94,
+     "context": 6,
+     "label": {
+      "d45": 1,
+      "e1": 0,
+      "e2": 0,
+      "e3": 1,
+      "e6": 0,
+      "e7": 0
+     },
+     "modality": 2,
+     "root_doubled": [
+      1,
+      -1,
+      -1,
+      -1,
+      -1,
+      1,
+      1,
+      1
+     ],
+     "scope": 3,
+     "vertex": 14
+    }
+   },
+   {
+    "address": "blake3:74106ad02193579409035c9b11f1e983428301cefea79f9fb94c4bbf4044d04e",
+    "coordinate": {
+     "class": 95,
+     "context": 7,
+     "label": {
+      "d45": 1,
+      "e1": 0,
+      "e2": 0,
+      "e3": 1,
+      "e6": 0,
+      "e7": 1
+     },
+     "modality": 2,
+     "root_doubled": [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      -2,
+      0
+     ],
+     "scope": 3,
+     "vertex": 17
+    }
+   }
+  ],
+  "parameters": {
+   "O": 8,
+   "T": 3,
+   "q": 4
+  },
+  "spec": "atlas-core/draft-1"
+ }
+}
