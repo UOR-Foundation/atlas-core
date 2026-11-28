@@ -88,7 +88,13 @@ The 4,608 pairs that can play the two rotations fall into 16 classes under the s
 
 Definition. From the table of inner products alone: build a spanning sequence of cells by always taking the least new row of inner products that raises the rank, keeping every tie; order all cells by their inner products with that sequence; take the least resulting table. The result does not depend on the order of the cells or on any rotation of the vectors, so its address belongs to the object and not to one way of writing it down.
 
-Status: the procedure is written ([census3.py](work/scripts/census3.py)) and its run had not finished when this document was written. No address is claimed. The address recorded so far, `blake3:b5f1bc92...535b47`, is of one presentation (the cell list in class order).
+Result (computed, [census3.py](work/scripts/census3.py)):
+
+- Canonical address of the Atlas: `blake3:d97353491d1c9b7e6a353d192e80e36932365fd6501614ed8f012f078f5897b5`.
+- It came out the same from three other presentations of the object: the cells shuffled, the coordinates permuted and sign-flipped, and the whole set negated and reversed.
+- 73,728 spanning sequences tie at the end. That is 8 x 9,216, a multiple of the symmetry count, as it must be if every symmetry carries one tied sequence to another. This is an independent consistency check on the count 9,216.
+
+Not proved: that the procedure returns the same table for every possible presentation. That is a statement about the procedure, tested here on four presentations. The earlier address, `blake3:b5f1bc92...535b47`, is of one presentation (the cell list in class order).
 
 ## 6. Audit of the parameters and transforms in the sources
 
@@ -142,5 +148,4 @@ Open questions:
 
 - What is the object made of the 11 kinds of pairs? It is finer than the inner products and may have a known name.
 - Which of the 36 twisted reflections, if any, is the one the specification means?
-- The canonical form's address.
 - Whether the 54 right-angle neighbours, split 2, 6, 6, 16, 24, are explained entirely by the block systems.
