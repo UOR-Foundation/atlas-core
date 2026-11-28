@@ -1,0 +1,182 @@
+\begin{lexlean}{Results}
+\useglossary{lexlean.std.bool@1.2.0}
+\useglossary{lexlean.std.nat@1.2.0}
+\useglossary{prism.arch@1.0.0}
+\importmodule{Verdict}
+\title{Text application model}
+\begin{semanticmodule}
+definition{name: tenths, parameters: [num : Nat, den : Nat], result: Nat, body: (prim quotient ((prim multiply 2000 num : Nat) + den) (prim multiply 2 den : Nat) 0 : Nat)}
+
+definition{name: larger, parameters: [x : Nat, y : Nat], result: Nat, body: (if (x <? y) then y else x)}
+
+definition{name: rotation0, parameters: [], result: Nat, body: (tenths (((prim multiply (prim multiply 10 75 : Nat) 66 : Nat) + (prim multiply (prim multiply 4 84 : Nat) 66 : Nat)) + (prim multiply (prim multiply 5 84 : Nat) 75 : Nat)) (prim multiply (prim multiply (prim multiply 3 84 : Nat) 75 : Nat) 66 : Nat))}
+
+definition{name: ceiling0, parameters: [], result: Nat, body: (tenths (((prim multiply (prim multiply 41 75 : Nat) 66 : Nat) + (prim multiply (prim multiply 47 84 : Nat) 66 : Nat)) + (prim multiply (prim multiply 40 84 : Nat) 75 : Nat)) (prim multiply (prim multiply (prim multiply 3 84 : Nat) 75 : Nat) 66 : Nat))}
+
+definition{name: random0, parameters: [], result: Nat, body: (tenths (((prim multiply (prim multiply 8 75 : Nat) 66 : Nat) + (prim multiply (prim multiply 4 84 : Nat) 66 : Nat)) + (prim multiply (prim multiply 7 84 : Nat) 75 : Nat)) (prim multiply (prim multiply (prim multiply 3 84 : Nat) 75 : Nat) 66 : Nat))}
+
+definition{name: shuffled0, parameters: [], result: Nat, body: (tenths (((prim multiply (prim multiply 6 75 : Nat) 66 : Nat) + (prim multiply (prim multiply 3 84 : Nat) 66 : Nat)) + (prim multiply (prim multiply 7 84 : Nat) 75 : Nat)) (prim multiply (prim multiply (prim multiply 3 84 : Nat) 75 : Nat) 66 : Nat))}
+
+definition{name: control0, parameters: [], result: Nat, body: (larger (random0) (shuffled0))}
+
+definition{name: pair0, parameters: [], result: Bool, body: (Verdict::pairPasses (rotation0) (control0) (ceiling0))}
+
+definition{name: rotation1, parameters: [], result: Nat, body: (tenths (((prim multiply (prim multiply 10 35 : Nat) 38 : Nat) + (prim multiply (prim multiply 9 41 : Nat) 38 : Nat)) + (prim multiply (prim multiply 13 41 : Nat) 35 : Nat)) (prim multiply (prim multiply (prim multiply 3 41 : Nat) 35 : Nat) 38 : Nat))}
+
+definition{name: ceiling1, parameters: [], result: Nat, body: (tenths (((prim multiply (prim multiply 16 35 : Nat) 38 : Nat) + (prim multiply (prim multiply 16 41 : Nat) 38 : Nat)) + (prim multiply (prim multiply 20 41 : Nat) 35 : Nat)) (prim multiply (prim multiply (prim multiply 3 41 : Nat) 35 : Nat) 38 : Nat))}
+
+definition{name: random1, parameters: [], result: Nat, body: (tenths (((prim multiply (prim multiply 0 35 : Nat) 38 : Nat) + (prim multiply (prim multiply 2 41 : Nat) 38 : Nat)) + (prim multiply (prim multiply 1 41 : Nat) 35 : Nat)) (prim multiply (prim multiply (prim multiply 3 41 : Nat) 35 : Nat) 38 : Nat))}
+
+definition{name: shuffled1, parameters: [], result: Nat, body: (tenths (((prim multiply (prim multiply 1 35 : Nat) 38 : Nat) + (prim multiply (prim multiply 2 41 : Nat) 38 : Nat)) + (prim multiply (prim multiply 1 41 : Nat) 35 : Nat)) (prim multiply (prim multiply (prim multiply 3 41 : Nat) 35 : Nat) 38 : Nat))}
+
+definition{name: control1, parameters: [], result: Nat, body: (larger (random1) (shuffled1))}
+
+definition{name: pair1, parameters: [], result: Bool, body: (Verdict::pairPasses (rotation1) (control1) (ceiling1))}
+
+definition{name: rotation2, parameters: [], result: Nat, body: (tenths (((prim multiply (prim multiply 22 75 : Nat) 66 : Nat) + (prim multiply (prim multiply 18 84 : Nat) 66 : Nat)) + (prim multiply (prim multiply 12 84 : Nat) 75 : Nat)) (prim multiply (prim multiply (prim multiply 3 84 : Nat) 75 : Nat) 66 : Nat))}
+
+definition{name: ceiling2, parameters: [], result: Nat, body: (tenths (((prim multiply (prim multiply 50 75 : Nat) 66 : Nat) + (prim multiply (prim multiply 47 84 : Nat) 66 : Nat)) + (prim multiply (prim multiply 48 84 : Nat) 75 : Nat)) (prim multiply (prim multiply (prim multiply 3 84 : Nat) 75 : Nat) 66 : Nat))}
+
+definition{name: random2, parameters: [], result: Nat, body: (tenths (((prim multiply (prim multiply 9 75 : Nat) 66 : Nat) + (prim multiply (prim multiply 11 84 : Nat) 66 : Nat)) + (prim multiply (prim multiply 9 84 : Nat) 75 : Nat)) (prim multiply (prim multiply (prim multiply 3 84 : Nat) 75 : Nat) 66 : Nat))}
+
+definition{name: shuffled2, parameters: [], result: Nat, body: (tenths (((prim multiply (prim multiply 7 75 : Nat) 66 : Nat) + (prim multiply (prim multiply 5 84 : Nat) 66 : Nat)) + (prim multiply (prim multiply 8 84 : Nat) 75 : Nat)) (prim multiply (prim multiply (prim multiply 3 84 : Nat) 75 : Nat) 66 : Nat))}
+
+definition{name: control2, parameters: [], result: Nat, body: (larger (random2) (shuffled2))}
+
+definition{name: pair2, parameters: [], result: Bool, body: (Verdict::pairPasses (rotation2) (control2) (ceiling2))}
+
+definition{name: rotation3, parameters: [], result: Nat, body: (tenths (((prim multiply (prim multiply 11 36 : Nat) 35 : Nat) + (prim multiply (prim multiply 3 40 : Nat) 35 : Nat)) + (prim multiply (prim multiply 10 40 : Nat) 36 : Nat)) (prim multiply (prim multiply (prim multiply 3 40 : Nat) 36 : Nat) 35 : Nat))}
+
+definition{name: ceiling3, parameters: [], result: Nat, body: (tenths (((prim multiply (prim multiply 20 36 : Nat) 35 : Nat) + (prim multiply (prim multiply 20 40 : Nat) 35 : Nat)) + (prim multiply (prim multiply 22 40 : Nat) 36 : Nat)) (prim multiply (prim multiply (prim multiply 3 40 : Nat) 36 : Nat) 35 : Nat))}
+
+definition{name: random3, parameters: [], result: Nat, body: (tenths (((prim multiply (prim multiply 2 36 : Nat) 35 : Nat) + (prim multiply (prim multiply 1 40 : Nat) 35 : Nat)) + (prim multiply (prim multiply 0 40 : Nat) 36 : Nat)) (prim multiply (prim multiply (prim multiply 3 40 : Nat) 36 : Nat) 35 : Nat))}
+
+definition{name: shuffled3, parameters: [], result: Nat, body: (tenths (((prim multiply (prim multiply 2 36 : Nat) 35 : Nat) + (prim multiply (prim multiply 3 40 : Nat) 35 : Nat)) + (prim multiply (prim multiply 1 40 : Nat) 36 : Nat)) (prim multiply (prim multiply (prim multiply 3 40 : Nat) 36 : Nat) 35 : Nat))}
+
+definition{name: control3, parameters: [], result: Nat, body: (larger (random3) (shuffled3))}
+
+definition{name: pair3, parameters: [], result: Bool, body: (Verdict::pairPasses (rotation3) (control3) (ceiling3))}
+
+definition{name: rotation4, parameters: [], result: Nat, body: (tenths (((prim multiply (prim multiply 10 35 : Nat) 38 : Nat) + (prim multiply (prim multiply 10 41 : Nat) 38 : Nat)) + (prim multiply (prim multiply 10 41 : Nat) 35 : Nat)) (prim multiply (prim multiply (prim multiply 3 41 : Nat) 35 : Nat) 38 : Nat))}
+
+definition{name: ceiling4, parameters: [], result: Nat, body: (tenths (((prim multiply (prim multiply 24 35 : Nat) 38 : Nat) + (prim multiply (prim multiply 24 41 : Nat) 38 : Nat)) + (prim multiply (prim multiply 19 41 : Nat) 35 : Nat)) (prim multiply (prim multiply (prim multiply 3 41 : Nat) 35 : Nat) 38 : Nat))}
+
+definition{name: random4, parameters: [], result: Nat, body: (tenths (((prim multiply (prim multiply 9 35 : Nat) 38 : Nat) + (prim multiply (prim multiply 4 41 : Nat) 38 : Nat)) + (prim multiply (prim multiply 6 41 : Nat) 35 : Nat)) (prim multiply (prim multiply (prim multiply 3 41 : Nat) 35 : Nat) 38 : Nat))}
+
+definition{name: shuffled4, parameters: [], result: Nat, body: (tenths (((prim multiply (prim multiply 6 35 : Nat) 38 : Nat) + (prim multiply (prim multiply 4 41 : Nat) 38 : Nat)) + (prim multiply (prim multiply 3 41 : Nat) 35 : Nat)) (prim multiply (prim multiply (prim multiply 3 41 : Nat) 35 : Nat) 38 : Nat))}
+
+definition{name: control4, parameters: [], result: Nat, body: (larger (random4) (shuffled4))}
+
+definition{name: pair4, parameters: [], result: Bool, body: (Verdict::pairPasses (rotation4) (control4) (ceiling4))}
+
+definition{name: rotation5, parameters: [], result: Nat, body: (tenths (((prim multiply (prim multiply 9 36 : Nat) 35 : Nat) + (prim multiply (prim multiply 10 40 : Nat) 35 : Nat)) + (prim multiply (prim multiply 13 40 : Nat) 36 : Nat)) (prim multiply (prim multiply (prim multiply 3 40 : Nat) 36 : Nat) 35 : Nat))}
+
+definition{name: ceiling5, parameters: [], result: Nat, body: (tenths (((prim multiply (prim multiply 26 36 : Nat) 35 : Nat) + (prim multiply (prim multiply 27 40 : Nat) 35 : Nat)) + (prim multiply (prim multiply 23 40 : Nat) 36 : Nat)) (prim multiply (prim multiply (prim multiply 3 40 : Nat) 36 : Nat) 35 : Nat))}
+
+definition{name: random5, parameters: [], result: Nat, body: (tenths (((prim multiply (prim multiply 5 36 : Nat) 35 : Nat) + (prim multiply (prim multiply 5 40 : Nat) 35 : Nat)) + (prim multiply (prim multiply 5 40 : Nat) 36 : Nat)) (prim multiply (prim multiply (prim multiply 3 40 : Nat) 36 : Nat) 35 : Nat))}
+
+definition{name: shuffled5, parameters: [], result: Nat, body: (tenths (((prim multiply (prim multiply 5 36 : Nat) 35 : Nat) + (prim multiply (prim multiply 6 40 : Nat) 35 : Nat)) + (prim multiply (prim multiply 5 40 : Nat) 36 : Nat)) (prim multiply (prim multiply (prim multiply 3 40 : Nat) 36 : Nat) 35 : Nat))}
+
+definition{name: control5, parameters: [], result: Nat, body: (larger (random5) (shuffled5))}
+
+definition{name: pair5, parameters: [], result: Bool, body: (Verdict::pairPasses (rotation5) (control5) (ceiling5))}
+
+definition{name: passingPairs, parameters: [], result: Nat, body: ((((((if (pair0) then 1 else 0) + (if (pair1) then 1 else 0)) + (if (pair2) then 1 else 0)) + (if (pair3) then 1 else 0)) + (if (pair4) then 1 else 0)) + (if (pair5) then 1 else 0))}
+
+definition{name: gate, parameters: [], result: Nat, body: (Verdict::gatePasses (passingPairs) 6)}
+
+definition{name: e2, parameters: [], result: Nat, body: (Verdict::e2Verdict (gate) 1 8)}
+
+definition{name: e4, parameters: [], result: Nat, body: (Verdict::e4Verdict (gate) 6830 10009)}
+
+definition{name: atlasClaim, parameters: [], result: Nat, body: (Verdict::atlasVerdict (gate) (e2) (Verdict::e3Verdict))}
+
+theorem{
+  name: pair_0_rates_from_raw_counts,
+  parameters: [],
+  statement: (((((rotation0) =? 83) && ((control0) =? 85)) && ((ceiling0) =? 574)) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: pair_1_rates_from_raw_counts,
+  parameters: [],
+  statement: (((((rotation1) =? 281) && ((control1) =? 36)) && ((ceiling1) =? 458)) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: pair_2_rates_from_raw_counts,
+  parameters: [],
+  statement: (((((rotation2) =? 228) && ((control2) =? 130)) && ((ceiling2) =? 650)) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: pair_3_rates_from_raw_counts,
+  parameters: [],
+  statement: (((((rotation3) =? 215) && ((control3) =? 54)) && ((ceiling3) =? 561)) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: pair_4_rates_from_raw_counts,
+  parameters: [],
+  statement: (((((rotation4) =? 264) && ((control4) =? 164)) && ((ceiling4) =? 590)) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: pair_5_rates_from_raw_counts,
+  parameters: [],
+  statement: (((((rotation5) =? 291) && ((control5) =? 145)) && ((ceiling5) =? 686)) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: the_number_of_passing_pairs,
+  parameters: [],
+  statement: ((passingPairs) = 0),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: the_replication_gate,
+  parameters: [],
+  statement: ((gate) = 0),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: the_verdict_on_e2,
+  parameters: [],
+  statement: ((e2) = 3),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: the_verdict_on_e4,
+  parameters: [],
+  statement: ((e4) = 3),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: the_verdict_on_the_atlas_specific_claim,
+  parameters: [],
+  statement: ((atlasClaim) = 3),
+  proof: decide{},
+  axioms: []
+}
+\end{semanticmodule}
+\end{lexlean}

@@ -1,0 +1,98 @@
+\begin{lexlean}{VerdictProperties}
+\useglossary{lexlean.std.bool@1.2.0}
+\useglossary{lexlean.std.nat@1.2.0}
+\useglossary{prism.arch@1.0.0}
+\importmodule{Verdict}
+\title{Text application model}
+\begin{semanticmodule}
+definition{name: breaksMoreRotation, parameters: [rotation : Nat, control : Nat, ceiling : Nat, extra : Nat], result: Bool, body: ((Verdict::pairPasses rotation control ceiling) && (not (Verdict::pairPasses (rotation + extra) control ceiling)))}
+
+definition{name: breaksLessControl, parameters: [rotation : Nat, control : Nat, ceiling : Nat, extra : Nat], result: Bool, body: ((Verdict::pairPasses rotation (control + extra) ceiling) && (not (Verdict::pairPasses rotation control ceiling)))}
+
+definition{name: breaksLowerCeiling, parameters: [rotation : Nat, control : Nat, ceiling : Nat, extra : Nat], result: Bool, body: ((Verdict::pairPasses rotation control (ceiling + extra)) && (not (Verdict::pairPasses rotation control ceiling)))}
+
+definition{name: breaksGateGrowth, parameters: [passing : Nat, pairs : Nat], result: Bool, body: (((Verdict::gatePasses passing pairs) =? 1) && (not ((Verdict::gatePasses (passing + 1) pairs) =? 1)))}
+
+definition{name: breaksGateNeedsTwoThirds, parameters: [passing : Nat, pairs : Nat], result: Bool, body: (((Verdict::gatePasses passing pairs) =? 1) && ((prim multiply 3 passing : Nat) <? (prim multiply 2 pairs : Nat)))}
+
+definition{name: breaksZeroRotation, parameters: [control : Nat, ceiling : Nat], result: Bool, body: (Verdict::pairPasses 0 control ceiling)}
+
+definition{name: breaksE2Range, parameters: [gate : Nat, anglesBeating : Nat, gapPeak : Nat], result: Bool, body: (not ((Verdict::e2Verdict gate anglesBeating gapPeak) <=? 3))}
+
+definition{name: breaksE4GateBlocks, parameters: [observed : Nat, nullP95 : Nat], result: Bool, body: (not ((Verdict::e4Verdict 0 observed nullP95) =? 3))}
+
+definition{name: breaksE4Margin, parameters: [gate : Nat, observed : Nat, nullP95 : Nat], result: Bool, body: (((Verdict::e4Verdict gate observed nullP95) =? 0) && (observed <=? nullP95))}
+
+theorem{
+  name: more_rotation_never_fails_a_passing_pair,
+  parameters: [rotation : Nat, control : Nat, ceiling : Nat, extra : Nat],
+  statement: ((breaksMoreRotation rotation control ceiling extra) = false),
+  proof: linear_arithmetic{definitions: [Verdict::pairPasses, breaksMoreRotation]},
+  axioms: [Quot.sound, propext]
+}
+
+theorem{
+  name: a_weaker_control_never_fails_a_passing_pair,
+  parameters: [rotation : Nat, control : Nat, ceiling : Nat, extra : Nat],
+  statement: ((breaksLessControl rotation control ceiling extra) = false),
+  proof: linear_arithmetic{definitions: [Verdict::pairPasses, breaksLessControl]},
+  axioms: [Quot.sound, propext]
+}
+
+theorem{
+  name: a_lower_ceiling_never_fails_a_passing_pair,
+  parameters: [rotation : Nat, control : Nat, ceiling : Nat, extra : Nat],
+  statement: ((breaksLowerCeiling rotation control ceiling extra) = false),
+  proof: linear_arithmetic{definitions: [Verdict::pairPasses, breaksLowerCeiling]},
+  axioms: [Quot.sound, propext]
+}
+
+theorem{
+  name: one_more_passing_pair_never_closes_the_gate,
+  parameters: [passing : Nat, pairs : Nat],
+  statement: ((breaksGateGrowth passing pairs) = false),
+  proof: linear_arithmetic{definitions: [Verdict::gatePasses, breaksGateGrowth]},
+  axioms: [Quot.sound, propext]
+}
+
+theorem{
+  name: an_open_gate_has_two_thirds_of_the_pairs_passing,
+  parameters: [passing : Nat, pairs : Nat],
+  statement: ((breaksGateNeedsTwoThirds passing pairs) = false),
+  proof: linear_arithmetic{definitions: [Verdict::gatePasses, breaksGateNeedsTwoThirds]},
+  axioms: [Quot.sound, propext]
+}
+
+theorem{
+  name: a_pair_with_no_transfer_never_passes,
+  parameters: [control : Nat, ceiling : Nat],
+  statement: ((breaksZeroRotation control ceiling) = false),
+  proof: linear_arithmetic{definitions: [Verdict::pairPasses, breaksZeroRotation]},
+  axioms: [Quot.sound, propext]
+}
+
+theorem{
+  name: the_e2_verdict_is_always_one_of_four_codes,
+  parameters: [gate : Nat, anglesBeating : Nat, gapPeak : Nat],
+  statement: ((breaksE2Range gate anglesBeating gapPeak) = false),
+  proof: linear_arithmetic{definitions: [Verdict::e2Verdict, Verdict::notInterpreted, Verdict::refuted, Verdict::supported, breaksE2Range]},
+  axioms: [Quot.sound, propext]
+}
+
+theorem{
+  name: a_failed_gate_leaves_e4_uninterpreted,
+  parameters: [observed : Nat, nullP95 : Nat],
+  statement: ((breaksE4GateBlocks observed nullP95) = false),
+  proof: linear_arithmetic{definitions: [Verdict::e4Verdict, Verdict::notInterpreted, Verdict::refuted, Verdict::supported, breaksE4GateBlocks]},
+  axioms: [Quot.sound, propext]
+}
+
+theorem{
+  name: e4_support_needs_a_signal_above_the_null,
+  parameters: [gate : Nat, observed : Nat, nullP95 : Nat],
+  statement: ((breaksE4Margin gate observed nullP95) = false),
+  proof: linear_arithmetic{definitions: [Verdict::e4Verdict, Verdict::notInterpreted, Verdict::refuted, Verdict::supported, breaksE4Margin]},
+  axioms: [Quot.sound, propext]
+}
+\end{semanticmodule}
+\end{lexlean}

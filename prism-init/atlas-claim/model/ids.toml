@@ -108,3 +108,17 @@ level = "build"
 suite = "app"
 statement = "The belt address is a lossless coordinate for exactly 12288 cells, the class of a byte loses information, and one cell holds fewer than 14 bits"
 theorems = ["Limits.the_belt_address_is_lossless", "Limits.the_belt_has_exactly_12288_addresses", "Limits.the_last_belt_address_is_12287", "Limits.the_class_of_a_byte_loses_information", "Limits.one_belt_cell_holds_fewer_than_14_bits"]
+
+[[id]]
+id = "ATL-11"
+level = "build"
+suite = "app"
+statement = "The sealed verdict rules behave sensibly for every possible input: more transfer, a weaker control or a lower ceiling never fails a passing pair, a pair with no transfer never passes, the gate needs two thirds of the pairs, and a failed gate leaves every test uninterpreted"
+theorems = ["VerdictProperties.more_rotation_never_fails_a_passing_pair", "VerdictProperties.a_weaker_control_never_fails_a_passing_pair", "VerdictProperties.a_lower_ceiling_never_fails_a_passing_pair", "VerdictProperties.one_more_passing_pair_never_closes_the_gate", "VerdictProperties.an_open_gate_has_two_thirds_of_the_pairs_passing", "VerdictProperties.a_pair_with_no_transfer_never_passes", "VerdictProperties.the_e2_verdict_is_always_one_of_four_codes", "VerdictProperties.a_failed_gate_leaves_e4_uninterpreted", "VerdictProperties.e4_support_needs_a_signal_above_the_null"]
+
+[[id]]
+id = "ATL-12"
+level = "build"
+suite = "app"
+statement = "Applied to the recorded counts of the run of 2026-11-28, the sealed rules give: no directed pair passes, the replication gate is closed, and E2, E4 and the Atlas-specific claim are left uninterpreted"
+theorems = ["Results.pair_0_rates_from_raw_counts", "Results.pair_1_rates_from_raw_counts", "Results.pair_2_rates_from_raw_counts", "Results.pair_3_rates_from_raw_counts", "Results.pair_4_rates_from_raw_counts", "Results.pair_5_rates_from_raw_counts", "Results.the_number_of_passing_pairs", "Results.the_replication_gate", "Results.the_verdict_on_e2", "Results.the_verdict_on_e4", "Results.the_verdict_on_the_atlas_specific_claim"]

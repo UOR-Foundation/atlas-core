@@ -69,3 +69,15 @@ Feature: app
     Given the model in app/src/Limits.lex.tex
     When prism-code check has Lean's kernel prove its 5 theorems
     Then the limits of the belt as an encoder are stated and proved
+
+  @ATL-11 @build
+  Scenario: The sealed verdict rules behave sensibly for every possible input: more transfer, a weaker control or a lower ceiling never fails a passing pair, a pair with no transfer never passes, the gate needs two thirds of the pairs, and a failed gate leaves every test uninterpreted
+    Given the model in app/src/VerdictProperties.lex.tex
+    When prism-code check has Lean's kernel prove its 9 theorems
+    Then the rules cannot reward a worse result or punish a better one
+
+  @ATL-12 @build
+  Scenario: Applied to the recorded counts of the run of 2026-11-28, the sealed rules give: no directed pair passes, the replication gate is closed, and E2, E4 and the Atlas-specific claim are left uninterpreted
+    Given the model in app/src/Results.lex.tex, which holds only raw counts
+    When prism-code check has Lean's kernel compute the rates and apply the sealed rules
+    Then the verdict is the kernel's and the counts are measured, not proved

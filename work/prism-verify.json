@@ -2,17 +2,17 @@
   "schema": "prism/report/1",
   "ok": true,
   "command": "verify",
-  "durationMs": 89979,
+  "durationMs": 45000,
   "summary": {
-    "modulesChecked": 10,
+    "modulesChecked": 12,
     "lexiconEntriesBound": 20,
-    "theoremsDeclared": 53,
-    "theoremsVerified": 53,
+    "theoremsDeclared": 73,
+    "theoremsVerified": 73,
     "contractViolations": 0,
     "contractRoot": ".",
     "spec": "template/2",
-    "idsRegistered": 11,
-    "scenarios": 11,
+    "idsRegistered": 13,
+    "scenarios": 13,
     "authorities": 0,
     "claims": 0,
     "designViolations": 0,
@@ -272,6 +272,61 @@
           "axioms": []
         },
         {
+          "name": "PrismAtlasClaim.Results.pair_0_rates_from_raw_counts",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Results.pair_1_rates_from_raw_counts",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Results.pair_2_rates_from_raw_counts",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Results.pair_3_rates_from_raw_counts",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Results.pair_4_rates_from_raw_counts",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Results.pair_5_rates_from_raw_counts",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Results.the_number_of_passing_pairs",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Results.the_replication_gate",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Results.the_verdict_on_e2",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Results.the_verdict_on_e4",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Results.the_verdict_on_the_atlas_specific_claim",
+          "status": "proved",
+          "axioms": []
+        },
+        {
           "name": "PrismAtlasClaim.Verdict.a_failed_gate_leaves_e2_uninterpreted",
           "status": "proved",
           "axioms": [
@@ -315,9 +370,81 @@
           "name": "PrismAtlasClaim.Verdict.the_published_platos_key_medians_pass_the_pair_rule",
           "status": "proved",
           "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.VerdictProperties.a_failed_gate_leaves_e4_uninterpreted",
+          "status": "proved",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "PrismAtlasClaim.VerdictProperties.a_lower_ceiling_never_fails_a_passing_pair",
+          "status": "proved",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "PrismAtlasClaim.VerdictProperties.a_pair_with_no_transfer_never_passes",
+          "status": "proved",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "PrismAtlasClaim.VerdictProperties.a_weaker_control_never_fails_a_passing_pair",
+          "status": "proved",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "PrismAtlasClaim.VerdictProperties.an_open_gate_has_two_thirds_of_the_pairs_passing",
+          "status": "proved",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "PrismAtlasClaim.VerdictProperties.e4_support_needs_a_signal_above_the_null",
+          "status": "proved",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "PrismAtlasClaim.VerdictProperties.more_rotation_never_fails_a_passing_pair",
+          "status": "proved",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "PrismAtlasClaim.VerdictProperties.one_more_passing_pair_never_closes_the_gate",
+          "status": "proved",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "PrismAtlasClaim.VerdictProperties.the_e2_verdict_is_always_one_of_four_codes",
+          "status": "proved",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
         }
       ],
-      "semantic_id": "a645ce7757b09ebbfcff238d832ed8dcae6aeb40b6ff8d30cf7eb77d26443afd",
+      "semantic_id": "7d8d408b684aea77d54b5058f2afd3bb3c0031e3cda3a83a6c51383a3e897805",
       "kernel": "blake3:2f254140590074724ca1a8033080e0ae0834a018e06481ad7ccf7de9b80f175a",
       "library": "blake3:f5502e3d8e4fd563f8bd352b427883149abd5dca0e6c47002fe686a5ddeae995",
       "reason": null
@@ -325,11 +452,11 @@
     "sources": {
       "present": true,
       "matchesSnapshot": true,
-      "semantic_id": "a645ce7757b09ebbfcff238d832ed8dcae6aeb40b6ff8d30cf7eb77d26443afd",
+      "semantic_id": "7d8d408b684aea77d54b5058f2afd3bb3c0031e3cda3a83a6c51383a3e897805",
       "lexlean": "blake3:4f302c18e02a46b0d015c57bd389a0754b301ec876aa7a637f786c4562274ecb",
       "reason": null
     },
-    "address": "blake3:729f035f84ad17cc56cb8563ea122b68048afbe323942c8f7ef490f3c7342363",
+    "address": "blake3:297fec79689ea30c8943dc9b550e9f918d9d29b18a0800ea21ff42e4f38d8f62",
     "page": "authored"
   },
   "diagnostics": []
