@@ -93,3 +93,9 @@ Feature: app
     Given the model in app/src/Applied.lex.tex
     When prism-code check has Lean's kernel prove its 9 theorems
     Then the hypotheses about models have a null, a symmetry class and a coding map to stand on
+
+  @ATL-15 @build
+  Scenario: The rules for the code test are fixed before any measurement: a model counts only if its own keys transfer, the Atlas code must beat the decoy, a turned copy, a random code and a fitted code by five points each, support needs two models, and refutation needs every counted model to show no advantage over the decoy and the turned copy
+    Given the model in app/src/CodeRules.lex.tex
+    When prism-code check has Lean's kernel prove its 7 theorems
+    Then the verdict on the code hypothesis is fixed before the run

@@ -1,0 +1,95 @@
+\begin{lexlean}{CodeRules}
+\useglossary{lexlean.std.bool@1.2.0}
+\useglossary{lexlean.std.nat@1.2.0}
+\useglossary{prism.arch@1.0.0}
+\title{Text application model}
+\begin{semanticmodule}
+definition{name: supported, parameters: [], result: Nat, body: 0}
+
+definition{name: refuted, parameters: [], result: Nat, body: 1}
+
+definition{name: notInterpreted, parameters: [], result: Nat, body: 3}
+
+definition{name: inconclusive, parameters: [], result: Nat, body: 4}
+
+definition{name: modelGate, parameters: [selfSwap : Nat, randomVector : Nat, swaps : Nat], result: Bool, body: (((prim multiply 3 swaps : Nat) <=? (prim multiply 10 selfSwap : Nat)) && ((prim multiply 10 randomVector : Nat) <? selfSwap))}
+
+definition{name: beats, parameters: [atlas : Nat, other : Nat, swaps : Nat], result: Bool, body: (((prim multiply 5 swaps : Nat) + (prim multiply 100 other : Nat)) <=? (prim multiply 100 atlas : Nat))}
+
+definition{name: modelSupports, parameters: [atlas : Nat, decoy : Nat, turned : Nat, random : Nat, fitted : Nat, swaps : Nat], result: Bool, body: (((beats atlas decoy swaps) && (beats atlas turned swaps)) && ((beats atlas random swaps) && (beats atlas fitted swaps)))}
+
+definition{name: modelEmpty, parameters: [atlas : Nat, decoy : Nat, turned : Nat, swaps : Nat], result: Bool, body: ((not (beats atlas decoy swaps)) && (not (beats atlas turned swaps)))}
+
+definition{name: verdict, parameters: [open : Nat, supporting : Nat, empty : Nat], result: Nat, body: (if (open <? 2) then (notInterpreted) else (if (2 <=? supporting) then (supported) else (if (open <=? empty) then (refuted) else (inconclusive))))}
+
+definition{name: breaksMoreHits, parameters: [atlas : Nat, other : Nat, swaps : Nat, extra : Nat], result: Bool, body: ((beats atlas other swaps) && (not (beats (atlas + extra) other swaps)))}
+
+definition{name: breaksMargin, parameters: [atlas : Nat, other : Nat, swaps : Nat], result: Bool, body: ((beats atlas other swaps) && ((prim multiply 100 atlas : Nat) <? ((prim multiply 100 other : Nat) + (prim multiply 5 swaps : Nat))))}
+
+definition{name: breaksExclusive, parameters: [atlas : Nat, decoy : Nat, turned : Nat, random : Nat, fitted : Nat, swaps : Nat], result: Bool, body: ((modelSupports atlas decoy turned random fitted swaps) && (modelEmpty atlas decoy turned swaps))}
+
+definition{name: breaksGate, parameters: [supporting : Nat, empty : Nat], result: Bool, body: (not (((verdict 0 supporting empty) =? 3) && ((verdict 1 supporting empty) =? 3)))}
+
+definition{name: breaksSupport, parameters: [open : Nat, supporting : Nat, empty : Nat], result: Bool, body: (((verdict open supporting empty) =? 0) && (supporting <? 2))}
+
+definition{name: breaksRefute, parameters: [open : Nat, supporting : Nat, empty : Nat], result: Bool, body: (((verdict open supporting empty) =? 1) && ((empty <? open) || (2 <=? supporting)))}
+
+definition{name: breaksNoTransferGate, parameters: [randomVector : Nat, swaps : Nat], result: Bool, body: (modelGate 0 randomVector swaps)}
+
+theorem{
+  name: more_hits_never_lose_a_comparison,
+  parameters: [atlas : Nat, other : Nat, swaps : Nat, extra : Nat],
+  statement: ((breaksMoreHits atlas other swaps extra) = false),
+  proof: linear_arithmetic{definitions: [beats, breaksMoreHits]},
+  axioms: [Quot.sound, propext]
+}
+
+theorem{
+  name: beating_means_at_least_five_points_ahead,
+  parameters: [atlas : Nat, other : Nat, swaps : Nat],
+  statement: ((breaksMargin atlas other swaps) = false),
+  proof: linear_arithmetic{definitions: [beats, breaksMargin]},
+  axioms: [Quot.sound, propext]
+}
+
+theorem{
+  name: a_model_cannot_both_support_and_be_empty,
+  parameters: [atlas : Nat, decoy : Nat, turned : Nat, random : Nat, fitted : Nat, swaps : Nat],
+  statement: ((breaksExclusive atlas decoy turned random fitted swaps) = false),
+  proof: linear_arithmetic{definitions: [beats, breaksExclusive, modelEmpty, modelSupports]},
+  axioms: [Quot.sound, propext]
+}
+
+theorem{
+  name: fewer_than_two_open_models_means_not_interpreted,
+  parameters: [supporting : Nat, empty : Nat],
+  statement: ((breaksGate supporting empty) = false),
+  proof: linear_arithmetic{definitions: [breaksGate, inconclusive, notInterpreted, refuted, supported, verdict]},
+  axioms: [Quot.sound, propext]
+}
+
+theorem{
+  name: support_needs_two_supporting_models,
+  parameters: [open : Nat, supporting : Nat, empty : Nat],
+  statement: ((breaksSupport open supporting empty) = false),
+  proof: linear_arithmetic{definitions: [breaksSupport, inconclusive, notInterpreted, refuted, supported, verdict]},
+  axioms: [Quot.sound, propext]
+}
+
+theorem{
+  name: refutation_needs_every_open_model_empty,
+  parameters: [open : Nat, supporting : Nat, empty : Nat],
+  statement: ((breaksRefute open supporting empty) = false),
+  proof: linear_arithmetic{definitions: [breaksRefute, inconclusive, notInterpreted, refuted, supported, verdict]},
+  axioms: [Quot.sound, propext]
+}
+
+theorem{
+  name: a_model_with_no_self_swap_never_opens_its_gate,
+  parameters: [randomVector : Nat, swaps : Nat],
+  statement: ((breaksNoTransferGate randomVector swaps) = false),
+  proof: linear_arithmetic{definitions: [breaksNoTransferGate, modelGate]},
+  axioms: [Quot.sound, propext]
+}
+\end{semanticmodule}
+\end{lexlean}

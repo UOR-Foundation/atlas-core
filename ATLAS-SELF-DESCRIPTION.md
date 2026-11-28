@@ -94,6 +94,8 @@ Result (computed, [census3.py](work/scripts/census3.py)):
 - It came out the same from three other presentations of the object: the cells shuffled, the coordinates permuted and sign-flipped, and the whole set negated and reversed.
 - 73,728 spanning sequences tie at the end. That is 8 x 9,216, a multiple of the symmetry count, as it must be if every symmetry carries one tied sequence to another. This is an independent consistency check on the count 9,216.
 
+Recomputed with integers and exact fractions only ([canonical_int.py](work/scripts/canonical_int.py)): the same address, the same 73,728 ties, unchanged under two further presentations.
+
 Not proved: that the procedure returns the same table for every possible presentation. That is a statement about the procedure, tested here on four presentations. The earlier address, `blake3:b5f1bc92...535b47`, is of one presentation (the cell list in class order).
 
 ## 6. Audit of the parameters and transforms in the sources

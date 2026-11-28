@@ -2,17 +2,17 @@
   "schema": "prism/report/1",
   "ok": true,
   "command": "verify",
-  "durationMs": 147398,
+  "durationMs": 141472,
   "summary": {
-    "modulesChecked": 14,
+    "modulesChecked": 15,
     "lexiconEntriesBound": 20,
-    "theoremsDeclared": 97,
-    "theoremsVerified": 97,
+    "theoremsDeclared": 104,
+    "theoremsVerified": 104,
     "contractViolations": 0,
     "contractRoot": ".",
     "spec": "template/2",
-    "idsRegistered": 15,
-    "scenarios": 15,
+    "idsRegistered": 16,
+    "scenarios": 16,
     "authorities": 0,
     "claims": 0,
     "designViolations": 0,
@@ -287,6 +287,62 @@
           "name": "PrismAtlasClaim.Classes.the_transforms_have_orders_four_eight_and_two",
           "status": "proved",
           "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.CodeRules.a_model_cannot_both_support_and_be_empty",
+          "status": "proved",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "PrismAtlasClaim.CodeRules.a_model_with_no_self_swap_never_opens_its_gate",
+          "status": "proved",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "PrismAtlasClaim.CodeRules.beating_means_at_least_five_points_ahead",
+          "status": "proved",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "PrismAtlasClaim.CodeRules.fewer_than_two_open_models_means_not_interpreted",
+          "status": "proved",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "PrismAtlasClaim.CodeRules.more_hits_never_lose_a_comparison",
+          "status": "proved",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "PrismAtlasClaim.CodeRules.refutation_needs_every_open_model_empty",
+          "status": "proved",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "PrismAtlasClaim.CodeRules.support_needs_two_supporting_models",
+          "status": "proved",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
         },
         {
           "name": "PrismAtlasClaim.E8.atlas_blocks_are_four_d4_blocks_of_12",
@@ -564,7 +620,7 @@
           ]
         }
       ],
-      "semantic_id": "864ec5397f682f897831341bac77cbf0cffda2b8c9730f800ff726f5f6cbf716",
+      "semantic_id": "614108a7b6b694572720fc9f8b3688fdfe9e701354c0a0fa24f1be2982193a05",
       "kernel": "blake3:2f254140590074724ca1a8033080e0ae0834a018e06481ad7ccf7de9b80f175a",
       "library": "blake3:f5502e3d8e4fd563f8bd352b427883149abd5dca0e6c47002fe686a5ddeae995",
       "reason": null
@@ -572,11 +628,11 @@
     "sources": {
       "present": true,
       "matchesSnapshot": true,
-      "semantic_id": "864ec5397f682f897831341bac77cbf0cffda2b8c9730f800ff726f5f6cbf716",
+      "semantic_id": "614108a7b6b694572720fc9f8b3688fdfe9e701354c0a0fa24f1be2982193a05",
       "lexlean": "blake3:4f302c18e02a46b0d015c57bd389a0754b301ec876aa7a637f786c4562274ecb",
       "reason": null
     },
-    "address": "blake3:ac8f494e41a2e1f49b9012190d96053c76552e079b566b164adbcb179001d5d8",
+    "address": "blake3:fa4a77f8768364f40dab6f3375f1a46046e7034212fd358cf2257852defd899b",
     "page": "authored"
   },
   "diagnostics": []

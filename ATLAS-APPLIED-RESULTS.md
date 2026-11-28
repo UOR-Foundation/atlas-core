@@ -68,7 +68,7 @@ Earlier results that used floating point, and their standing:
 | Result | Where the float was | Standing |
 | --- | --- | --- |
 | Symmetry count 9,216 | Proposing each candidate symmetry | Each one was then accepted only by an exact integer test, so the list is exact |
-| Canonical address `d9735349...` | Rank decisions | Being recomputed with exact rank ([canonical_int.py](work/scripts/canonical_int.py)); result pending |
+| Canonical address `d9735349...` | Rank decisions | Recomputed with exact rank ([canonical_int.py](work/scripts/canonical_int.py)): the same address |
 | Spectrum of the -1 relation | Eigenvalues | Float. Not yet redone exactly |
 | The decoy search | None in the acceptance test | The search used random numbers; the decoy itself is checked by the kernel |
 | The first LLM experiment | The whole pipeline | Float. Its verdict was computed by the kernel from integer counts |
