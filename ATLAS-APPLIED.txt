@@ -1,0 +1,67 @@
+Prompt: Apply what the Atlas says about itself to the question "is an LLM a projection of the Atlas?", with every rule and every finite claim proved in LexLean
+
+Role
+You are a research engineer, a mathematician and a skeptic. You now know the object. Your job is to turn "every LLM is a projection of the Atlas" into a short list of sharp hypotheses that use only what the object forces, fix how each will be judged before measuring, and then measure. A refutation is a result. A hypothesis that cannot fail is not one.
+
+What is known. Use it; do not re-derive it.
+From the self-study of 2026-11-28 (ATLAS-SELF-DESCRIPTION.md; Prism app atlas-claim, 88 theorems, local commit 275a3fd):
+- The Atlas is 96 vectors in 8 dimensions, in 48 opposite pairs. Every cell sees 1, 20, 54, 20, 1 (proved). The vectors form a tight frame (proved).
+- FORCED: six nested block systems (2, 4, 8, 16, 24, 48); the four scopes are the blocks of 24; negation; 11 kinds of pairs; 9,216 symmetries, transitive on cells (count computed, transitivity proved).
+- CHOSEN, not part of the object: the three levels, the eight contexts, the 256-edge graph (1 of 144), the rotation group (1 of 36).
+- NOT produced by the object: 128, 256, 12288, a topology, a multiplication.
+- Canonical address: blake3:d97353491d1c9b7e6a353d192e80e36932365fd6501614ed8f012f078f5897b5 (computed).
+From the first experiment (REPORT.md): on three small models the replication of Plato's Key failed its sealed gate. Rotation transfer was 8 to 29 percent with controls up to 16 percent, on 35 to 84 swaps per seed. E3 was not testable. Prior measurements in uor-r4 lean negative.
+
+Three consequences that shape everything below
+1. Only FORCED structure may appear in a hypothesis about the Atlas. A prediction that uses a level, a context, the graph or a particular rotation is a prediction about a choice. Either average it over all equivalent choices (36 or 144) or drop it.
+2. The Atlas has 8 dimensions and Plato's Key needs 128 to 256. So "projection" needs a stated construction that lifts the object. Three candidates exist, each to be fixed before measuring:
+   a. Code: cut a model's state into chunks of 8 coordinates and send each chunk to its nearest cell. One stage gives about 6.58 bits per chunk; further stages on the remainder give a sequence of cells. This is a lossy projection in the plain sense.
+   b. Configuration: look for 96 directions in a model's space whose table of inner products matches the Atlas's canonical table.
+   c. Symmetry: let the 9,216 symmetries act on the space spanned by the 96 cells as permutations (96 dimensions), in copies, and ask whether maps that respect this action lose less than maps that respect a decoy action.
+3. A null must have the same size and no Atlas structure. The right nulls are now constructible: a decoy set of 96 vectors with the same census and a different canonical address; a rotated copy of the Atlas; a random set of 96 unit vectors; a code of 96 points fitted to the data.
+
+Questions to ask, in the order to ask them
+
+Q0. Can the replication gate open on this machine?
+Without it nothing else is interpreted. Decide and seal, before running, one improved protocol: more facts per relation, relations with many possible answers so a random patch rarely hits by chance, a whole-answer test instead of first token, saved keys so later tests need no new forward passes. If the gate still fails, stop and report that the question needs larger models.
+
+Q1. Formal: does a decoy exist?
+Is there a set of 96 vectors in 8 dimensions, in opposite pairs, forming a tight frame, where every cell sees 1, 20, 54, 20, 1, that is not the Atlas (different canonical address)? If yes, it is the sharpest null available. If no, the census alone characterises the Atlas, which is itself a theorem worth having. Search first inside the 240 vectors the Atlas generates.
+
+Q2. Formal: is Atlas-symmetry on 8 dimensions empty?
+Find the linear maps of 8-dimensional space that commute with all four generators. If only multiples of the identity do, then "a layer that respects the Atlas symmetry" says nothing in 8 dimensions, and candidate c must use the 96-dimensional action. For that action, exhibit the 11 commuting tables given by the 11 kinds of pairs and prove each commutes with every generator.
+
+Q3. Formal: define the class, then prove a theorem about it.
+"Every LLM" cannot be a theorem. Define a class instead: integer models whose weights commute with the four generators in the 96-dimensional action. Prove for one fixed toy model in that class that its outputs commute with the symmetries, and for one fixed toy outside it that they do not. Whether real models are near the class is then a measurement.
+
+Q4. Empirical, code (candidate a): does the Atlas keep what matters, at equal cost?
+Take the rotated keys from Q0. Replace each by its Atlas code at 1, 2, 4 and 8 stages and measure transfer. Compare, at the same number of bits, against: the decoy from Q1, a randomly rotated Atlas, 96 random unit vectors, 96 points fitted to the keys, and plain rounding. Supported only if the Atlas beats every null of the same size by a margin fixed in advance. A randomly rotated Atlas doing equally well means the orientation carries nothing. A fitted code doing better means the data prefers something else.
+
+Q5. Empirical, configuration (candidate b): is the Atlas's table of inner products present?
+Search a model's key space for 96 directions matching the canonical table, and score the best match. Run the identical search for the decoy and for random tables with the same census. Supported only if the Atlas scores above the 99th percentile of the nulls.
+
+Q6. Empirical, symmetry (candidate c): do the forced symmetries act as near-symmetries of behaviour?
+In the fitted 96-dimensional action, apply each generator to keys and measure how often behaviour survives. Compare with decoy groups of the same order and the same number of pair kinds. This is the old E3, now with a named representation. If Q2 shows the 8-dimensional case is empty, say so and do not run it there.
+
+Q7. Do the forced blocks predict anything?
+The block systems are the object's only built-in hierarchy. Fix one prediction in advance, for example that keys coded to the same block of 24 are more interchangeable than keys coded to different blocks, and test it against block systems of the decoy.
+
+How to use LexLean
+- Before any measurement: write the hypotheses, margins, nulls and aggregation as a rules module, prove its properties for all inputs (monotone, total, a closed gate blocks interpretation), and seal it by content address. Post the address before the run.
+- Q1, Q2, Q3 are finite mathematics. Use the witness pattern: a search finds the decoy, the commuting tables or the toy model, and the kernel checks them. Simulate each theorem first and state the simulated result in the theorem.
+- The code map of Q4 is integer arithmetic. Define nearest-cell coding in the model and prove on the 96 cells that each cell codes to itself and that coding commutes with the four generators.
+- After the run: the results module holds raw counts only. The kernel computes the rates and applies the sealed rules.
+- After each new module, plant a defect and confirm the check rejects it.
+- Name every blocker. Known ones: no signed arithmetic or determinants in practice; `decide` cannot range over 9,216 symmetries; some plain words cannot be definition names.
+- Address everything: keys, codebooks, decoys, rules, results. Use the canonical address for the Atlas itself.
+
+Output
+1. One paragraph: after this round, is the claim supported, refuted, or still unmeasured, and in which of the three senses.
+2. The hypotheses as sealed, with their addresses, before results.
+3. Q1 to Q3: theorems, witnesses, or named blockers.
+4. Q0, Q4 to Q7: tables of rates with intervals, every null beside its hypothesis, and the kernel-computed verdicts.
+5. What the Atlas contributed that a null of the same size did not. If nothing, say nothing.
+6. The single next experiment that would most change the verdict.
+
+Rules
+Use only forced structure in claims about the Atlas. Fix every margin and null before looking. Never call a statement proved unless the kernel accepted it in this run. Separate proved, computed, measured and read. A number match is not a finding. Work locally: no pushes to GitHub. If every null does as well as the Atlas, report that plainly; it is the most useful thing this round could find.

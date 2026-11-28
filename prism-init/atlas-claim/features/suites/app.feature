@@ -87,3 +87,9 @@ Feature: app
     Given the model in app/src/Census.lex.tex
     When prism-code check has Lean's kernel prove its 15 theorems
     Then the forced structure of the object is separated from what was chosen
+
+  @ATL-14 @build
+  Scenario: A decoy with the census and tight frame of the Atlas exists and is not the Atlas; seen from one cell there are eleven kinds of pairs; a layer weighted by kind commutes with all four generators and one that reads the level does not; nearest-cell coding sends every cell to itself
+    Given the model in app/src/Applied.lex.tex
+    When prism-code check has Lean's kernel prove its 9 theorems
+    Then the hypotheses about models have a null, a symmetry class and a coding map to stand on

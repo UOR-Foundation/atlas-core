@@ -1,0 +1,587 @@
+\begin{lexlean}{Applied}
+\useglossary{lexlean.std.bool@1.2.0}
+\useglossary{lexlean.std.nat@1.2.0}
+\useglossary{prism.arch@1.0.0}
+\importmodule{Census}
+\importmodule{Classes}
+\importmodule{E8}
+\importmodule{Equivariant}
+\title{Text application model}
+\begin{semanticmodule}
+definition{name: decoy, parameters: [c : Nat], result: E8::V8, body: (if (c <? 48) then (if (c <? 24) then (if (c <? 12) then (if (c <? 6) then (if (c <? 3) then (if (c <? 1) then (E8::mk 4 2 0 2 2 2 2 2) else (if (c <? 2) then (E8::mk 4 2 2 4 2 2 2 2) else (E8::mk 4 2 2 2 4 2 2 2))) else (if (c <? 4) then (E8::mk 4 2 2 2 2 2 4 2) else (if (c <? 5) then (E8::mk 4 2 2 2 2 2 2 4) else (E8::mk 4 2 2 2 2 2 2 0)))) else (if (c <? 9) then (if (c <? 7) then (E8::mk 2 4 4 2 2 2 2 2) else (if (c <? 8) then (E8::mk 2 4 2 0 2 2 2 2) else (E8::mk 2 4 2 2 2 4 2 2))) else (if (c <? 10) then (E8::mk 2 4 2 2 2 0 2 2) else (if (c <? 11) then (E8::mk 2 4 2 2 2 2 4 2) else (E8::mk 2 4 2 2 2 2 2 4))))) else (if (c <? 18) then (if (c <? 15) then (if (c <? 13) then (E8::mk 2 2 4 2 4 2 2 2) else (if (c <? 14) then (E8::mk 2 2 4 2 0 2 2 2) else (E8::mk 2 2 4 2 2 0 2 2))) else (if (c <? 16) then (E8::mk 2 2 4 2 2 2 4 2) else (if (c <? 17) then (E8::mk 2 2 2 4 4 2 2 2) else (E8::mk 2 2 2 4 0 2 2 2)))) else (if (c <? 21) then (if (c <? 19) then (E8::mk 2 2 2 4 2 2 0 2) else (if (c <? 20) then (E8::mk 2 2 2 4 2 2 2 4) else (E8::mk 2 2 2 2 4 2 2 0))) else (if (c <? 22) then (E8::mk 2 2 2 2 2 4 4 2) else (if (c <? 23) then (E8::mk 2 2 2 2 2 4 0 2) else (E8::mk 2 2 2 2 2 4 2 4)))))) else (if (c <? 36) then (if (c <? 30) then (if (c <? 27) then (if (c <? 25) then (E8::mk 3 3 3 3 3 3 1 1) else (if (c <? 26) then (E8::mk 3 3 3 3 1 3 3 1) else (E8::mk 3 3 3 1 3 3 1 3))) else (if (c <? 28) then (E8::mk 3 3 3 1 3 1 1 1) else (if (c <? 29) then (E8::mk 3 3 3 1 1 3 1 1) else (E8::mk 3 3 3 1 1 1 1 3)))) else (if (c <? 33) then (if (c <? 31) then (E8::mk 3 3 1 3 3 1 3 3) else (if (c <? 32) then (E8::mk 3 3 1 3 3 1 1 1) else (E8::mk 3 3 1 3 1 3 1 1))) else (if (c <? 34) then (E8::mk 3 3 1 3 1 1 3 1) else (if (c <? 35) then (E8::mk 3 3 1 1 1 3 1 3) else (E8::mk 3 3 1 1 1 1 3 3))))) else (if (c <? 42) then (if (c <? 39) then (if (c <? 37) then (E8::mk 3 1 3 3 3 3 1 3) else (if (c <? 38) then (E8::mk 3 1 3 3 1 3 3 3) else (E8::mk 3 1 3 3 1 1 3 1))) else (if (c <? 40) then (E8::mk 3 1 3 3 1 1 1 3) else (if (c <? 41) then (E8::mk 3 1 3 1 3 3 3 3) else (E8::mk 3 1 3 1 3 1 1 3)))) else (if (c <? 45) then (if (c <? 43) then (E8::mk 3 1 3 1 1 3 3 1) else (if (c <? 44) then (E8::mk 3 1 3 1 1 1 1 1) else (E8::mk 3 1 1 1 3 3 3 1))) else (if (c <? 46) then (E8::mk 3 1 1 1 3 1 3 3) else (if (c <? 47) then (E8::mk 3 1 1 1 1 3 1 1) else (E8::mk 3 1 1 1 1 1 1 3))))))) else (if (c <? 72) then (if (c <? 60) then (if (c <? 54) then (if (c <? 51) then (if (c <? 49) then (E8::mk 0 2 4 2 2 2 2 2) else (if (c <? 50) then (E8::mk 0 2 2 0 2 2 2 2) else (E8::mk 0 2 2 2 0 2 2 2))) else (if (c <? 52) then (E8::mk 0 2 2 2 2 2 0 2) else (if (c <? 53) then (E8::mk 0 2 2 2 2 2 2 0) else (E8::mk 0 2 2 2 2 2 2 4)))) else (if (c <? 57) then (if (c <? 55) then (E8::mk 2 0 0 2 2 2 2 2) else (if (c <? 56) then (E8::mk 2 0 2 4 2 2 2 2) else (E8::mk 2 0 2 2 2 0 2 2))) else (if (c <? 58) then (E8::mk 2 0 2 2 2 4 2 2) else (if (c <? 59) then (E8::mk 2 0 2 2 2 2 0 2) else (E8::mk 2 0 2 2 2 2 2 0))))) else (if (c <? 66) then (if (c <? 63) then (if (c <? 61) then (E8::mk 2 2 0 2 0 2 2 2) else (if (c <? 62) then (E8::mk 2 2 0 2 4 2 2 2) else (E8::mk 2 2 0 2 2 4 2 2))) else (if (c <? 64) then (E8::mk 2 2 0 2 2 2 0 2) else (if (c <? 65) then (E8::mk 2 2 2 0 0 2 2 2) else (E8::mk 2 2 2 0 4 2 2 2)))) else (if (c <? 69) then (if (c <? 67) then (E8::mk 2 2 2 0 2 2 4 2) else (if (c <? 68) then (E8::mk 2 2 2 0 2 2 2 0) else (E8::mk 2 2 2 2 0 2 2 4))) else (if (c <? 70) then (E8::mk 2 2 2 2 2 0 0 2) else (if (c <? 71) then (E8::mk 2 2 2 2 2 0 4 2) else (E8::mk 2 2 2 2 2 0 2 0)))))) else (if (c <? 84) then (if (c <? 78) then (if (c <? 75) then (if (c <? 73) then (E8::mk 1 1 1 1 1 1 3 3) else (if (c <? 74) then (E8::mk 1 1 1 1 3 1 1 3) else (E8::mk 1 1 1 3 1 1 3 1))) else (if (c <? 76) then (E8::mk 1 1 1 3 1 3 3 3) else (if (c <? 77) then (E8::mk 1 1 1 3 3 1 3 3) else (E8::mk 1 1 1 3 3 3 3 1)))) else (if (c <? 81) then (if (c <? 79) then (E8::mk 1 1 3 1 1 3 1 1) else (if (c <? 80) then (E8::mk 1 1 3 1 1 3 3 3) else (E8::mk 1 1 3 1 3 1 3 3))) else (if (c <? 82) then (E8::mk 1 1 3 1 3 3 1 3) else (if (c <? 83) then (E8::mk 1 1 3 3 3 1 3 1) else (E8::mk 1 1 3 3 3 3 1 1))))) else (if (c <? 90) then (if (c <? 87) then (if (c <? 85) then (E8::mk 1 3 1 1 1 1 3 1) else (if (c <? 86) then (E8::mk 1 3 1 1 3 1 1 1) else (E8::mk 1 3 1 1 3 3 1 3))) else (if (c <? 88) then (E8::mk 1 3 1 1 3 3 3 1) else (if (c <? 89) then (E8::mk 1 3 1 3 1 1 1 1) else (E8::mk 1 3 1 3 1 3 3 1)))) else (if (c <? 93) then (if (c <? 91) then (E8::mk 1 3 1 3 3 1 1 3) else (if (c <? 92) then (E8::mk 1 3 1 3 3 3 3 3) else (E8::mk 1 3 3 3 1 1 1 3))) else (if (c <? 94) then (E8::mk 1 3 3 3 1 3 1 1) else (if (c <? 95) then (E8::mk 1 3 3 3 3 1 3 3) else (E8::mk 1 3 3 3 3 3 3 1))))))))}
+
+definition{
+  name: decoyRoots,
+  parameters: [fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => ((E8::isRoot (decoy rest)) && (decoyRoots rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: decoyPairs,
+  parameters: [fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => ((E8::opposite (decoy rest) (decoy (rest + 48))) && (decoyPairs rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: decoySame,
+  parameters: [c : Nat, fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((if (Census::shifted (decoy c) (decoy rest) 24) then 1 else 0) + (decoySame c rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: decoyPlus,
+  parameters: [c : Nat, fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((if (Census::shifted (decoy c) (decoy rest) 28) then 1 else 0) + (decoyPlus c rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: decoyZero,
+  parameters: [c : Nat, fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((if (Census::shifted (decoy c) (decoy rest) 32) then 1 else 0) + (decoyZero c rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: decoyMinus,
+  parameters: [c : Nat, fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((if (Census::shifted (decoy c) (decoy rest) 36) then 1 else 0) + (decoyMinus c rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: decoyOpposite,
+  parameters: [c : Nat, fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((if (Census::shifted (decoy c) (decoy rest) 40) then 1 else 0) + (decoyOpposite c rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: decoyCensus,
+  parameters: [fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => (((((((decoySame rest 96) =? 1) && ((decoyPlus rest 96) =? 20)) && ((decoyZero rest 96) =? 54)) && ((decoyMinus rest 96) =? 20)) && ((decoyOpposite rest 96) =? 1)) && (decoyCensus rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: dsum_a,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((project (decoy rest) a) + (dsum_a rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: dsum_b,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((project (decoy rest) b) + (dsum_b rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: dsum_c,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((project (decoy rest) c) + (dsum_c rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: dsum_d,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((project (decoy rest) d) + (dsum_d rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: dsum_e,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((project (decoy rest) e) + (dsum_e rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: dsum_f,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((project (decoy rest) f) + (dsum_f rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: dsum_g,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((project (decoy rest) g) + (dsum_g rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: dsum_h,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((project (decoy rest) h) + (dsum_h rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: dsum_aa,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (decoy rest) a) (project (decoy rest) a) : Nat) + (dsum_aa rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: dsum_ab,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (decoy rest) a) (project (decoy rest) b) : Nat) + (dsum_ab rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: dsum_ac,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (decoy rest) a) (project (decoy rest) c) : Nat) + (dsum_ac rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: dsum_ad,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (decoy rest) a) (project (decoy rest) d) : Nat) + (dsum_ad rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: dsum_ae,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (decoy rest) a) (project (decoy rest) e) : Nat) + (dsum_ae rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: dsum_af,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (decoy rest) a) (project (decoy rest) f) : Nat) + (dsum_af rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: dsum_ag,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (decoy rest) a) (project (decoy rest) g) : Nat) + (dsum_ag rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: dsum_ah,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (decoy rest) a) (project (decoy rest) h) : Nat) + (dsum_ah rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: dsum_bb,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (decoy rest) b) (project (decoy rest) b) : Nat) + (dsum_bb rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: dsum_bc,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (decoy rest) b) (project (decoy rest) c) : Nat) + (dsum_bc rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: dsum_bd,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (decoy rest) b) (project (decoy rest) d) : Nat) + (dsum_bd rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: dsum_be,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (decoy rest) b) (project (decoy rest) e) : Nat) + (dsum_be rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: dsum_bf,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (decoy rest) b) (project (decoy rest) f) : Nat) + (dsum_bf rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: dsum_bg,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (decoy rest) b) (project (decoy rest) g) : Nat) + (dsum_bg rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: dsum_bh,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (decoy rest) b) (project (decoy rest) h) : Nat) + (dsum_bh rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: dsum_cc,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (decoy rest) c) (project (decoy rest) c) : Nat) + (dsum_cc rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: dsum_cd,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (decoy rest) c) (project (decoy rest) d) : Nat) + (dsum_cd rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: dsum_ce,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (decoy rest) c) (project (decoy rest) e) : Nat) + (dsum_ce rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: dsum_cf,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (decoy rest) c) (project (decoy rest) f) : Nat) + (dsum_cf rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: dsum_cg,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (decoy rest) c) (project (decoy rest) g) : Nat) + (dsum_cg rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: dsum_ch,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (decoy rest) c) (project (decoy rest) h) : Nat) + (dsum_ch rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: dsum_dd,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (decoy rest) d) (project (decoy rest) d) : Nat) + (dsum_dd rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: dsum_de,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (decoy rest) d) (project (decoy rest) e) : Nat) + (dsum_de rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: dsum_df,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (decoy rest) d) (project (decoy rest) f) : Nat) + (dsum_df rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: dsum_dg,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (decoy rest) d) (project (decoy rest) g) : Nat) + (dsum_dg rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: dsum_dh,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (decoy rest) d) (project (decoy rest) h) : Nat) + (dsum_dh rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: dsum_ee,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (decoy rest) e) (project (decoy rest) e) : Nat) + (dsum_ee rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: dsum_ef,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (decoy rest) e) (project (decoy rest) f) : Nat) + (dsum_ef rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: dsum_eg,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (decoy rest) e) (project (decoy rest) g) : Nat) + (dsum_eg rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: dsum_eh,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (decoy rest) e) (project (decoy rest) h) : Nat) + (dsum_eh rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: dsum_ff,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (decoy rest) f) (project (decoy rest) f) : Nat) + (dsum_ff rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: dsum_fg,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (decoy rest) f) (project (decoy rest) g) : Nat) + (dsum_fg rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: dsum_fh,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (decoy rest) f) (project (decoy rest) h) : Nat) + (dsum_fh rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: dsum_gg,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (decoy rest) g) (project (decoy rest) g) : Nat) + (dsum_gg rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: dsum_gh,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (decoy rest) g) (project (decoy rest) h) : Nat) + (dsum_gh rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: dsum_hh,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (decoy rest) h) (project (decoy rest) h) : Nat) + (dsum_hh rest))),
+  recursive_argument: fuel
+}
+
+definition{name: decoyFrame, parameters: [], result: Bool, body: ((((((((((((((((((((((((((((((((((((((dsum_aa 96) + 384) =? ((prim multiply 2 ((dsum_a 96) + (dsum_a 96)) : Nat) + 96)) && (((dsum_ab 96) + 384) =? ((prim multiply 2 ((dsum_a 96) + (dsum_b 96)) : Nat) + 0))) && (((dsum_ac 96) + 384) =? ((prim multiply 2 ((dsum_a 96) + (dsum_c 96)) : Nat) + 0))) && (((dsum_ad 96) + 384) =? ((prim multiply 2 ((dsum_a 96) + (dsum_d 96)) : Nat) + 0))) && (((dsum_ae 96) + 384) =? ((prim multiply 2 ((dsum_a 96) + (dsum_e 96)) : Nat) + 0))) && (((dsum_af 96) + 384) =? ((prim multiply 2 ((dsum_a 96) + (dsum_f 96)) : Nat) + 0))) && (((dsum_ag 96) + 384) =? ((prim multiply 2 ((dsum_a 96) + (dsum_g 96)) : Nat) + 0))) && (((dsum_ah 96) + 384) =? ((prim multiply 2 ((dsum_a 96) + (dsum_h 96)) : Nat) + 0))) && (((dsum_bb 96) + 384) =? ((prim multiply 2 ((dsum_b 96) + (dsum_b 96)) : Nat) + 96))) && (((dsum_bc 96) + 384) =? ((prim multiply 2 ((dsum_b 96) + (dsum_c 96)) : Nat) + 0))) && (((dsum_bd 96) + 384) =? ((prim multiply 2 ((dsum_b 96) + (dsum_d 96)) : Nat) + 0))) && (((dsum_be 96) + 384) =? ((prim multiply 2 ((dsum_b 96) + (dsum_e 96)) : Nat) + 0))) && (((dsum_bf 96) + 384) =? ((prim multiply 2 ((dsum_b 96) + (dsum_f 96)) : Nat) + 0))) && (((dsum_bg 96) + 384) =? ((prim multiply 2 ((dsum_b 96) + (dsum_g 96)) : Nat) + 0))) && (((dsum_bh 96) + 384) =? ((prim multiply 2 ((dsum_b 96) + (dsum_h 96)) : Nat) + 0))) && (((dsum_cc 96) + 384) =? ((prim multiply 2 ((dsum_c 96) + (dsum_c 96)) : Nat) + 96))) && (((dsum_cd 96) + 384) =? ((prim multiply 2 ((dsum_c 96) + (dsum_d 96)) : Nat) + 0))) && (((dsum_ce 96) + 384) =? ((prim multiply 2 ((dsum_c 96) + (dsum_e 96)) : Nat) + 0))) && (((dsum_cf 96) + 384) =? ((prim multiply 2 ((dsum_c 96) + (dsum_f 96)) : Nat) + 0))) && (((dsum_cg 96) + 384) =? ((prim multiply 2 ((dsum_c 96) + (dsum_g 96)) : Nat) + 0))) && (((dsum_ch 96) + 384) =? ((prim multiply 2 ((dsum_c 96) + (dsum_h 96)) : Nat) + 0))) && (((dsum_dd 96) + 384) =? ((prim multiply 2 ((dsum_d 96) + (dsum_d 96)) : Nat) + 96))) && (((dsum_de 96) + 384) =? ((prim multiply 2 ((dsum_d 96) + (dsum_e 96)) : Nat) + 0))) && (((dsum_df 96) + 384) =? ((prim multiply 2 ((dsum_d 96) + (dsum_f 96)) : Nat) + 0))) && (((dsum_dg 96) + 384) =? ((prim multiply 2 ((dsum_d 96) + (dsum_g 96)) : Nat) + 0))) && (((dsum_dh 96) + 384) =? ((prim multiply 2 ((dsum_d 96) + (dsum_h 96)) : Nat) + 0))) && (((dsum_ee 96) + 384) =? ((prim multiply 2 ((dsum_e 96) + (dsum_e 96)) : Nat) + 96))) && (((dsum_ef 96) + 384) =? ((prim multiply 2 ((dsum_e 96) + (dsum_f 96)) : Nat) + 0))) && (((dsum_eg 96) + 384) =? ((prim multiply 2 ((dsum_e 96) + (dsum_g 96)) : Nat) + 0))) && (((dsum_eh 96) + 384) =? ((prim multiply 2 ((dsum_e 96) + (dsum_h 96)) : Nat) + 0))) && (((dsum_ff 96) + 384) =? ((prim multiply 2 ((dsum_f 96) + (dsum_f 96)) : Nat) + 96))) && (((dsum_fg 96) + 384) =? ((prim multiply 2 ((dsum_f 96) + (dsum_g 96)) : Nat) + 0))) && (((dsum_fh 96) + 384) =? ((prim multiply 2 ((dsum_f 96) + (dsum_h 96)) : Nat) + 0))) && (((dsum_gg 96) + 384) =? ((prim multiply 2 ((dsum_g 96) + (dsum_g 96)) : Nat) + 96))) && (((dsum_gh 96) + 384) =? ((prim multiply 2 ((dsum_g 96) + (dsum_h 96)) : Nat) + 0))) && (((dsum_hh 96) + 384) =? ((prim multiply 2 ((dsum_h 96) + (dsum_h 96)) : Nat) + 96)))}
+
+definition{
+  name: thirdDecoy,
+  parameters: [x : Nat, b : Nat, fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((if ((Census::shifted (decoy x) (decoy rest) 28) && (Census::shifted (decoy b) (decoy rest) 28)) then 1 else 0) + (thirdDecoy x b rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: localDecoy,
+  parameters: [x : Nat, fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((if (Census::shifted (decoy x) (decoy rest) 28) then (thirdDecoy x rest 96) else 0) + (localDecoy x rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: thirdAtlas,
+  parameters: [x : Nat, b : Nat, fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((if ((Census::shifted (Equivariant::image x) (Equivariant::image rest) 28) && (Census::shifted (Equivariant::image b) (Equivariant::image rest) 28)) then 1 else 0) + (thirdAtlas x b rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: localAtlas,
+  parameters: [x : Nat, fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((if (Census::shifted (Equivariant::image x) (Equivariant::image rest) 28) then (thirdAtlas x rest 96) else 0) + (localAtlas x rest))),
+  recursive_argument: fuel
+}
+
+definition{name: productClass, parameters: [a : Nat, b : Nat], result: Nat, body: (if (Census::shifted (Equivariant::image a) (Equivariant::image b) 24) then 0 else (if (Census::shifted (Equivariant::image a) (Equivariant::image b) 28) then 1 else (if (Census::shifted (Equivariant::image a) (Equivariant::image b) 32) then 2 else (if (Census::shifted (Equivariant::image a) (Equivariant::image b) 36) then 3 else 4))))}
+
+definition{name: kind, parameters: [a : Nat, b : Nat], result: Nat, body: ((prim multiply 2 ((prim multiply 2 ((prim multiply 2 ((prim multiply 2 ((prim multiply 2 ((prim multiply 2 (productClass a b) : Nat) + (if ((Census::blocks48of2 a) =? (Census::blocks48of2 b)) then 1 else 0)) : Nat) + (if ((Census::blocks24of4 a) =? (Census::blocks24of4 b)) then 1 else 0)) : Nat) + (if ((Census::blocks12of8 a) =? (Census::blocks12of8 b)) then 1 else 0)) : Nat) + (if ((Census::blocks6of16 a) =? (Census::blocks6of16 b)) then 1 else 0)) : Nat) + (if ((Census::blocks4of24 a) =? (Census::blocks4of24 b)) then 1 else 0)) : Nat) + (if ((Census::blocks2of48 a) =? (Census::blocks2of48 b)) then 1 else 0))}
+
+definition{
+  name: kindCount,
+  parameters: [k : Nat, fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((if ((kind 0 rest) =? k) then 1 else 0) + (kindCount k rest))),
+  recursive_argument: fuel
+}
+
+definition{name: weight, parameters: [k : Nat], result: Nat, body: (if (k =? 63) then 2 else (if (k =? 64) then 3 else (if (k =? 67) then 5 else (if (k =? 128) then 7 else (if (k =? 129) then 11 else (if (k =? 133) then 13 else (if (k =? 143) then 17 else (if (k =? 149) then 19 else (if (k =? 192) then 23 else (if (k =? 195) then 29 else (if (k =? 319) then 31 else 1)))))))))))}
+
+definition{name: response, parameters: [c : Nat, a : Nat], result: Nat, body: (weight (kind a c))}
+
+definition{name: responseWithLevel, parameters: [c : Nat, a : Nat], result: Nat, body: ((weight (kind a c)) + (Classes::modality c))}
+
+definition{
+  name: commutesBelow,
+  parameters: [g : Nat, c : Nat, fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => (((response (Census::applyGen g c) (Census::applyGen g rest)) =? (response c rest)) && (commutesBelow g c rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: commutesFor,
+  parameters: [g : Nat, fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => ((commutesBelow g rest 96) && (commutesFor g rest))),
+  recursive_argument: fuel
+}
+
+definition{name: closer, parameters: [x : E8::V8, c : Nat, b : Nat], result: Bool, body: (((E8::product x (Equivariant::image b)) + (prim multiply 2 (E8::total (Equivariant::image c)) : Nat)) <? ((E8::product x (Equivariant::image c)) + (prim multiply 2 (E8::total (Equivariant::image b)) : Nat)))}
+
+definition{
+  name: nearest,
+  parameters: [x : E8::V8, fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => (let b : Nat := (nearest x rest); (if (closer x rest b) then rest else b))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: codesToItself,
+  parameters: [fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => (((nearest (Equivariant::image rest) 96) =? rest) && (codesToItself rest))),
+  recursive_argument: fuel
+}
+
+theorem{
+  name: the_decoy_has_the_census_and_frame_of_the_atlas,
+  parameters: [],
+  statement: (((((decoyRoots 96) && (decoyPairs 48)) && (decoyCensus 96)) && (decoyFrame)) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: the_decoy_is_not_the_atlas_its_cells_are_not_all_alike,
+  parameters: [],
+  statement: (((((localAtlas 0 96) =? 168) && ((localAtlas 50 96) =? 168)) && (((localDecoy 13 96) =? 162) && ((localDecoy 8 96) =? 172))) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: seen_from_one_cell_there_are_eleven_kinds_of_pairs,
+  parameters: [],
+  statement: (((((((((((((kindCount 63 96) =? 1) && ((kindCount 64 96) =? 12)) && ((kindCount 67 96) =? 8)) && ((kindCount 128 96) =? 24)) && ((kindCount 129 96) =? 16)) && ((kindCount 133 96) =? 6)) && ((kindCount 143 96) =? 6)) && ((kindCount 149 96) =? 2)) && ((kindCount 192 96) =? 12)) && ((kindCount 195 96) =? 8)) && ((kindCount 319 96) =? 1)) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: a_layer_weighted_by_kind_commutes_with_the_scope_rotation,
+  parameters: [],
+  statement: ((commutesFor 0 96) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: a_layer_weighted_by_kind_commutes_with_the_context_rotation,
+  parameters: [],
+  statement: ((commutesFor 1 96) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: a_layer_weighted_by_kind_commutes_with_the_first_involution,
+  parameters: [],
+  statement: ((commutesFor 2 96) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: a_layer_weighted_by_kind_commutes_with_the_second_involution,
+  parameters: [],
+  statement: ((commutesFor 3 96) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: a_layer_that_reads_the_level_does_not_commute,
+  parameters: [],
+  statement: ((not ((responseWithLevel (Census::applyGen 2 2) (Census::applyGen 2 0)) =? (responseWithLevel 2 0))) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: nearest_cell_coding_sends_every_cell_to_itself,
+  parameters: [],
+  statement: ((codesToItself 96) = true),
+  proof: decide{},
+  axioms: []
+}
+\end{semanticmodule}
+\end{lexlean}
