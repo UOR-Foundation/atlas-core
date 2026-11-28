@@ -2,17 +2,17 @@
   "schema": "prism/report/1",
   "ok": true,
   "command": "verify",
-  "durationMs": 45000,
+  "durationMs": 98377,
   "summary": {
-    "modulesChecked": 12,
+    "modulesChecked": 13,
     "lexiconEntriesBound": 20,
-    "theoremsDeclared": 73,
-    "theoremsVerified": 73,
+    "theoremsDeclared": 88,
+    "theoremsVerified": 88,
     "contractViolations": 0,
     "contractRoot": ".",
     "spec": "template/2",
-    "idsRegistered": 13,
-    "scenarios": 13,
+    "idsRegistered": 14,
+    "scenarios": 14,
     "authorities": 0,
     "claims": 0,
     "designViolations": 0,
@@ -135,6 +135,81 @@
         },
         {
           "name": "PrismAtlasClaim.Bridge.bridge_sends_the_mirror_to_the_negative_root",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Census.every_cell_is_reached_from_cell_zero",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Census.every_cell_sees_1_20_54_20_1",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Census.flip_0_is_a_symmetry_of_the_vectors",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Census.flip_1_is_a_symmetry_of_the_vectors",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Census.the_12_blocks_of_8_are_preserved",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Census.the_24_blocks_of_4_are_preserved",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Census.the_256_edge_graph_is_not_preserved",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Census.the_2_blocks_of_48_are_preserved",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Census.the_48_blocks_of_2_are_preserved",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Census.the_4_blocks_of_24_are_preserved",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Census.the_6_blocks_of_16_are_preserved",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Census.the_blocks_of_24_are_the_four_scopes",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Census.the_second_moment_identity_holds_and_the_fourth_fails",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Census.the_three_levels_are_not_preserved",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Census.the_vectors_form_a_tight_frame",
           "status": "proved",
           "axioms": []
         },
@@ -444,7 +519,7 @@
           ]
         }
       ],
-      "semantic_id": "7d8d408b684aea77d54b5058f2afd3bb3c0031e3cda3a83a6c51383a3e897805",
+      "semantic_id": "2639cbcfb31a8071c28b8ffb4978527fe6d056d847a5faab61b014efc75d15d6",
       "kernel": "blake3:2f254140590074724ca1a8033080e0ae0834a018e06481ad7ccf7de9b80f175a",
       "library": "blake3:f5502e3d8e4fd563f8bd352b427883149abd5dca0e6c47002fe686a5ddeae995",
       "reason": null
@@ -452,11 +527,11 @@
     "sources": {
       "present": true,
       "matchesSnapshot": true,
-      "semantic_id": "7d8d408b684aea77d54b5058f2afd3bb3c0031e3cda3a83a6c51383a3e897805",
+      "semantic_id": "2639cbcfb31a8071c28b8ffb4978527fe6d056d847a5faab61b014efc75d15d6",
       "lexlean": "blake3:4f302c18e02a46b0d015c57bd389a0754b301ec876aa7a637f786c4562274ecb",
       "reason": null
     },
-    "address": "blake3:297fec79689ea30c8943dc9b550e9f918d9d29b18a0800ea21ff42e4f38d8f62",
+    "address": "blake3:6100b0ee2052bb7685be575ba96dbcf1caebfade759515d9c6aef08861be51cd",
     "page": "authored"
   },
   "diagnostics": []

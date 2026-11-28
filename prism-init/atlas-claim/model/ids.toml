@@ -122,3 +122,10 @@ level = "build"
 suite = "app"
 statement = "Applied to the recorded counts of the run of 2026-11-28, the sealed rules give: no directed pair passes, the replication gate is closed, and E2, E4 and the Atlas-specific claim are left uninterpreted"
 theorems = ["Results.pair_0_rates_from_raw_counts", "Results.pair_1_rates_from_raw_counts", "Results.pair_2_rates_from_raw_counts", "Results.pair_3_rates_from_raw_counts", "Results.pair_4_rates_from_raw_counts", "Results.pair_5_rates_from_raw_counts", "Results.the_number_of_passing_pairs", "Results.the_replication_gate", "Results.the_verdict_on_e2", "Results.the_verdict_on_e4", "Results.the_verdict_on_the_atlas_specific_claim"]
+
+[[id]]
+id = "ATL-13"
+level = "build"
+suite = "app"
+statement = "What the object forces: every cell sees the same inner products (1, 20, 54, 20, 1), the vectors form a tight frame, four generators are symmetries and reach every cell, six systems of blocks are preserved and the blocks of 24 are the four scopes, while the three levels and the 256-edge graph are not preserved"
+theorems = ["Census.every_cell_sees_1_20_54_20_1", "Census.the_vectors_form_a_tight_frame", "Census.flip_0_is_a_symmetry_of_the_vectors", "Census.flip_1_is_a_symmetry_of_the_vectors", "Census.every_cell_is_reached_from_cell_zero", "Census.the_48_blocks_of_2_are_preserved", "Census.the_24_blocks_of_4_are_preserved", "Census.the_12_blocks_of_8_are_preserved", "Census.the_6_blocks_of_16_are_preserved", "Census.the_4_blocks_of_24_are_preserved", "Census.the_2_blocks_of_48_are_preserved", "Census.the_blocks_of_24_are_the_four_scopes", "Census.the_three_levels_are_not_preserved", "Census.the_256_edge_graph_is_not_preserved", "Census.the_second_moment_identity_holds_and_the_fourth_fails"]

@@ -2,23 +2,23 @@
   "schema": "prism/report/1",
   "ok": true,
   "command": "check",
-  "durationMs": 233,
+  "durationMs": 398,
   "summary": {
-    "modulesChecked": 12,
+    "modulesChecked": 13,
     "lexiconEntriesBound": 20,
-    "theoremsDeclared": 73,
-    "theoremsVerified": 73,
+    "theoremsDeclared": 88,
+    "theoremsVerified": 88,
     "contractViolations": 0,
     "contractRoot": ".",
     "spec": "template/2",
-    "idsRegistered": 13,
-    "scenarios": 13,
+    "idsRegistered": 14,
+    "scenarios": 14,
     "authorities": 0,
     "claims": 0,
     "designViolations": 0,
     "briefViolations": 0,
     "reused": {
-      "model": "blake3:c5051e005672efcb4976f4800abb7a711212f6340691b071151c191e99763bc7"
+      "model": "blake3:d1dd619192e9dd2a18e9cbe0809b72863210667cd0b433892ca1b90d41dd4069"
     }
   },
   "diagnostics": []

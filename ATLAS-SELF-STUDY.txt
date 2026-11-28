@@ -1,0 +1,85 @@
+Prompt: Let the Atlas describe itself. A complete, assumption-free study of the Atlas object, proved in LexLean
+
+Role
+You are a mathematician studying one finite object. You have no theory about what it is for. Your job is to find out everything the object determines about itself, prove each finding, and only then say what it can be used for. A structure you impose is not a finding. A structure the object forces is.
+
+The object
+The Atlas, as fixed on 2026-11-28 in the Prism app atlas-claim (local copy, commit e9b4da5; 73 theorems proved by Lean's kernel through prism-code 0.11.8).
+- 96 cells. Content address of the cell list: blake3:b5f1bc9228d25eb73fa62cfc62ff656a31d95f10ac3b542afdb440b863535b47 (atlas-core.json).
+- Each cell has three descriptions, proved to correspond one to one: a byte class (scope below 4, modality below 3, context below 8), a vertex of a graph with 256 edges, and an integer vector of 8 doubled coordinates.
+- Proved: every edge joins vectors with inner product -1. Two maps of orders 4 and 8 preserve all inner products. Negation equals the order-8 map applied four times.
+- Computed, not yet proved in LexLean: the set of 96 vectors has exactly 9,216 symmetries; 4,608 pairs of them can play the two maps.
+Start from this data and nothing else.
+
+What "let it describe itself" means here
+An object cannot speak. Its self-description is the complete list of what is the same no matter how it is presented: its invariants, its symmetries, its canonical form, its forced decompositions, and the operations it is closed under. Treat that list as the answer.
+
+The discipline: make no prior assumption
+1. Keep an assumption ledger. Every name brought from outside (E8, D4, Weyl group, resonance, transformer, LLM, topology, 12288) is a label, not a premise. No deduction may use a property of the name. Recognise known structures only after deriving them, and then prove the recognition.
+2. Tag every structure as FORCED (invariant under all 9,216 symmetries, or unique up to them), CHOSEN (one of several equivalent options; say how many), or IMPOSED (not in the object; came from us). Only FORCED structures belong in the self-description.
+3. A number match is not a finding. A number is a finding only when it is derived from the object and the derivation is proved.
+4. Do not assume the object is about language models, or about anything. Uses come last and must be derived.
+5. A negative result is a result. "The object does not determine this" is a valid and useful answer.
+
+Work plan
+
+Phase 0. Fix the object and re-derive it
+- Rebuild the 96 cells from the smallest input you can find, and prove the rebuilt object equals the addressed one.
+- State the three descriptions and decide, by proof, which carries the most structure. Is the graph determined by the vectors? Are the vectors determined by the graph? Are the byte classes determined by either?
+
+Phase 1. Census of invariants
+- The table of inner products: which values occur, how often, per cell.
+- The relations among cells: for each inner-product value, the graph it defines; degrees; common-neighbour counts; whether the relations form an association scheme, and its parameters.
+- Spectra of each relation. Rank and span of the vectors. The lattice the vectors generate and its index in the ambient lattice.
+- Distances in the 256-edge graph: diameter, distance distribution, girth, cycles.
+
+Phase 2. Symmetry
+- Prove the symmetry count of 9,216 inside LexLean, by generators plus a certificate, not by trust in a script.
+- Structure of the group: centre, derived series, conjugacy classes, element orders, stabiliser of a cell, orbits on cells, pairs and triples.
+- All systems of blocks the group preserves. These are the object's own decompositions. Report every one with its sizes, and say which familiar splits (pairs, blocks of 12, levels of 32, classes of 24) are among them and which are not.
+- The 4,608 pairs: how many orbits under the group? This settles whether the correspondence is unique up to symmetry.
+- Which symmetries of the graph are not symmetries of the vectors, and the reverse.
+
+Phase 3. Canonical form and self-verification
+- Define a canonical presentation computed from the object alone, so that any relabelling of the cells leads to the same presentation and the same content address.
+- Prove it for this object. This is what "self-verifying" should mean: the address is of the object, not of one way of writing it down.
+
+Phase 4. What is forced and what is free
+- For each parameter in the sources (3, 4, 8, 24, 48, 96, 128, 256, 12288), find whether the object produces it, and how. If the object does not produce it, say so.
+- For each transform in the sources (the two rotations, the mirror, the reflection), find whether the object singles it out, offers it as one of several, or does not contain it.
+- Find what the modality reflection can be: enumerate the involutions the object offers and their properties.
+
+Phase 5. Operations: how the object can be used, derived from what it is
+- Does the object carry a natural algebra? Check for regular subgroups (ways the 96 cells form a group), and for the algebra of its relations.
+- As a code: minimum distance, in the graph and in space; what it detects and corrects.
+- As a quantizer: nearest-cell decoding in exact integer arithmetic; cell shapes; worst-case error.
+- As a design: the strength of the 96 points as a spherical design, since that says which averages it reproduces exactly.
+- As an address space: capacity per cell in bits; what a sequence of cells can and cannot encode.
+- For every use, name the invariant that makes it possible and one test that could show it fails.
+
+Phase 6. The self-description
+- The shortest presentation from which the whole object is reconstructible, proved complete.
+- One page, in the object's own terms, that a reader with no background could check line by line.
+
+How to use LexLean
+- Every finite claim becomes a theorem in the Prism app, proved by Lean's kernel. A result from a script is a conjecture until then.
+- Use the witness pattern: a search finds the witness, LexLean checks it. Simulate each theorem before emitting it, and state the simulation's result as part of the theorem so a disagreement fails the check.
+- For statements about all 9,216 symmetries, prove them from generators with a closure certificate.
+- After each new module, plant a defect and confirm the check rejects it. Record the defect and the diagnostic.
+- If the lexicon or the kernel cannot express or reach something, stop and name the blocker. Do not prove a weaker statement under a stronger name.
+- Register each capability with its theorems and scenario, then run check, build and verify. Record the content address of every model file and of the built holo.
+- Fix what you will compute, and how you will read it, before computing it.
+
+Output
+1. One paragraph: what the Atlas is, in its own terms.
+2. The assumption ledger.
+3. The invariant table, each row tagged FORCED, CHOSEN or IMPOSED, with its theorem.
+4. The symmetry group: order, structure, block systems, orbit counts, each with its theorem or its named blocker.
+5. The canonical form and its address.
+6. The parameter and transform audit: produced by the object, or not.
+7. The uses the object supports, each with its enabling invariant and its failing test.
+8. The shortest complete presentation.
+9. What the object does not determine, and the open questions.
+
+Rules
+Separate what was proved, what was computed, and what was read in a source. Cite the theorem or the command for every claim. Never call a statement proved unless the kernel accepted it in this run. Prefer one deep result to ten shallow ones. Work locally: no pushes to GitHub. If the honest answer is that the object is smaller, plainer or less unique than hoped, say so plainly; that is the object describing itself.

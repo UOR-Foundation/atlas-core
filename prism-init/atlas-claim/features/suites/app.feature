@@ -81,3 +81,9 @@ Feature: app
     Given the model in app/src/Results.lex.tex, which holds only raw counts
     When prism-code check has Lean's kernel compute the rates and apply the sealed rules
     Then the verdict is the kernel's and the counts are measured, not proved
+
+  @ATL-13 @build
+  Scenario: What the object forces: every cell sees the same inner products (1, 20, 54, 20, 1), the vectors form a tight frame, four generators are symmetries and reach every cell, six systems of blocks are preserved and the blocks of 24 are the four scopes, while the three levels and the 256-edge graph are not preserved
+    Given the model in app/src/Census.lex.tex
+    When prism-code check has Lean's kernel prove its 15 theorems
+    Then the forced structure of the object is separated from what was chosen

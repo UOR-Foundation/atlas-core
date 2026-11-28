@@ -1,0 +1,839 @@
+\begin{lexlean}{Census}
+\useglossary{lexlean.std.bool@1.2.0}
+\useglossary{lexlean.std.nat@1.2.0}
+\useglossary{prism.arch@1.0.0}
+\importmodule{Bridge}
+\importmodule{Classes}
+\importmodule{E8}
+\importmodule{Equivariant}
+\title{Text application model}
+\begin{semanticmodule}
+definition{name: flip0, parameters: [c : Nat], result: Nat, body: (if (c <? 48) then (if (c <? 24) then (if (c <? 12) then (if (c <? 6) then (if (c <? 3) then (if (c <? 1) then 0 else (if (c <? 2) then 7 else 22)) else (if (c <? 4) then 5 else (if (c <? 5) then 4 else 3))) else (if (c <? 9) then (if (c <? 7) then 18 else (if (c <? 8) then 1 else 8)) else (if (c <? 10) then 9 else (if (c <? 11) then 15 else 14)))) else (if (c <? 18) then (if (c <? 15) then (if (c <? 13) then 12 else (if (c <? 14) then 13 else 11)) else (if (c <? 16) then 10 else (if (c <? 17) then 16 else 17))) else (if (c <? 21) then (if (c <? 19) then 6 else (if (c <? 20) then 19 else 20)) else (if (c <? 22) then 21 else (if (c <? 23) then 2 else 23))))) else (if (c <? 36) then (if (c <? 30) then (if (c <? 27) then (if (c <? 25) then 38 else (if (c <? 26) then 25 else 37)) else (if (c <? 28) then 31 else (if (c <? 29) then 34 else 29))) else (if (c <? 33) then (if (c <? 31) then 33 else (if (c <? 32) then 27 else 46)) else (if (c <? 34) then 30 else (if (c <? 35) then 28 else 44)))) else (if (c <? 42) then (if (c <? 39) then (if (c <? 37) then 42 else (if (c <? 38) then 26 else 24)) else (if (c <? 40) then 40 else (if (c <? 41) then 39 else 41))) else (if (c <? 45) then (if (c <? 43) then 36 else (if (c <? 44) then 43 else 35)) else (if (c <? 46) then 45 else (if (c <? 47) then 32 else 47)))))) else (if (c <? 72) then (if (c <? 60) then (if (c <? 54) then (if (c <? 51) then (if (c <? 49) then 68 else (if (c <? 50) then 51 else 50)) else (if (c <? 52) then 49 else (if (c <? 53) then 64 else 55))) else (if (c <? 57) then (if (c <? 55) then 54 else (if (c <? 56) then 53 else 61)) else (if (c <? 58) then 60 else (if (c <? 59) then 58 else 59)))) else (if (c <? 66) then (if (c <? 63) then (if (c <? 61) then 57 else (if (c <? 62) then 56 else 62)) else (if (c <? 64) then 63 else (if (c <? 65) then 52 else 65))) else (if (c <? 69) then (if (c <? 67) then 66 else (if (c <? 68) then 67 else 48)) else (if (c <? 70) then 69 else (if (c <? 71) then 70 else 71))))) else (if (c <? 84) then (if (c <? 78) then (if (c <? 75) then (if (c <? 73) then 83 else (if (c <? 74) then 77 else 80)) else (if (c <? 76) then 75 else (if (c <? 77) then 87 else 73))) else (if (c <? 81) then (if (c <? 79) then 84 else (if (c <? 80) then 79 else 74)) else (if (c <? 82) then 90 else (if (c <? 83) then 88 else 72)))) else (if (c <? 90) then (if (c <? 87) then (if (c <? 85) then 78 else (if (c <? 86) then 94 else 92)) else (if (c <? 88) then 76 else (if (c <? 89) then 82 else 89))) else (if (c <? 93) then (if (c <? 91) then 81 else (if (c <? 92) then 91 else 86)) else (if (c <? 94) then 93 else (if (c <? 95) then 85 else 95)))))))}
+
+definition{name: flip1, parameters: [c : Nat], result: Nat, body: (if (c <? 48) then (if (c <? 24) then (if (c <? 12) then (if (c <? 6) then (if (c <? 3) then (if (c <? 1) then 0 else (if (c <? 2) then 1 else 2)) else (if (c <? 4) then 3 else (if (c <? 5) then 4 else 5))) else (if (c <? 9) then (if (c <? 7) then 6 else (if (c <? 8) then 7 else 8)) else (if (c <? 10) then 9 else (if (c <? 11) then 10 else 11)))) else (if (c <? 18) then (if (c <? 15) then (if (c <? 13) then 12 else (if (c <? 14) then 13 else 14)) else (if (c <? 16) then 15 else (if (c <? 17) then 16 else 17))) else (if (c <? 21) then (if (c <? 19) then 18 else (if (c <? 20) then 19 else 20)) else (if (c <? 22) then 21 else (if (c <? 23) then 22 else 23))))) else (if (c <? 36) then (if (c <? 30) then (if (c <? 27) then (if (c <? 25) then 78 else (if (c <? 26) then 79 else 72)) else (if (c <? 28) then 73 else (if (c <? 29) then 74 else 75))) else (if (c <? 33) then (if (c <? 31) then 76 else (if (c <? 32) then 77 else 86)) else (if (c <? 34) then 87 else (if (c <? 35) then 80 else 81)))) else (if (c <? 42) then (if (c <? 39) then (if (c <? 37) then 82 else (if (c <? 38) then 83 else 84)) else (if (c <? 40) then 85 else (if (c <? 41) then 94 else 95))) else (if (c <? 45) then (if (c <? 43) then 88 else (if (c <? 44) then 89 else 90)) else (if (c <? 46) then 91 else (if (c <? 47) then 92 else 93)))))) else (if (c <? 72) then (if (c <? 60) then (if (c <? 54) then (if (c <? 51) then (if (c <? 49) then 52 else (if (c <? 50) then 53 else 54)) else (if (c <? 52) then 55 else (if (c <? 53) then 48 else 49))) else (if (c <? 57) then (if (c <? 55) then 50 else (if (c <? 56) then 51 else 60)) else (if (c <? 58) then 61 else (if (c <? 59) then 62 else 63)))) else (if (c <? 66) then (if (c <? 63) then (if (c <? 61) then 56 else (if (c <? 62) then 57 else 58)) else (if (c <? 64) then 59 else (if (c <? 65) then 68 else 69))) else (if (c <? 69) then (if (c <? 67) then 70 else (if (c <? 68) then 71 else 64)) else (if (c <? 70) then 65 else (if (c <? 71) then 66 else 67))))) else (if (c <? 84) then (if (c <? 78) then (if (c <? 75) then (if (c <? 73) then 26 else (if (c <? 74) then 27 else 28)) else (if (c <? 76) then 29 else (if (c <? 77) then 30 else 31))) else (if (c <? 81) then (if (c <? 79) then 24 else (if (c <? 80) then 25 else 34)) else (if (c <? 82) then 35 else (if (c <? 83) then 36 else 37)))) else (if (c <? 90) then (if (c <? 87) then (if (c <? 85) then 38 else (if (c <? 86) then 39 else 32)) else (if (c <? 88) then 33 else (if (c <? 89) then 42 else 43))) else (if (c <? 93) then (if (c <? 91) then 44 else (if (c <? 92) then 45 else 46)) else (if (c <? 94) then 47 else (if (c <? 95) then 40 else 41)))))))}
+
+definition{name: applyGen, parameters: [k : Nat, c : Nat], result: Nat, body: (if (k =? 0) then (Classes::sigma c) else (if (k =? 1) then (Classes::tau c) else (if (k =? 2) then (flip0 c) else (flip1 c))))}
+
+definition{name: shifted, parameters: [u : E8::V8, v : E8::V8, offset : Nat], result: Bool, body: (((E8::product u v) + offset) =? (prim multiply 2 ((E8::total u) + (E8::total v)) : Nat))}
+
+definition{
+  name: countSame,
+  parameters: [c : Nat, fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((if (shifted (Equivariant::image c) (Equivariant::image rest) 24) then 1 else 0) + (countSame c rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: countPlus,
+  parameters: [c : Nat, fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((if (shifted (Equivariant::image c) (Equivariant::image rest) 28) then 1 else 0) + (countPlus c rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: countZero,
+  parameters: [c : Nat, fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((if (shifted (Equivariant::image c) (Equivariant::image rest) 32) then 1 else 0) + (countZero c rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: countMinus,
+  parameters: [c : Nat, fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((if (shifted (Equivariant::image c) (Equivariant::image rest) 36) then 1 else 0) + (countMinus c rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: countOpposite,
+  parameters: [c : Nat, fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((if (shifted (Equivariant::image c) (Equivariant::image rest) 40) then 1 else 0) + (countOpposite c rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: censusHolds,
+  parameters: [fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => (((((((countSame rest 96) =? 1) && ((countPlus rest 96) =? 20)) && ((countZero rest 96) =? 54)) && ((countMinus rest 96) =? 20)) && ((countOpposite rest 96) =? 1)) && (censusHolds rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: sum_a,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((project (Equivariant::image rest) a) + (sum_a rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: sum_b,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((project (Equivariant::image rest) b) + (sum_b rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: sum_c,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((project (Equivariant::image rest) c) + (sum_c rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: sum_d,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((project (Equivariant::image rest) d) + (sum_d rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: sum_e,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((project (Equivariant::image rest) e) + (sum_e rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: sum_f,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((project (Equivariant::image rest) f) + (sum_f rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: sum_g,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((project (Equivariant::image rest) g) + (sum_g rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: sum_h,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((project (Equivariant::image rest) h) + (sum_h rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: sum_aa,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (Equivariant::image rest) a) (project (Equivariant::image rest) a) : Nat) + (sum_aa rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: sum_ab,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (Equivariant::image rest) a) (project (Equivariant::image rest) b) : Nat) + (sum_ab rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: sum_ac,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (Equivariant::image rest) a) (project (Equivariant::image rest) c) : Nat) + (sum_ac rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: sum_ad,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (Equivariant::image rest) a) (project (Equivariant::image rest) d) : Nat) + (sum_ad rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: sum_ae,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (Equivariant::image rest) a) (project (Equivariant::image rest) e) : Nat) + (sum_ae rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: sum_af,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (Equivariant::image rest) a) (project (Equivariant::image rest) f) : Nat) + (sum_af rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: sum_ag,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (Equivariant::image rest) a) (project (Equivariant::image rest) g) : Nat) + (sum_ag rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: sum_ah,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (Equivariant::image rest) a) (project (Equivariant::image rest) h) : Nat) + (sum_ah rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: sum_bb,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (Equivariant::image rest) b) (project (Equivariant::image rest) b) : Nat) + (sum_bb rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: sum_bc,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (Equivariant::image rest) b) (project (Equivariant::image rest) c) : Nat) + (sum_bc rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: sum_bd,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (Equivariant::image rest) b) (project (Equivariant::image rest) d) : Nat) + (sum_bd rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: sum_be,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (Equivariant::image rest) b) (project (Equivariant::image rest) e) : Nat) + (sum_be rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: sum_bf,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (Equivariant::image rest) b) (project (Equivariant::image rest) f) : Nat) + (sum_bf rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: sum_bg,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (Equivariant::image rest) b) (project (Equivariant::image rest) g) : Nat) + (sum_bg rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: sum_bh,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (Equivariant::image rest) b) (project (Equivariant::image rest) h) : Nat) + (sum_bh rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: sum_cc,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (Equivariant::image rest) c) (project (Equivariant::image rest) c) : Nat) + (sum_cc rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: sum_cd,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (Equivariant::image rest) c) (project (Equivariant::image rest) d) : Nat) + (sum_cd rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: sum_ce,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (Equivariant::image rest) c) (project (Equivariant::image rest) e) : Nat) + (sum_ce rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: sum_cf,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (Equivariant::image rest) c) (project (Equivariant::image rest) f) : Nat) + (sum_cf rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: sum_cg,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (Equivariant::image rest) c) (project (Equivariant::image rest) g) : Nat) + (sum_cg rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: sum_ch,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (Equivariant::image rest) c) (project (Equivariant::image rest) h) : Nat) + (sum_ch rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: sum_dd,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (Equivariant::image rest) d) (project (Equivariant::image rest) d) : Nat) + (sum_dd rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: sum_de,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (Equivariant::image rest) d) (project (Equivariant::image rest) e) : Nat) + (sum_de rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: sum_df,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (Equivariant::image rest) d) (project (Equivariant::image rest) f) : Nat) + (sum_df rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: sum_dg,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (Equivariant::image rest) d) (project (Equivariant::image rest) g) : Nat) + (sum_dg rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: sum_dh,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (Equivariant::image rest) d) (project (Equivariant::image rest) h) : Nat) + (sum_dh rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: sum_ee,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (Equivariant::image rest) e) (project (Equivariant::image rest) e) : Nat) + (sum_ee rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: sum_ef,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (Equivariant::image rest) e) (project (Equivariant::image rest) f) : Nat) + (sum_ef rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: sum_eg,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (Equivariant::image rest) e) (project (Equivariant::image rest) g) : Nat) + (sum_eg rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: sum_eh,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (Equivariant::image rest) e) (project (Equivariant::image rest) h) : Nat) + (sum_eh rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: sum_ff,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (Equivariant::image rest) f) (project (Equivariant::image rest) f) : Nat) + (sum_ff rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: sum_fg,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (Equivariant::image rest) f) (project (Equivariant::image rest) g) : Nat) + (sum_fg rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: sum_fh,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (Equivariant::image rest) f) (project (Equivariant::image rest) h) : Nat) + (sum_fh rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: sum_gg,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (Equivariant::image rest) g) (project (Equivariant::image rest) g) : Nat) + (sum_gg rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: sum_gh,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (Equivariant::image rest) g) (project (Equivariant::image rest) h) : Nat) + (sum_gh rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: sum_hh,
+  parameters: [fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply (project (Equivariant::image rest) h) (project (Equivariant::image rest) h) : Nat) + (sum_hh rest))),
+  recursive_argument: fuel
+}
+
+definition{name: frameHolds, parameters: [], result: Bool, body: ((((((((((((((((((((((((((((((((((((((sum_aa 96) + 384) =? ((prim multiply 2 ((sum_a 96) + (sum_a 96)) : Nat) + 96)) && (((sum_ab 96) + 384) =? ((prim multiply 2 ((sum_a 96) + (sum_b 96)) : Nat) + 0))) && (((sum_ac 96) + 384) =? ((prim multiply 2 ((sum_a 96) + (sum_c 96)) : Nat) + 0))) && (((sum_ad 96) + 384) =? ((prim multiply 2 ((sum_a 96) + (sum_d 96)) : Nat) + 0))) && (((sum_ae 96) + 384) =? ((prim multiply 2 ((sum_a 96) + (sum_e 96)) : Nat) + 0))) && (((sum_af 96) + 384) =? ((prim multiply 2 ((sum_a 96) + (sum_f 96)) : Nat) + 0))) && (((sum_ag 96) + 384) =? ((prim multiply 2 ((sum_a 96) + (sum_g 96)) : Nat) + 0))) && (((sum_ah 96) + 384) =? ((prim multiply 2 ((sum_a 96) + (sum_h 96)) : Nat) + 0))) && (((sum_bb 96) + 384) =? ((prim multiply 2 ((sum_b 96) + (sum_b 96)) : Nat) + 96))) && (((sum_bc 96) + 384) =? ((prim multiply 2 ((sum_b 96) + (sum_c 96)) : Nat) + 0))) && (((sum_bd 96) + 384) =? ((prim multiply 2 ((sum_b 96) + (sum_d 96)) : Nat) + 0))) && (((sum_be 96) + 384) =? ((prim multiply 2 ((sum_b 96) + (sum_e 96)) : Nat) + 0))) && (((sum_bf 96) + 384) =? ((prim multiply 2 ((sum_b 96) + (sum_f 96)) : Nat) + 0))) && (((sum_bg 96) + 384) =? ((prim multiply 2 ((sum_b 96) + (sum_g 96)) : Nat) + 0))) && (((sum_bh 96) + 384) =? ((prim multiply 2 ((sum_b 96) + (sum_h 96)) : Nat) + 0))) && (((sum_cc 96) + 384) =? ((prim multiply 2 ((sum_c 96) + (sum_c 96)) : Nat) + 96))) && (((sum_cd 96) + 384) =? ((prim multiply 2 ((sum_c 96) + (sum_d 96)) : Nat) + 0))) && (((sum_ce 96) + 384) =? ((prim multiply 2 ((sum_c 96) + (sum_e 96)) : Nat) + 0))) && (((sum_cf 96) + 384) =? ((prim multiply 2 ((sum_c 96) + (sum_f 96)) : Nat) + 0))) && (((sum_cg 96) + 384) =? ((prim multiply 2 ((sum_c 96) + (sum_g 96)) : Nat) + 0))) && (((sum_ch 96) + 384) =? ((prim multiply 2 ((sum_c 96) + (sum_h 96)) : Nat) + 0))) && (((sum_dd 96) + 384) =? ((prim multiply 2 ((sum_d 96) + (sum_d 96)) : Nat) + 96))) && (((sum_de 96) + 384) =? ((prim multiply 2 ((sum_d 96) + (sum_e 96)) : Nat) + 0))) && (((sum_df 96) + 384) =? ((prim multiply 2 ((sum_d 96) + (sum_f 96)) : Nat) + 0))) && (((sum_dg 96) + 384) =? ((prim multiply 2 ((sum_d 96) + (sum_g 96)) : Nat) + 0))) && (((sum_dh 96) + 384) =? ((prim multiply 2 ((sum_d 96) + (sum_h 96)) : Nat) + 0))) && (((sum_ee 96) + 384) =? ((prim multiply 2 ((sum_e 96) + (sum_e 96)) : Nat) + 96))) && (((sum_ef 96) + 384) =? ((prim multiply 2 ((sum_e 96) + (sum_f 96)) : Nat) + 0))) && (((sum_eg 96) + 384) =? ((prim multiply 2 ((sum_e 96) + (sum_g 96)) : Nat) + 0))) && (((sum_eh 96) + 384) =? ((prim multiply 2 ((sum_e 96) + (sum_h 96)) : Nat) + 0))) && (((sum_ff 96) + 384) =? ((prim multiply 2 ((sum_f 96) + (sum_f 96)) : Nat) + 96))) && (((sum_fg 96) + 384) =? ((prim multiply 2 ((sum_f 96) + (sum_g 96)) : Nat) + 0))) && (((sum_fh 96) + 384) =? ((prim multiply 2 ((sum_f 96) + (sum_h 96)) : Nat) + 0))) && (((sum_gg 96) + 384) =? ((prim multiply 2 ((sum_g 96) + (sum_g 96)) : Nat) + 96))) && (((sum_gh 96) + 384) =? ((prim multiply 2 ((sum_g 96) + (sum_h 96)) : Nat) + 0))) && (((sum_hh 96) + 384) =? ((prim multiply 2 ((sum_h 96) + (sum_h 96)) : Nat) + 96)))}
+
+definition{
+  name: flip0ProductBelow,
+  parameters: [a : Nat, fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => ((Equivariant::sameProduct (Equivariant::image a) (Equivariant::image rest) (Equivariant::image (flip0 a)) (Equivariant::image (flip0 rest))) && (flip0ProductBelow a rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: flip0KeepsProducts,
+  parameters: [fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => ((flip0ProductBelow rest 96) && (flip0KeepsProducts rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: flip0IsInvolution,
+  parameters: [fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => ((((flip0 rest) <? 96) && ((flip0 (flip0 rest)) =? rest)) && (flip0IsInvolution rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: flip1ProductBelow,
+  parameters: [a : Nat, fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => ((Equivariant::sameProduct (Equivariant::image a) (Equivariant::image rest) (Equivariant::image (flip1 a)) (Equivariant::image (flip1 rest))) && (flip1ProductBelow a rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: flip1KeepsProducts,
+  parameters: [fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => ((flip1ProductBelow rest 96) && (flip1KeepsProducts rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: flip1IsInvolution,
+  parameters: [fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => ((((flip1 rest) <? 96) && ((flip1 (flip1 rest)) =? rest)) && (flip1IsInvolution rest))),
+  recursive_argument: fuel
+}
+
+definition{name: reachFrom, parameters: [c : Nat], result: Nat, body: (if (c <? 48) then (if (c <? 24) then (if (c <? 12) then (if (c <? 6) then (if (c <? 3) then (if (c <? 1) then 0 else (if (c <? 2) then 0 else 1)) else (if (c <? 4) then 2 else (if (c <? 5) then 3 else 3))) else (if (c <? 9) then (if (c <? 7) then 78 else (if (c <? 8) then 1 else 80)) else (if (c <? 10) then 8 else (if (c <? 11) then 82 else 83)))) else (if (c <? 18) then (if (c <? 15) then (if (c <? 13) then 84 else (if (c <? 14) then 85 else 86)) else (if (c <? 16) then 87 else (if (c <? 17) then 23 else 16))) else (if (c <? 21) then (if (c <? 19) then 6 else (if (c <? 20) then 18 else 92)) else (if (c <? 22) then 20 else (if (c <? 23) then 2 else 22))))) else (if (c <? 36) then (if (c <? 30) then (if (c <? 27) then (if (c <? 25) then 0 else (if (c <? 26) then 24 else 25)) else (if (c <? 28) then 26 else (if (c <? 29) then 27 else 5))) else (if (c <? 33) then (if (c <? 31) then 6 else (if (c <? 32) then 7 else 39)) else (if (c <? 34) then 32 else (if (c <? 35) then 28 else 11)))) else (if (c <? 42) then (if (c <? 39) then (if (c <? 37) then 12 else (if (c <? 38) then 26 else 24)) else (if (c <? 40) then 38 else (if (c <? 41) then 39 else 40))) else (if (c <? 45) then (if (c <? 43) then 18 else (if (c <? 44) then 42 else 20)) else (if (c <? 46) then 44 else (if (c <? 47) then 22 else 46)))))) else (if (c <? 72) then (if (c <? 60) then (if (c <? 54) then (if (c <? 51) then (if (c <? 49) then 24 else (if (c <? 50) then 48 else 49)) else (if (c <? 52) then 49 else (if (c <? 53) then 48 else 49))) else (if (c <? 57) then (if (c <? 55) then 50 else (if (c <? 56) then 31 else 63)) else (if (c <? 58) then 61 else (if (c <? 59) then 62 else 63)))) else (if (c <? 66) then (if (c <? 63) then (if (c <? 61) then 56 else (if (c <? 62) then 37 else 38)) else (if (c <? 64) then 62 else (if (c <? 65) then 68 else 69))) else (if (c <? 69) then (if (c <? 67) then 70 else (if (c <? 68) then 71 else 48)) else (if (c <? 70) then 68 else (if (c <? 71) then 69 else 70))))) else (if (c <? 84) then (if (c <? 78) then (if (c <? 75) then (if (c <? 73) then 48 else (if (c <? 74) then 72 else 73)) else (if (c <? 76) then 51 else (if (c <? 77) then 52 else 31))) else (if (c <? 81) then (if (c <? 79) then 24 else (if (c <? 80) then 25 else 74)) else (if (c <? 82) then 80 else (if (c <? 83) then 58 else 72)))) else (if (c <? 90) then (if (c <? 87) then (if (c <? 85) then 38 else (if (c <? 86) then 39 else 62)) else (if (c <? 88) then 76 else (if (c <? 89) then 64 else 65))) else (if (c <? 93) then (if (c <? 91) then 44 else (if (c <? 92) then 45 else 68)) else (if (c <? 94) then 92 else (if (c <? 95) then 40 else 41)))))))}
+
+definition{name: reachBy, parameters: [c : Nat], result: Nat, body: (if (c <? 48) then (if (c <? 24) then (if (c <? 12) then (if (c <? 6) then (if (c <? 3) then (if (c <? 1) then 0 else (if (c <? 2) then 1 else 1)) else (if (c <? 4) then 1 else (if (c <? 5) then 1 else 2))) else (if (c <? 9) then (if (c <? 7) then 0 else (if (c <? 8) then 2 else 0)) else (if (c <? 10) then 1 else (if (c <? 11) then 0 else 0)))) else (if (c <? 18) then (if (c <? 15) then (if (c <? 13) then 0 else (if (c <? 14) then 0 else 0)) else (if (c <? 16) then 0 else (if (c <? 17) then 1 else 1))) else (if (c <? 21) then (if (c <? 19) then 2 else (if (c <? 20) then 1 else 0)) else (if (c <? 22) then 1 else (if (c <? 23) then 2 else 1))))) else (if (c <? 36) then (if (c <? 30) then (if (c <? 27) then (if (c <? 25) then 0 else (if (c <? 26) then 1 else 1)) else (if (c <? 28) then 1 else (if (c <? 29) then 1 else 0))) else (if (c <? 33) then (if (c <? 31) then 0 else (if (c <? 32) then 0 else 1)) else (if (c <? 34) then 1 else (if (c <? 35) then 2 else 0)))) else (if (c <? 42) then (if (c <? 39) then (if (c <? 37) then 0 else (if (c <? 38) then 2 else 2)) else (if (c <? 40) then 1 else (if (c <? 41) then 2 else 1))) else (if (c <? 45) then (if (c <? 43) then 0 else (if (c <? 44) then 1 else 0)) else (if (c <? 46) then 1 else (if (c <? 47) then 0 else 1)))))) else (if (c <? 72) then (if (c <? 60) then (if (c <? 54) then (if (c <? 51) then (if (c <? 49) then 0 else (if (c <? 50) then 1 else 1)) else (if (c <? 52) then 2 else (if (c <? 53) then 3 else 3))) else (if (c <? 57) then (if (c <? 55) then 3 else (if (c <? 56) then 0 else 1)) else (if (c <? 58) then 3 else (if (c <? 59) then 3 else 3)))) else (if (c <? 66) then (if (c <? 63) then (if (c <? 61) then 3 else (if (c <? 62) then 0 else 0)) else (if (c <? 64) then 1 else (if (c <? 65) then 3 else 3))) else (if (c <? 69) then (if (c <? 67) then 3 else (if (c <? 68) then 3 else 2)) else (if (c <? 70) then 1 else (if (c <? 71) then 1 else 1))))) else (if (c <? 84) then (if (c <? 78) then (if (c <? 75) then (if (c <? 73) then 0 else (if (c <? 74) then 1 else 1)) else (if (c <? 76) then 0 else (if (c <? 77) then 0 else 3))) else (if (c <? 81) then (if (c <? 79) then 3 else (if (c <? 80) then 3 else 2)) else (if (c <? 82) then 1 else (if (c <? 83) then 0 else 2)))) else (if (c <? 90) then (if (c <? 87) then (if (c <? 85) then 3 else (if (c <? 86) then 3 else 0)) else (if (c <? 88) then 2 else (if (c <? 89) then 0 else 0))) else (if (c <? 93) then (if (c <? 91) then 3 else (if (c <? 92) then 3 else 0)) else (if (c <? 94) then 1 else (if (c <? 95) then 3 else 3)))))))}
+
+definition{name: reachStep, parameters: [c : Nat], result: Nat, body: (if (c <? 48) then (if (c <? 24) then (if (c <? 12) then (if (c <? 6) then (if (c <? 3) then (if (c <? 1) then 0 else (if (c <? 2) then 1 else 2)) else (if (c <? 4) then 3 else (if (c <? 5) then 4 else 4))) else (if (c <? 9) then (if (c <? 7) then 3 else (if (c <? 8) then 2 else 7)) else (if (c <? 10) then 8 else (if (c <? 11) then 6 else 5)))) else (if (c <? 18) then (if (c <? 15) then (if (c <? 13) then 4 else (if (c <? 14) then 5 else 5)) else (if (c <? 16) then 6 else (if (c <? 17) then 5 else 6))) else (if (c <? 21) then (if (c <? 19) then 4 else (if (c <? 20) then 5 else 5)) else (if (c <? 22) then 6 else (if (c <? 23) then 3 else 4))))) else (if (c <? 36) then (if (c <? 30) then (if (c <? 27) then (if (c <? 25) then 1 else (if (c <? 26) then 2 else 3)) else (if (c <? 28) then 4 else (if (c <? 29) then 5 else 5))) else (if (c <? 33) then (if (c <? 31) then 4 else (if (c <? 32) then 3 else 4)) else (if (c <? 34) then 5 else (if (c <? 35) then 6 else 6)))) else (if (c <? 42) then (if (c <? 39) then (if (c <? 37) then 5 else (if (c <? 38) then 4 else 2)) else (if (c <? 40) then 3 else (if (c <? 41) then 4 else 5))) else (if (c <? 45) then (if (c <? 43) then 5 else (if (c <? 44) then 6 else 6)) else (if (c <? 46) then 7 else (if (c <? 47) then 4 else 5)))))) else (if (c <? 72) then (if (c <? 60) then (if (c <? 54) then (if (c <? 51) then (if (c <? 49) then 2 else (if (c <? 50) then 3 else 4)) else (if (c <? 52) then 4 else (if (c <? 53) then 3 else 4))) else (if (c <? 57) then (if (c <? 55) then 5 else (if (c <? 56) then 4 else 5)) else (if (c <? 58) then 6 else (if (c <? 59) then 4 else 5)))) else (if (c <? 66) then (if (c <? 63) then (if (c <? 61) then 6 else (if (c <? 62) then 5 else 3)) else (if (c <? 64) then 4 else (if (c <? 65) then 4 else 5))) else (if (c <? 69) then (if (c <? 67) then 6 else (if (c <? 68) then 7 else 3)) else (if (c <? 70) then 4 else (if (c <? 71) then 5 else 6))))) else (if (c <? 84) then (if (c <? 78) then (if (c <? 75) then (if (c <? 73) then 3 else (if (c <? 74) then 4 else 5)) else (if (c <? 76) then 5 else (if (c <? 77) then 4 else 4))) else (if (c <? 81) then (if (c <? 79) then 2 else (if (c <? 80) then 3 else 6)) else (if (c <? 82) then 7 else (if (c <? 83) then 5 else 4)))) else (if (c <? 90) then (if (c <? 87) then (if (c <? 85) then 3 else (if (c <? 86) then 4 else 4)) else (if (c <? 88) then 5 else (if (c <? 89) then 5 else 6))) else (if (c <? 93) then (if (c <? 91) then 7 else (if (c <? 92) then 8 else 4)) else (if (c <? 94) then 5 else (if (c <? 95) then 5 else 6)))))))}
+
+definition{
+  name: reached,
+  parameters: [fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => (((rest =? 0) || (((applyGen (reachBy rest) (reachFrom rest)) =? rest) && ((reachStep (reachFrom rest)) <? (reachStep rest)))) && (reached rest))),
+  recursive_argument: fuel
+}
+
+definition{name: blocks48of2, parameters: [c : Nat], result: Nat, body: (if (c <? 48) then (if (c <? 24) then (if (c <? 12) then (if (c <? 6) then (if (c <? 3) then (if (c <? 1) then 0 else (if (c <? 2) then 1 else 2)) else (if (c <? 4) then 3 else (if (c <? 5) then 0 else 1))) else (if (c <? 9) then (if (c <? 7) then 2 else (if (c <? 8) then 3 else 4)) else (if (c <? 10) then 5 else (if (c <? 11) then 6 else 7)))) else (if (c <? 18) then (if (c <? 15) then (if (c <? 13) then 4 else (if (c <? 14) then 5 else 6)) else (if (c <? 16) then 7 else (if (c <? 17) then 8 else 9))) else (if (c <? 21) then (if (c <? 19) then 10 else (if (c <? 20) then 11 else 8)) else (if (c <? 22) then 9 else (if (c <? 23) then 10 else 11))))) else (if (c <? 36) then (if (c <? 30) then (if (c <? 27) then (if (c <? 25) then 12 else (if (c <? 26) then 13 else 14)) else (if (c <? 28) then 15 else (if (c <? 29) then 12 else 13))) else (if (c <? 33) then (if (c <? 31) then 14 else (if (c <? 32) then 15 else 16)) else (if (c <? 34) then 17 else (if (c <? 35) then 18 else 19)))) else (if (c <? 42) then (if (c <? 39) then (if (c <? 37) then 16 else (if (c <? 38) then 17 else 18)) else (if (c <? 40) then 19 else (if (c <? 41) then 20 else 21))) else (if (c <? 45) then (if (c <? 43) then 22 else (if (c <? 44) then 23 else 20)) else (if (c <? 46) then 21 else (if (c <? 47) then 22 else 23)))))) else (if (c <? 72) then (if (c <? 60) then (if (c <? 54) then (if (c <? 51) then (if (c <? 49) then 24 else (if (c <? 50) then 25 else 26)) else (if (c <? 52) then 27 else (if (c <? 53) then 24 else 25))) else (if (c <? 57) then (if (c <? 55) then 26 else (if (c <? 56) then 27 else 28)) else (if (c <? 58) then 29 else (if (c <? 59) then 30 else 31)))) else (if (c <? 66) then (if (c <? 63) then (if (c <? 61) then 28 else (if (c <? 62) then 29 else 30)) else (if (c <? 64) then 31 else (if (c <? 65) then 32 else 33))) else (if (c <? 69) then (if (c <? 67) then 34 else (if (c <? 68) then 35 else 32)) else (if (c <? 70) then 33 else (if (c <? 71) then 34 else 35))))) else (if (c <? 84) then (if (c <? 78) then (if (c <? 75) then (if (c <? 73) then 36 else (if (c <? 74) then 37 else 38)) else (if (c <? 76) then 39 else (if (c <? 77) then 36 else 37))) else (if (c <? 81) then (if (c <? 79) then 38 else (if (c <? 80) then 39 else 40)) else (if (c <? 82) then 41 else (if (c <? 83) then 42 else 43)))) else (if (c <? 90) then (if (c <? 87) then (if (c <? 85) then 40 else (if (c <? 86) then 41 else 42)) else (if (c <? 88) then 43 else (if (c <? 89) then 44 else 45))) else (if (c <? 93) then (if (c <? 91) then 46 else (if (c <? 92) then 47 else 44)) else (if (c <? 94) then 45 else (if (c <? 95) then 46 else 47)))))))}
+
+definition{name: blocks48of2First, parameters: [l : Nat], result: Nat, body: (if (l <? 24) then (if (l <? 12) then (if (l <? 6) then (if (l <? 3) then (if (l <? 1) then 0 else (if (l <? 2) then 1 else 2)) else (if (l <? 4) then 3 else (if (l <? 5) then 8 else 9))) else (if (l <? 9) then (if (l <? 7) then 10 else (if (l <? 8) then 11 else 16)) else (if (l <? 10) then 17 else (if (l <? 11) then 18 else 19)))) else (if (l <? 18) then (if (l <? 15) then (if (l <? 13) then 24 else (if (l <? 14) then 25 else 26)) else (if (l <? 16) then 27 else (if (l <? 17) then 32 else 33))) else (if (l <? 21) then (if (l <? 19) then 34 else (if (l <? 20) then 35 else 40)) else (if (l <? 22) then 41 else (if (l <? 23) then 42 else 43))))) else (if (l <? 36) then (if (l <? 30) then (if (l <? 27) then (if (l <? 25) then 48 else (if (l <? 26) then 49 else 50)) else (if (l <? 28) then 51 else (if (l <? 29) then 56 else 57))) else (if (l <? 33) then (if (l <? 31) then 58 else (if (l <? 32) then 59 else 64)) else (if (l <? 34) then 65 else (if (l <? 35) then 66 else 67)))) else (if (l <? 42) then (if (l <? 39) then (if (l <? 37) then 72 else (if (l <? 38) then 73 else 74)) else (if (l <? 40) then 75 else (if (l <? 41) then 80 else 81))) else (if (l <? 45) then (if (l <? 43) then 82 else (if (l <? 44) then 83 else 88)) else (if (l <? 46) then 89 else (if (l <? 47) then 90 else 91))))))}
+
+definition{
+  name: blocks48of2Size,
+  parameters: [l : Nat, fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((if ((blocks48of2 rest) =? l) then 1 else 0) + (blocks48of2Size l rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: blocks48of2Sizes,
+  parameters: [fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => (((blocks48of2Size rest 96) =? 2) && (blocks48of2Sizes rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: blocks48of2KeptBy,
+  parameters: [k : Nat, fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => (((blocks48of2 (applyGen k rest)) =? (blocks48of2 (applyGen k (blocks48of2First (blocks48of2 rest))))) && (blocks48of2KeptBy k rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: blocks48of2Kept,
+  parameters: [fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => ((blocks48of2KeptBy rest 96) && (blocks48of2Kept rest))),
+  recursive_argument: fuel
+}
+
+definition{name: blocks24of4, parameters: [c : Nat], result: Nat, body: (if (c <? 48) then (if (c <? 24) then (if (c <? 12) then (if (c <? 6) then (if (c <? 3) then (if (c <? 1) then 0 else (if (c <? 2) then 1 else 2)) else (if (c <? 4) then 3 else (if (c <? 5) then 0 else 1))) else (if (c <? 9) then (if (c <? 7) then 2 else (if (c <? 8) then 3 else 4)) else (if (c <? 10) then 5 else (if (c <? 11) then 6 else 7)))) else (if (c <? 18) then (if (c <? 15) then (if (c <? 13) then 4 else (if (c <? 14) then 5 else 6)) else (if (c <? 16) then 7 else (if (c <? 17) then 8 else 9))) else (if (c <? 21) then (if (c <? 19) then 10 else (if (c <? 20) then 11 else 8)) else (if (c <? 22) then 9 else (if (c <? 23) then 10 else 11))))) else (if (c <? 36) then (if (c <? 30) then (if (c <? 27) then (if (c <? 25) then 12 else (if (c <? 26) then 13 else 14)) else (if (c <? 28) then 15 else (if (c <? 29) then 12 else 13))) else (if (c <? 33) then (if (c <? 31) then 14 else (if (c <? 32) then 15 else 16)) else (if (c <? 34) then 17 else (if (c <? 35) then 18 else 19)))) else (if (c <? 42) then (if (c <? 39) then (if (c <? 37) then 16 else (if (c <? 38) then 17 else 18)) else (if (c <? 40) then 19 else (if (c <? 41) then 20 else 21))) else (if (c <? 45) then (if (c <? 43) then 22 else (if (c <? 44) then 23 else 20)) else (if (c <? 46) then 21 else (if (c <? 47) then 22 else 23)))))) else (if (c <? 72) then (if (c <? 60) then (if (c <? 54) then (if (c <? 51) then (if (c <? 49) then 2 else (if (c <? 50) then 3 else 0)) else (if (c <? 52) then 1 else (if (c <? 53) then 2 else 3))) else (if (c <? 57) then (if (c <? 55) then 0 else (if (c <? 56) then 1 else 6)) else (if (c <? 58) then 7 else (if (c <? 59) then 4 else 5)))) else (if (c <? 66) then (if (c <? 63) then (if (c <? 61) then 6 else (if (c <? 62) then 7 else 4)) else (if (c <? 64) then 5 else (if (c <? 65) then 10 else 11))) else (if (c <? 69) then (if (c <? 67) then 8 else (if (c <? 68) then 9 else 10)) else (if (c <? 70) then 11 else (if (c <? 71) then 8 else 9))))) else (if (c <? 84) then (if (c <? 78) then (if (c <? 75) then (if (c <? 73) then 14 else (if (c <? 74) then 15 else 12)) else (if (c <? 76) then 13 else (if (c <? 77) then 14 else 15))) else (if (c <? 81) then (if (c <? 79) then 12 else (if (c <? 80) then 13 else 18)) else (if (c <? 82) then 19 else (if (c <? 83) then 16 else 17)))) else (if (c <? 90) then (if (c <? 87) then (if (c <? 85) then 18 else (if (c <? 86) then 19 else 16)) else (if (c <? 88) then 17 else (if (c <? 89) then 22 else 23))) else (if (c <? 93) then (if (c <? 91) then 20 else (if (c <? 92) then 21 else 22)) else (if (c <? 94) then 23 else (if (c <? 95) then 20 else 21)))))))}
+
+definition{name: blocks24of4First, parameters: [l : Nat], result: Nat, body: (if (l <? 12) then (if (l <? 6) then (if (l <? 3) then (if (l <? 1) then 0 else (if (l <? 2) then 1 else 2)) else (if (l <? 4) then 3 else (if (l <? 5) then 8 else 9))) else (if (l <? 9) then (if (l <? 7) then 10 else (if (l <? 8) then 11 else 16)) else (if (l <? 10) then 17 else (if (l <? 11) then 18 else 19)))) else (if (l <? 18) then (if (l <? 15) then (if (l <? 13) then 24 else (if (l <? 14) then 25 else 26)) else (if (l <? 16) then 27 else (if (l <? 17) then 32 else 33))) else (if (l <? 21) then (if (l <? 19) then 34 else (if (l <? 20) then 35 else 40)) else (if (l <? 22) then 41 else (if (l <? 23) then 42 else 43)))))}
+
+definition{
+  name: blocks24of4Size,
+  parameters: [l : Nat, fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((if ((blocks24of4 rest) =? l) then 1 else 0) + (blocks24of4Size l rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: blocks24of4Sizes,
+  parameters: [fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => (((blocks24of4Size rest 96) =? 4) && (blocks24of4Sizes rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: blocks24of4KeptBy,
+  parameters: [k : Nat, fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => (((blocks24of4 (applyGen k rest)) =? (blocks24of4 (applyGen k (blocks24of4First (blocks24of4 rest))))) && (blocks24of4KeptBy k rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: blocks24of4Kept,
+  parameters: [fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => ((blocks24of4KeptBy rest 96) && (blocks24of4Kept rest))),
+  recursive_argument: fuel
+}
+
+definition{name: blocks12of8, parameters: [c : Nat], result: Nat, body: (if (c <? 48) then (if (c <? 24) then (if (c <? 12) then (if (c <? 6) then (if (c <? 3) then (if (c <? 1) then 0 else (if (c <? 2) then 1 else 0)) else (if (c <? 4) then 1 else (if (c <? 5) then 0 else 1))) else (if (c <? 9) then (if (c <? 7) then 0 else (if (c <? 8) then 1 else 2)) else (if (c <? 10) then 2 else (if (c <? 11) then 2 else 2)))) else (if (c <? 18) then (if (c <? 15) then (if (c <? 13) then 2 else (if (c <? 14) then 2 else 2)) else (if (c <? 16) then 2 else (if (c <? 17) then 0 else 1))) else (if (c <? 21) then (if (c <? 19) then 0 else (if (c <? 20) then 1 else 0)) else (if (c <? 22) then 1 else (if (c <? 23) then 0 else 1))))) else (if (c <? 36) then (if (c <? 30) then (if (c <? 27) then (if (c <? 25) then 3 else (if (c <? 26) then 4 else 3)) else (if (c <? 28) then 4 else (if (c <? 29) then 3 else 4))) else (if (c <? 33) then (if (c <? 31) then 3 else (if (c <? 32) then 4 else 5)) else (if (c <? 34) then 5 else (if (c <? 35) then 5 else 5)))) else (if (c <? 42) then (if (c <? 39) then (if (c <? 37) then 5 else (if (c <? 38) then 5 else 5)) else (if (c <? 40) then 5 else (if (c <? 41) then 3 else 4))) else (if (c <? 45) then (if (c <? 43) then 3 else (if (c <? 44) then 4 else 3)) else (if (c <? 46) then 4 else (if (c <? 47) then 3 else 4)))))) else (if (c <? 72) then (if (c <? 60) then (if (c <? 54) then (if (c <? 51) then (if (c <? 49) then 6 else (if (c <? 50) then 7 else 6)) else (if (c <? 52) then 7 else (if (c <? 53) then 6 else 7))) else (if (c <? 57) then (if (c <? 55) then 6 else (if (c <? 56) then 7 else 8)) else (if (c <? 58) then 8 else (if (c <? 59) then 8 else 8)))) else (if (c <? 66) then (if (c <? 63) then (if (c <? 61) then 8 else (if (c <? 62) then 8 else 8)) else (if (c <? 64) then 8 else (if (c <? 65) then 6 else 7))) else (if (c <? 69) then (if (c <? 67) then 6 else (if (c <? 68) then 7 else 6)) else (if (c <? 70) then 7 else (if (c <? 71) then 6 else 7))))) else (if (c <? 84) then (if (c <? 78) then (if (c <? 75) then (if (c <? 73) then 9 else (if (c <? 74) then 10 else 9)) else (if (c <? 76) then 10 else (if (c <? 77) then 9 else 10))) else (if (c <? 81) then (if (c <? 79) then 9 else (if (c <? 80) then 10 else 11)) else (if (c <? 82) then 11 else (if (c <? 83) then 11 else 11)))) else (if (c <? 90) then (if (c <? 87) then (if (c <? 85) then 11 else (if (c <? 86) then 11 else 11)) else (if (c <? 88) then 11 else (if (c <? 89) then 9 else 10))) else (if (c <? 93) then (if (c <? 91) then 9 else (if (c <? 92) then 10 else 9)) else (if (c <? 94) then 10 else (if (c <? 95) then 9 else 10)))))))}
+
+definition{name: blocks12of8First, parameters: [l : Nat], result: Nat, body: (if (l <? 6) then (if (l <? 3) then (if (l <? 1) then 0 else (if (l <? 2) then 1 else 8)) else (if (l <? 4) then 24 else (if (l <? 5) then 25 else 32))) else (if (l <? 9) then (if (l <? 7) then 48 else (if (l <? 8) then 49 else 56)) else (if (l <? 10) then 72 else (if (l <? 11) then 73 else 80))))}
+
+definition{
+  name: blocks12of8Size,
+  parameters: [l : Nat, fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((if ((blocks12of8 rest) =? l) then 1 else 0) + (blocks12of8Size l rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: blocks12of8Sizes,
+  parameters: [fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => (((blocks12of8Size rest 96) =? 8) && (blocks12of8Sizes rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: blocks12of8KeptBy,
+  parameters: [k : Nat, fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => (((blocks12of8 (applyGen k rest)) =? (blocks12of8 (applyGen k (blocks12of8First (blocks12of8 rest))))) && (blocks12of8KeptBy k rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: blocks12of8Kept,
+  parameters: [fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => ((blocks12of8KeptBy rest 96) && (blocks12of8Kept rest))),
+  recursive_argument: fuel
+}
+
+definition{name: blocks6of16, parameters: [c : Nat], result: Nat, body: (if (c <? 48) then (if (c <? 24) then (if (c <? 12) then (if (c <? 6) then (if (c <? 3) then (if (c <? 1) then 0 else (if (c <? 2) then 1 else 0)) else (if (c <? 4) then 1 else (if (c <? 5) then 0 else 1))) else (if (c <? 9) then (if (c <? 7) then 0 else (if (c <? 8) then 1 else 2)) else (if (c <? 10) then 2 else (if (c <? 11) then 2 else 2)))) else (if (c <? 18) then (if (c <? 15) then (if (c <? 13) then 2 else (if (c <? 14) then 2 else 2)) else (if (c <? 16) then 2 else (if (c <? 17) then 0 else 1))) else (if (c <? 21) then (if (c <? 19) then 0 else (if (c <? 20) then 1 else 0)) else (if (c <? 22) then 1 else (if (c <? 23) then 0 else 1))))) else (if (c <? 36) then (if (c <? 30) then (if (c <? 27) then (if (c <? 25) then 3 else (if (c <? 26) then 4 else 3)) else (if (c <? 28) then 4 else (if (c <? 29) then 3 else 4))) else (if (c <? 33) then (if (c <? 31) then 3 else (if (c <? 32) then 4 else 5)) else (if (c <? 34) then 5 else (if (c <? 35) then 5 else 5)))) else (if (c <? 42) then (if (c <? 39) then (if (c <? 37) then 5 else (if (c <? 38) then 5 else 5)) else (if (c <? 40) then 5 else (if (c <? 41) then 3 else 4))) else (if (c <? 45) then (if (c <? 43) then 3 else (if (c <? 44) then 4 else 3)) else (if (c <? 46) then 4 else (if (c <? 47) then 3 else 4)))))) else (if (c <? 72) then (if (c <? 60) then (if (c <? 54) then (if (c <? 51) then (if (c <? 49) then 0 else (if (c <? 50) then 1 else 0)) else (if (c <? 52) then 1 else (if (c <? 53) then 0 else 1))) else (if (c <? 57) then (if (c <? 55) then 0 else (if (c <? 56) then 1 else 2)) else (if (c <? 58) then 2 else (if (c <? 59) then 2 else 2)))) else (if (c <? 66) then (if (c <? 63) then (if (c <? 61) then 2 else (if (c <? 62) then 2 else 2)) else (if (c <? 64) then 2 else (if (c <? 65) then 0 else 1))) else (if (c <? 69) then (if (c <? 67) then 0 else (if (c <? 68) then 1 else 0)) else (if (c <? 70) then 1 else (if (c <? 71) then 0 else 1))))) else (if (c <? 84) then (if (c <? 78) then (if (c <? 75) then (if (c <? 73) then 3 else (if (c <? 74) then 4 else 3)) else (if (c <? 76) then 4 else (if (c <? 77) then 3 else 4))) else (if (c <? 81) then (if (c <? 79) then 3 else (if (c <? 80) then 4 else 5)) else (if (c <? 82) then 5 else (if (c <? 83) then 5 else 5)))) else (if (c <? 90) then (if (c <? 87) then (if (c <? 85) then 5 else (if (c <? 86) then 5 else 5)) else (if (c <? 88) then 5 else (if (c <? 89) then 3 else 4))) else (if (c <? 93) then (if (c <? 91) then 3 else (if (c <? 92) then 4 else 3)) else (if (c <? 94) then 4 else (if (c <? 95) then 3 else 4)))))))}
+
+definition{name: blocks6of16First, parameters: [l : Nat], result: Nat, body: (if (l <? 3) then (if (l <? 1) then 0 else (if (l <? 2) then 1 else 8)) else (if (l <? 4) then 24 else (if (l <? 5) then 25 else 32)))}
+
+definition{
+  name: blocks6of16Size,
+  parameters: [l : Nat, fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((if ((blocks6of16 rest) =? l) then 1 else 0) + (blocks6of16Size l rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: blocks6of16Sizes,
+  parameters: [fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => (((blocks6of16Size rest 96) =? 16) && (blocks6of16Sizes rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: blocks6of16KeptBy,
+  parameters: [k : Nat, fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => (((blocks6of16 (applyGen k rest)) =? (blocks6of16 (applyGen k (blocks6of16First (blocks6of16 rest))))) && (blocks6of16KeptBy k rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: blocks6of16Kept,
+  parameters: [fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => ((blocks6of16KeptBy rest 96) && (blocks6of16Kept rest))),
+  recursive_argument: fuel
+}
+
+definition{name: blocks4of24, parameters: [c : Nat], result: Nat, body: (if (c <? 48) then (if (c <? 24) then (if (c <? 12) then (if (c <? 6) then (if (c <? 3) then (if (c <? 1) then 0 else (if (c <? 2) then 0 else 0)) else (if (c <? 4) then 0 else (if (c <? 5) then 0 else 0))) else (if (c <? 9) then (if (c <? 7) then 0 else (if (c <? 8) then 0 else 0)) else (if (c <? 10) then 0 else (if (c <? 11) then 0 else 0)))) else (if (c <? 18) then (if (c <? 15) then (if (c <? 13) then 0 else (if (c <? 14) then 0 else 0)) else (if (c <? 16) then 0 else (if (c <? 17) then 0 else 0))) else (if (c <? 21) then (if (c <? 19) then 0 else (if (c <? 20) then 0 else 0)) else (if (c <? 22) then 0 else (if (c <? 23) then 0 else 0))))) else (if (c <? 36) then (if (c <? 30) then (if (c <? 27) then (if (c <? 25) then 1 else (if (c <? 26) then 1 else 1)) else (if (c <? 28) then 1 else (if (c <? 29) then 1 else 1))) else (if (c <? 33) then (if (c <? 31) then 1 else (if (c <? 32) then 1 else 1)) else (if (c <? 34) then 1 else (if (c <? 35) then 1 else 1)))) else (if (c <? 42) then (if (c <? 39) then (if (c <? 37) then 1 else (if (c <? 38) then 1 else 1)) else (if (c <? 40) then 1 else (if (c <? 41) then 1 else 1))) else (if (c <? 45) then (if (c <? 43) then 1 else (if (c <? 44) then 1 else 1)) else (if (c <? 46) then 1 else (if (c <? 47) then 1 else 1)))))) else (if (c <? 72) then (if (c <? 60) then (if (c <? 54) then (if (c <? 51) then (if (c <? 49) then 2 else (if (c <? 50) then 2 else 2)) else (if (c <? 52) then 2 else (if (c <? 53) then 2 else 2))) else (if (c <? 57) then (if (c <? 55) then 2 else (if (c <? 56) then 2 else 2)) else (if (c <? 58) then 2 else (if (c <? 59) then 2 else 2)))) else (if (c <? 66) then (if (c <? 63) then (if (c <? 61) then 2 else (if (c <? 62) then 2 else 2)) else (if (c <? 64) then 2 else (if (c <? 65) then 2 else 2))) else (if (c <? 69) then (if (c <? 67) then 2 else (if (c <? 68) then 2 else 2)) else (if (c <? 70) then 2 else (if (c <? 71) then 2 else 2))))) else (if (c <? 84) then (if (c <? 78) then (if (c <? 75) then (if (c <? 73) then 3 else (if (c <? 74) then 3 else 3)) else (if (c <? 76) then 3 else (if (c <? 77) then 3 else 3))) else (if (c <? 81) then (if (c <? 79) then 3 else (if (c <? 80) then 3 else 3)) else (if (c <? 82) then 3 else (if (c <? 83) then 3 else 3)))) else (if (c <? 90) then (if (c <? 87) then (if (c <? 85) then 3 else (if (c <? 86) then 3 else 3)) else (if (c <? 88) then 3 else (if (c <? 89) then 3 else 3))) else (if (c <? 93) then (if (c <? 91) then 3 else (if (c <? 92) then 3 else 3)) else (if (c <? 94) then 3 else (if (c <? 95) then 3 else 3)))))))}
+
+definition{name: blocks4of24First, parameters: [l : Nat], result: Nat, body: (if (l <? 2) then (if (l <? 1) then 0 else 24) else (if (l <? 3) then 48 else 72))}
+
+definition{
+  name: blocks4of24Size,
+  parameters: [l : Nat, fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((if ((blocks4of24 rest) =? l) then 1 else 0) + (blocks4of24Size l rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: blocks4of24Sizes,
+  parameters: [fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => (((blocks4of24Size rest 96) =? 24) && (blocks4of24Sizes rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: blocks4of24KeptBy,
+  parameters: [k : Nat, fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => (((blocks4of24 (applyGen k rest)) =? (blocks4of24 (applyGen k (blocks4of24First (blocks4of24 rest))))) && (blocks4of24KeptBy k rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: blocks4of24Kept,
+  parameters: [fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => ((blocks4of24KeptBy rest 96) && (blocks4of24Kept rest))),
+  recursive_argument: fuel
+}
+
+definition{name: blocks2of48, parameters: [c : Nat], result: Nat, body: (if (c <? 48) then (if (c <? 24) then (if (c <? 12) then (if (c <? 6) then (if (c <? 3) then (if (c <? 1) then 0 else (if (c <? 2) then 0 else 0)) else (if (c <? 4) then 0 else (if (c <? 5) then 0 else 0))) else (if (c <? 9) then (if (c <? 7) then 0 else (if (c <? 8) then 0 else 0)) else (if (c <? 10) then 0 else (if (c <? 11) then 0 else 0)))) else (if (c <? 18) then (if (c <? 15) then (if (c <? 13) then 0 else (if (c <? 14) then 0 else 0)) else (if (c <? 16) then 0 else (if (c <? 17) then 0 else 0))) else (if (c <? 21) then (if (c <? 19) then 0 else (if (c <? 20) then 0 else 0)) else (if (c <? 22) then 0 else (if (c <? 23) then 0 else 0))))) else (if (c <? 36) then (if (c <? 30) then (if (c <? 27) then (if (c <? 25) then 1 else (if (c <? 26) then 1 else 1)) else (if (c <? 28) then 1 else (if (c <? 29) then 1 else 1))) else (if (c <? 33) then (if (c <? 31) then 1 else (if (c <? 32) then 1 else 1)) else (if (c <? 34) then 1 else (if (c <? 35) then 1 else 1)))) else (if (c <? 42) then (if (c <? 39) then (if (c <? 37) then 1 else (if (c <? 38) then 1 else 1)) else (if (c <? 40) then 1 else (if (c <? 41) then 1 else 1))) else (if (c <? 45) then (if (c <? 43) then 1 else (if (c <? 44) then 1 else 1)) else (if (c <? 46) then 1 else (if (c <? 47) then 1 else 1)))))) else (if (c <? 72) then (if (c <? 60) then (if (c <? 54) then (if (c <? 51) then (if (c <? 49) then 0 else (if (c <? 50) then 0 else 0)) else (if (c <? 52) then 0 else (if (c <? 53) then 0 else 0))) else (if (c <? 57) then (if (c <? 55) then 0 else (if (c <? 56) then 0 else 0)) else (if (c <? 58) then 0 else (if (c <? 59) then 0 else 0)))) else (if (c <? 66) then (if (c <? 63) then (if (c <? 61) then 0 else (if (c <? 62) then 0 else 0)) else (if (c <? 64) then 0 else (if (c <? 65) then 0 else 0))) else (if (c <? 69) then (if (c <? 67) then 0 else (if (c <? 68) then 0 else 0)) else (if (c <? 70) then 0 else (if (c <? 71) then 0 else 0))))) else (if (c <? 84) then (if (c <? 78) then (if (c <? 75) then (if (c <? 73) then 1 else (if (c <? 74) then 1 else 1)) else (if (c <? 76) then 1 else (if (c <? 77) then 1 else 1))) else (if (c <? 81) then (if (c <? 79) then 1 else (if (c <? 80) then 1 else 1)) else (if (c <? 82) then 1 else (if (c <? 83) then 1 else 1)))) else (if (c <? 90) then (if (c <? 87) then (if (c <? 85) then 1 else (if (c <? 86) then 1 else 1)) else (if (c <? 88) then 1 else (if (c <? 89) then 1 else 1))) else (if (c <? 93) then (if (c <? 91) then 1 else (if (c <? 92) then 1 else 1)) else (if (c <? 94) then 1 else (if (c <? 95) then 1 else 1)))))))}
+
+definition{name: blocks2of48First, parameters: [l : Nat], result: Nat, body: (if (l <? 1) then 0 else 24)}
+
+definition{
+  name: blocks2of48Size,
+  parameters: [l : Nat, fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((if ((blocks2of48 rest) =? l) then 1 else 0) + (blocks2of48Size l rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: blocks2of48Sizes,
+  parameters: [fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => (((blocks2of48Size rest 96) =? 48) && (blocks2of48Sizes rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: blocks2of48KeptBy,
+  parameters: [k : Nat, fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => (((blocks2of48 (applyGen k rest)) =? (blocks2of48 (applyGen k (blocks2of48First (blocks2of48 rest))))) && (blocks2of48KeptBy k rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: blocks2of48Kept,
+  parameters: [fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => ((blocks2of48KeptBy rest 96) && (blocks2of48Kept rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: scopeBelow,
+  parameters: [a : Nat, fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => ((if ((Classes::scope a) =? (Classes::scope rest)) then ((blocks4of24 a) =? (blocks4of24 rest)) else (not ((blocks4of24 a) =? (blocks4of24 rest)))) && (scopeBelow a rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: scopeIsBlock,
+  parameters: [fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => ((scopeBelow rest 96) && (scopeIsBlock rest))),
+  recursive_argument: fuel
+}
+
+definition{name: secondMoment, parameters: [], result: Nat, body: (prim multiply 96 ((prim multiply 2 64 : Nat) + (prim multiply 40 16 : Nat)) : Nat)}
+
+definition{name: fourthMoment, parameters: [], result: Nat, body: (prim multiply 96 ((prim multiply 2 4096 : Nat) + (prim multiply 40 256 : Nat)) : Nat)}
+
+theorem{
+  name: every_cell_sees_1_20_54_20_1,
+  parameters: [],
+  statement: ((censusHolds 96) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: the_vectors_form_a_tight_frame,
+  parameters: [],
+  statement: ((frameHolds) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: flip_0_is_a_symmetry_of_the_vectors,
+  parameters: [],
+  statement: (((flip0IsInvolution 96) && (flip0KeepsProducts 96)) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: flip_1_is_a_symmetry_of_the_vectors,
+  parameters: [],
+  statement: (((flip1IsInvolution 96) && (flip1KeepsProducts 96)) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: every_cell_is_reached_from_cell_zero,
+  parameters: [],
+  statement: ((((reachStep 0) =? 0) && (reached 96)) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: the_48_blocks_of_2_are_preserved,
+  parameters: [],
+  statement: (((blocks48of2Sizes 48) && (blocks48of2Kept 4)) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: the_24_blocks_of_4_are_preserved,
+  parameters: [],
+  statement: (((blocks24of4Sizes 24) && (blocks24of4Kept 4)) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: the_12_blocks_of_8_are_preserved,
+  parameters: [],
+  statement: (((blocks12of8Sizes 12) && (blocks12of8Kept 4)) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: the_6_blocks_of_16_are_preserved,
+  parameters: [],
+  statement: (((blocks6of16Sizes 6) && (blocks6of16Kept 4)) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: the_4_blocks_of_24_are_preserved,
+  parameters: [],
+  statement: (((blocks4of24Sizes 4) && (blocks4of24Kept 4)) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: the_2_blocks_of_48_are_preserved,
+  parameters: [],
+  statement: (((blocks2of48Sizes 2) && (blocks2of48Kept 4)) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: the_blocks_of_24_are_the_four_scopes,
+  parameters: [],
+  statement: ((scopeIsBlock 96) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: the_three_levels_are_not_preserved,
+  parameters: [],
+  statement: ((((Classes::modality 0) =? (Classes::modality 2)) && (not ((Classes::modality (applyGen 2 0)) =? (Classes::modality (applyGen 2 2))))) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: the_256_edge_graph_is_not_preserved,
+  parameters: [],
+  statement: (((Bridge::atlasEdge (Equivariant::vertex 0) (Equivariant::vertex 24)) && (not (Bridge::atlasEdge (Equivariant::vertex (applyGen 2 0)) (Equivariant::vertex (applyGen 2 24))))) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: the_second_moment_identity_holds_and_the_fourth_fails,
+  parameters: [],
+  statement: ((((prim multiply 8 (secondMoment) : Nat) =? (prim multiply 9216 64 : Nat)) && (not ((prim multiply 80 (fourthMoment) : Nat) =? (prim multiply 3 (prim multiply 9216 4096 : Nat) : Nat)))) = true),
+  proof: decide{},
+  axioms: []
+}
+\end{semanticmodule}
+\end{lexlean}
