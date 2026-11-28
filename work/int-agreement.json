@@ -1,0 +1,8 @@
+{
+ "prompts": 120,
+ "same_next_token": 120,
+ "integer_choice_rank_in_float_order_max": 0,
+ "same_top_five_set": 120,
+ "largest_score_gap": 0.07240281230770051,
+ "median_score_gap": 0.02628201141487807
+}

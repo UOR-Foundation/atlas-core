@@ -2,17 +2,17 @@
   "schema": "prism/report/1",
   "ok": true,
   "command": "verify",
-  "durationMs": 153837,
+  "durationMs": 180974,
   "summary": {
-    "modulesChecked": 16,
+    "modulesChecked": 17,
     "lexiconEntriesBound": 20,
-    "theoremsDeclared": 110,
-    "theoremsVerified": 110,
+    "theoremsDeclared": 117,
+    "theoremsVerified": 117,
     "contractViolations": 0,
     "contractRoot": ".",
     "spec": "template/2",
-    "idsRegistered": 17,
-    "scenarios": 17,
+    "idsRegistered": 18,
+    "scenarios": 18,
     "authorities": 0,
     "claims": 0,
     "designViolations": 0,
@@ -533,6 +533,41 @@
           "axioms": []
         },
         {
+          "name": "PrismAtlasClaim.Stages.the_engine_computes_the_activation_as_defined_above_zero",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Stages.the_engine_computes_the_activation_as_defined_below_zero",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Stages.the_engine_computes_the_exponential_as_defined",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Stages.the_engine_computes_the_hyperbolic_tangent_as_defined",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Stages.the_engine_rounds_divisions_as_defined",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Stages.the_engine_rounds_shifts_as_defined",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.Stages.the_engine_takes_integer_roots_as_defined",
+          "status": "proved",
+          "axioms": []
+        },
+        {
           "name": "PrismAtlasClaim.Verdict.a_failed_gate_leaves_e2_uninterpreted",
           "status": "proved",
           "axioms": [
@@ -650,7 +685,7 @@
           ]
         }
       ],
-      "semantic_id": "65e5611d7c4c75fd2f64886f5062236da1e1a7262da26ae784d7545d9a98c524",
+      "semantic_id": "f56c327be0921b6633fcad591f545c5065151d5fbf012763662196dabac9fc84",
       "kernel": "blake3:2f254140590074724ca1a8033080e0ae0834a018e06481ad7ccf7de9b80f175a",
       "library": "blake3:f5502e3d8e4fd563f8bd352b427883149abd5dca0e6c47002fe686a5ddeae995",
       "reason": null
@@ -658,11 +693,11 @@
     "sources": {
       "present": true,
       "matchesSnapshot": true,
-      "semantic_id": "65e5611d7c4c75fd2f64886f5062236da1e1a7262da26ae784d7545d9a98c524",
+      "semantic_id": "f56c327be0921b6633fcad591f545c5065151d5fbf012763662196dabac9fc84",
       "lexlean": "blake3:4f302c18e02a46b0d015c57bd389a0754b301ec876aa7a637f786c4562274ecb",
       "reason": null
     },
-    "address": "blake3:582f6d81145a2a8586af1ec824ffd83515a8fafdaa0ea4b28af0e4497efb3107",
+    "address": "blake3:22d81043f3ecb72bb5f48e232b9a69b0d7ff8067a03af468dd8191a373a9c3bf",
     "page": "authored"
   },
   "diagnostics": []

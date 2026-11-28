@@ -1,0 +1,105 @@
+\begin{lexlean}{Stages}
+\useglossary{lexlean.std.bool@1.2.0}
+\useglossary{lexlean.std.nat@1.2.0}
+\useglossary{prism.arch@1.0.0}
+\title{Text application model}
+\begin{semanticmodule}
+definition{
+  name: twoTo,
+  parameters: [k : Nat],
+  result: Nat,
+  body: (match k | Nat.zero => 1 | Nat.succ rest => (prim multiply 2 (twoTo rest) : Nat)),
+  recursive_argument: k
+}
+
+definition{name: roundShift, parameters: [x : Nat, k : Nat], result: Nat, body: (if (k =? 0) then x else (let p : Nat := (twoTo k); (let q : Nat := (prim quotient x p 0 : Nat); (let r : Nat := (prim remainder x p 0 : Nat); (let h : Nat := (prim quotient p 2 0 : Nat); (if (h <? r) then (q + 1) else (if ((r =? h) && ((prim remainder q 2 0 : Nat) =? 1)) then (q + 1) else q)))))))}
+
+definition{name: divRound, parameters: [n : Nat, m : Nat], result: Nat, body: (let q : Nat := (prim quotient n m 0 : Nat); (let r : Nat := (prim remainder n m 0 : Nat); (if (m <? (prim multiply 2 r : Nat)) then (q + 1) else (if (((prim multiply 2 r : Nat) =? m) && ((prim remainder q 2 0 : Nat) =? 1)) then (q + 1) else q))))}
+
+definition{
+  name: rootFrom,
+  parameters: [n : Nat, r : Nat, fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => r | Nat.succ rest => (let c : Nat := (r + (twoTo rest)); (if ((prim multiply c c : Nat) <=? n) then (rootFrom n c rest) else (rootFrom n r rest)))),
+  recursive_argument: fuel
+}
+
+definition{name: intRoot, parameters: [n : Nat], result: Nat, body: (rootFrom n 0 40)}
+
+definition{name: one, parameters: [], result: Nat, body: 1073741824}
+
+definition{
+  name: horner,
+  parameters: [r : Nat, j : Nat, fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => (one) | Nat.succ rest => (prim subtract (one) (divRound (prim multiply r (horner r (j + 1) rest) : Nat) (prim multiply j 65536 : Nat)) : Nat)),
+  recursive_argument: fuel
+}
+
+definition{name: expNeg, parameters: [t : Nat], result: Nat, body: (roundShift (horner (prim remainder t 45426 0 : Nat) 1 12) (prim quotient t 45426 0 : Nat))}
+
+definition{name: tanhPos, parameters: [u : Nat], result: Nat, body: (let e : Nat := (expNeg (prim multiply 32 u : Nat)); (divRound (prim multiply (prim subtract (one) e : Nat) (one) : Nat) ((one) + e)))}
+
+definition{name: geluInner, parameters: [x : Nat], result: Nat, body: (roundShift (prim multiply (x + (roundShift (prim multiply (prim multiply (prim multiply x x : Nat) x : Nat) 46887 : Nat) 44)) 836643 : Nat) 20)}
+
+definition{name: geluPos, parameters: [x : Nat], result: Nat, body: (if (32768 <=? x) then x else (roundShift (prim multiply x ((one) + (tanhPos (geluInner x))) : Nat) 31))}
+
+definition{name: geluNeg, parameters: [x : Nat], result: Nat, body: (if (32768 <=? x) then 0 else (roundShift (prim multiply x (prim subtract (one) (tanhPos (geluInner x)) : Nat) : Nat) 31))}
+
+theorem{
+  name: the_engine_rounds_shifts_as_defined,
+  parameters: [],
+  statement: ((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((roundShift 0 0) =? 0) && ((roundShift 0 1) =? 0)) && ((roundShift 0 3) =? 0)) && ((roundShift 0 11) =? 0)) && ((roundShift 0 20) =? 0)) && ((roundShift 0 31) =? 0)) && ((roundShift 1 0) =? 1)) && ((roundShift 1 1) =? 0)) && ((roundShift 1 3) =? 0)) && ((roundShift 1 11) =? 0)) && ((roundShift 1 20) =? 0)) && ((roundShift 1 31) =? 0)) && ((roundShift 2 0) =? 2)) && ((roundShift 2 1) =? 1)) && ((roundShift 2 3) =? 0)) && ((roundShift 2 11) =? 0)) && ((roundShift 2 20) =? 0)) && ((roundShift 2 31) =? 0)) && ((roundShift 3 0) =? 3)) && ((roundShift 3 1) =? 2)) && ((roundShift 3 3) =? 0)) && ((roundShift 3 11) =? 0)) && ((roundShift 3 20) =? 0)) && ((roundShift 3 31) =? 0)) && ((roundShift 5 0) =? 5)) && ((roundShift 5 1) =? 2)) && ((roundShift 5 3) =? 1)) && ((roundShift 5 11) =? 0)) && ((roundShift 5 20) =? 0)) && ((roundShift 5 31) =? 0)) && ((roundShift 7 0) =? 7)) && ((roundShift 7 1) =? 4)) && ((roundShift 7 3) =? 1)) && ((roundShift 7 11) =? 0)) && ((roundShift 7 20) =? 0)) && ((roundShift 7 31) =? 0)) && ((roundShift 4095 0) =? 4095)) && ((roundShift 4095 1) =? 2048)) && ((roundShift 4095 3) =? 512)) && ((roundShift 4095 11) =? 2)) && ((roundShift 4095 20) =? 0)) && ((roundShift 4095 31) =? 0)) && ((roundShift 4096 0) =? 4096)) && ((roundShift 4096 1) =? 2048)) && ((roundShift 4096 3) =? 512)) && ((roundShift 4096 11) =? 2)) && ((roundShift 4096 20) =? 0)) && ((roundShift 4096 31) =? 0)) && ((roundShift 4097 0) =? 4097)) && ((roundShift 4097 1) =? 2048)) && ((roundShift 4097 3) =? 512)) && ((roundShift 4097 11) =? 2)) && ((roundShift 4097 20) =? 0)) && ((roundShift 4097 31) =? 0)) && ((roundShift 123456789 0) =? 123456789)) && ((roundShift 123456789 1) =? 61728394)) && ((roundShift 123456789 3) =? 15432099)) && ((roundShift 123456789 11) =? 60282)) && ((roundShift 123456789 20) =? 118)) && ((roundShift 123456789 31) =? 0)) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: the_engine_rounds_divisions_as_defined,
+  parameters: [],
+  statement: ((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((divRound 0 1) =? 0) && ((divRound 0 2) =? 0)) && ((divRound 0 3) =? 0)) && ((divRound 0 768) =? 0)) && ((divRound 0 65536) =? 0)) && ((divRound 0 786432) =? 0)) && ((divRound 0 1073754169) =? 0)) && ((divRound 1 1) =? 1)) && ((divRound 1 2) =? 0)) && ((divRound 1 3) =? 0)) && ((divRound 1 768) =? 0)) && ((divRound 1 65536) =? 0)) && ((divRound 1 786432) =? 0)) && ((divRound 1 1073754169) =? 0)) && ((divRound 2 1) =? 2)) && ((divRound 2 2) =? 1)) && ((divRound 2 3) =? 1)) && ((divRound 2 768) =? 0)) && ((divRound 2 65536) =? 0)) && ((divRound 2 786432) =? 0)) && ((divRound 2 1073754169) =? 0)) && ((divRound 3 1) =? 3)) && ((divRound 3 2) =? 2)) && ((divRound 3 3) =? 1)) && ((divRound 3 768) =? 0)) && ((divRound 3 65536) =? 0)) && ((divRound 3 786432) =? 0)) && ((divRound 3 1073754169) =? 0)) && ((divRound 5 1) =? 5)) && ((divRound 5 2) =? 2)) && ((divRound 5 3) =? 2)) && ((divRound 5 768) =? 0)) && ((divRound 5 65536) =? 0)) && ((divRound 5 786432) =? 0)) && ((divRound 5 1073754169) =? 0)) && ((divRound 7 1) =? 7)) && ((divRound 7 2) =? 4)) && ((divRound 7 3) =? 2)) && ((divRound 7 768) =? 0)) && ((divRound 7 65536) =? 0)) && ((divRound 7 786432) =? 0)) && ((divRound 7 1073754169) =? 0)) && ((divRound 4095 1) =? 4095)) && ((divRound 4095 2) =? 2048)) && ((divRound 4095 3) =? 1365)) && ((divRound 4095 768) =? 5)) && ((divRound 4095 65536) =? 0)) && ((divRound 4095 786432) =? 0)) && ((divRound 4095 1073754169) =? 0)) && ((divRound 4096 1) =? 4096)) && ((divRound 4096 2) =? 2048)) && ((divRound 4096 3) =? 1365)) && ((divRound 4096 768) =? 5)) && ((divRound 4096 65536) =? 0)) && ((divRound 4096 786432) =? 0)) && ((divRound 4096 1073754169) =? 0)) && ((divRound 4097 1) =? 4097)) && ((divRound 4097 2) =? 2048)) && ((divRound 4097 3) =? 1366)) && ((divRound 4097 768) =? 5)) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: the_engine_takes_integer_roots_as_defined,
+  parameters: [],
+  statement: (((((((((((((((((((((intRoot 0) =? 0) && ((intRoot 1) =? 1)) && ((intRoot 2) =? 1)) && ((intRoot 3) =? 1)) && ((intRoot 4) =? 2)) && ((intRoot 15) =? 3)) && ((intRoot 16) =? 4)) && ((intRoot 17) =? 4)) && ((intRoot 1099511627776) =? 1048576)) && ((intRoot 1099511627775) =? 1048575)) && ((intRoot 1000000000000000) =? 31622776)) && ((intRoot 227976986262400955947) =? 15098906790)) && ((intRoot 1178495482237970049182) =? 34329221987)) && ((intRoot 636088945595836686403) =? 25220803825)) && ((intRoot 985262749823794358598) =? 31388895326)) && ((intRoot 804531864318912239223) =? 28364270911)) && ((intRoot 217455848257815189566) =? 14746384243)) && ((intRoot 446843742137691376005) =? 21138678817)) && ((intRoot 332587638745454590544) =? 18236985462)) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: the_engine_computes_the_exponential_as_defined,
+  parameters: [],
+  statement: ((((((((((((((((((((((((expNeg 0) =? 1073741824) && ((expNeg 1) =? 1073725440)) && ((expNeg 2) =? 1073709056)) && ((expNeg 100) =? 1072104673)) && ((expNeg 45425) =? 536879871)) && ((expNeg 45426) =? 536870912)) && ((expNeg 45427) =? 536862720)) && ((expNeg 65536) =? 395006978)) && ((expNeg 196608) =? 53458152)) && ((expNeg 1310720) =? 2)) && ((expNeg 2816412) =? 0)) && ((expNeg 3179820) =? 0)) && ((expNeg 764032) =? 9285)) && ((expNeg 1578282) =? 0)) && ((expNeg 1584367) =? 0)) && ((expNeg 1083898) =? 70)) && ((expNeg 1302408) =? 3)) && ((expNeg 932277) =? 713)) && ((expNeg 946384) =? 575)) && ((expNeg 2299046) =? 0)) && ((expNeg 2122138) =? 0)) && ((expNeg 1124012) =? 38)) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: the_engine_computes_the_hyperbolic_tangent_as_defined,
+  parameters: [],
+  statement: (((((((((((((((((tanhPos 0) =? 0) && ((tanhPos 1) =? 262144)) && ((tanhPos 100) =? 26209193)) && ((tanhPos 2048) =? 496195122)) && ((tanhPos 4096) =? 817756142)) && ((tanhPos 8192) =? 1035117003)) && ((tanhPos 40000) =? 1073741816)) && ((tanhPos 30952) =? 1073741238)) && ((tanhPos 24469) =? 1073727922)) && ((tanhPos 13725) =? 1071106119)) && ((tanhPos 4053) =? 812984143)) && ((tanhPos 12448) =? 1068830096)) && ((tanhPos 15035) =? 1072350744)) && ((tanhPos 5568) =? 940864691)) && ((tanhPos 4639) =? 871767957)) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: the_engine_computes_the_activation_as_defined_above_zero,
+  parameters: [],
+  statement: ((((((((((((((((((((geluPos 0) =? 0) && ((geluPos 1) =? 1)) && ((geluPos 100) =? 51)) && ((geluPos 2048) =? 1416)) && ((geluPos 4096) =? 3445)) && ((geluPos 8192) =? 8006)) && ((geluPos 32767) =? 32767)) && ((geluPos 32768) =? 32768)) && ((geluPos 32769) =? 32769)) && ((geluPos 50000) =? 50000)) && ((geluPos 5633) =? 5156)) && ((geluPos 6239) =? 5840)) && ((geluPos 23800) =? 23800)) && ((geluPos 7537) =? 7289)) && ((geluPos 472) =? 258)) && ((geluPos 25806) =? 25806)) && ((geluPos 470) =? 256)) && ((geluPos 19374) =? 19374)) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: the_engine_computes_the_activation_as_defined_below_zero,
+  parameters: [],
+  statement: ((((((((((((((((((((geluNeg 0) =? 0) && ((geluNeg 1) =? 0)) && ((geluNeg 100) =? 49)) && ((geluNeg 2048) =? 632)) && ((geluNeg 4096) =? 651)) && ((geluNeg 8192) =? 186)) && ((geluNeg 32767) =? 0)) && ((geluNeg 32768) =? 0)) && ((geluNeg 32769) =? 0)) && ((geluNeg 50000) =? 0)) && ((geluNeg 5633) =? 477)) && ((geluNeg 6239) =? 399)) && ((geluNeg 23800) =? 0)) && ((geluNeg 7537) =? 248)) && ((geluNeg 472) =? 214)) && ((geluNeg 25806) =? 0)) && ((geluNeg 470) =? 214)) && ((geluNeg 19374) =? 0)) = true),
+  proof: decide{},
+  axioms: []
+}
+\end{semanticmodule}
+\end{lexlean}

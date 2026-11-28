@@ -1,0 +1,102 @@
+{
+ "weights": "blake3:985127dc9178fd6a15c22e9896b305b339705da6ebc217b3215a8eaa01675702",
+ "read_after_block": 4,
+ "prompts": [
+  {
+   "prompt": "The capital of France is",
+   "tokens": [
+    464,
+    3139,
+    286,
+    4881,
+    318
+   ],
+   "next_token": 262,
+   "next_text": " the",
+   "scores_address": "blake3:1260c19f767d4fe8248277b3b8b6858bb6fc63a399953c312f0f3c59d2c9e76b",
+   "hidden_address": "blake3:eae217e5ef151a76d2b2dd812fd32afccc61518070a71ec771bb519949c8c054",
+   "same_on_second_run": true,
+   "write_back_unchanged": true,
+   "milliseconds": 1840
+  },
+  {
+   "prompt": "The Eiffel Tower is in the city of",
+   "tokens": [
+    464,
+    412,
+    733,
+    417,
+    8765,
+    318,
+    287,
+    262,
+    1748,
+    286
+   ],
+   "next_token": 6342,
+   "next_text": " Paris",
+   "scores_address": "blake3:d7eb5e731b4888e6dd9f537d3a8ab9c73bd4f089a6644a3211592f03eb22f520",
+   "hidden_address": "blake3:a6461f26ec641f96848562bc03f3543145a3f1d903276668da861d8a58177391",
+   "same_on_second_run": true,
+   "write_back_unchanged": true,
+   "milliseconds": 3156
+  },
+  {
+   "prompt": "Two plus two equals",
+   "tokens": [
+    7571,
+    5556,
+    734,
+    21767
+   ],
+   "next_token": 530,
+   "next_text": " one",
+   "scores_address": "blake3:e32b74640292ff4b124c0164c3a62cd43ce2563ad7b934e3402972f17a260d68",
+   "hidden_address": "blake3:765bb91936f4ed4a54cf702b8827063767d87581164b0378c70310726df275e0",
+   "same_on_second_run": true,
+   "write_back_unchanged": true,
+   "milliseconds": 1397
+  },
+  {
+   "prompt": "The opposite of hot is",
+   "tokens": [
+    464,
+    6697,
+    286,
+    3024,
+    318
+   ],
+   "next_token": 4692,
+   "next_text": " cold",
+   "scores_address": "blake3:65238b1abf998f1ddb16338e3324a1a38ccd24944b3559ae8287042497a75056",
+   "hidden_address": "blake3:2af479442fce21d84281450964aa473ca629d89bae5daacc8b76179541adc3d1",
+   "same_on_second_run": true,
+   "write_back_unchanged": true,
+   "milliseconds": 1740
+  },
+  {
+   "prompt": "The first president of the United States was George",
+   "tokens": [
+    464,
+    717,
+    1893,
+    286,
+    262,
+    1578,
+    1829,
+    373,
+    4502
+   ],
+   "next_token": 2669,
+   "next_text": " Washington",
+   "scores_address": "blake3:6b5978700f53cafd1584a6abbe10e7dda3f242b9f985299cffae64bbcfa79aa5",
+   "hidden_address": "blake3:ce769ce61d7647f7e7e6dc0932d6ee61b50229da291aeb1bce66929f93ebb97c",
+   "same_on_second_run": true,
+   "write_back_unchanged": true,
+   "milliseconds": 2806
+  }
+ ],
+ "array_types": [
+  "int64"
+ ]
+}

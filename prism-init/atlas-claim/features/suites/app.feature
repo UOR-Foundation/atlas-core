@@ -105,3 +105,9 @@ Feature: app
     Given the model in app/src/ExactOps.lex.tex
     When prism-code check has Lean's kernel prove its 6 theorems
     Then the integer engine has a proved reference for its first operations
+
+  @ATL-17 @build
+  Scenario: The integer stages of the engine are defined here and the engine is pinned to them: on recorded inputs the Python engine and these definitions give the same integers for rounding, division, square root, the exponential, the hyperbolic tangent and the activation
+    Given the model in app/src/Stages.lex.tex
+    When prism-code check has Lean's kernel recompute the recorded values
+    Then a difference between the engine and the definitions fails the check
