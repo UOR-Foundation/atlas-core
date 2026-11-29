@@ -1,93 +1,110 @@
-# Applying the Atlas to the LLM question: formal round
+# Applying the Atlas to the LLM question: results of the round
 
-2026-11-28, local. Brief: [ATLAS-APPLIED.txt](ATLAS-APPLIED.txt). Integers only from this round on.
+2026-11-29, local. Brief: [ATLAS-APPLIED.txt](ATLAS-APPLIED.txt). Integers only: every computation and every model run in this round used integer arithmetic, with two stated exceptions (a candidate-finding tool and a measuring instrument, both marked below).
 
-## Answer after this round
+Status words: **Proved** means Lean's kernel accepted it in this run. **Computed** means an integer-only script produced it. **Measured** means it came from running a model. App: 119 of 119 theorems; `check`, `build`, `verify` exit 0; holo `blake3:0cd3eba7319588e8b59386bc2a548643488ed4319536e6adf3af646e95708fa6`.
 
-Still unmeasured, in all three senses (code, configuration, symmetry). This round did the part that needs no model: it produced the null the measurements need, ruled out one whole family of claims, and defined the class of models the claim can be a theorem about. No experiment on a real model was run in this round.
+## 1. Answer
 
-Status of each statement: **Proved** means Lean's kernel accepted it in this run (app at 97 of 97 theorems; `check`, `build`, `verify` exit 0; holo `blake3:ac8f494e41a2e1f49b9012190d96053c76552e079b566b164adbcb179001d5d8`). **Computed** means an integer-only script produced it. The new theorems are in [Applied.lex.tex](prism-init/atlas-claim/app/src/Applied.lex.tex).
+Still unmeasured, in all three senses. The formal questions are answered. The first empirical question, whether a model's own state can be moved at all in a way the test can see, came out no on the models this machine can run in integers, so by the sealed rules the code hypothesis is not interpreted and the configuration and symmetry hypotheses were not run. Where the Atlas code was compared with codes of the same size, it did no better than they did. That comparison is uninterpreted by rule and is reported as counts only.
 
-## Q1. A decoy exists. The census does not pin down the Atlas
+## 2. The hypothesis as sealed, before results
 
-Found by search among the 240 vectors the Atlas generates: another set of 96 vectors, in 48 opposite pairs, that shares 32 vectors with the Atlas.
+Rules: [CodeRules.lex.tex](prism-init/atlas-claim/app/src/CodeRules.lex.tex), `blake3:ac3b3210d26f948f9df5df36f2b867c948cd972a13c3db30bf5cfc18e7c5dfc5`, sealed 2026-11-28 21:29 with zero measurements. Still the same file.
 
-| | Atlas | Decoy |
-| --- | --- | --- |
-| Every cell sees 1, 20, 54, 20, 1 | yes | yes |
-| Tight frame | yes | yes |
-| Count of mutual +1 neighbour pairs at a cell | 168 at every cell | 162 at one cell, 172 at another |
+- A model counts only if its own state transfers in at least 30 percent of swaps and a scrambled state transfers in under a tenth of that.
+- The Atlas code beats another code only if it is at least five points ahead.
+- Support needs two models in which the Atlas beats the decoy, a turned copy, a random code and a fitted code.
+- Refutation needs every counted model to show no advantage over both the decoy and the turned copy.
+- Fewer than two counted models: not interpreted.
 
-- Proved: `the_decoy_has_the_census_and_frame_of_the_atlas`.
-- Proved: `the_decoy_is_not_the_atlas_its_cells_are_not_all_alike`. In the Atlas every cell can be moved to any other by a symmetry (proved earlier), so a count made at a cell is the same everywhere. In the decoy it is not. So the two are different objects.
+Proved about the rules, for every input: `more_hits_never_lose_a_comparison`, `beating_means_at_least_five_points_ahead`, `a_model_cannot_both_support_and_be_empty`, `fewer_than_two_open_models_means_not_interpreted`, `support_needs_two_supporting_models`, `refutation_needs_every_open_model_empty`, `a_model_with_no_self_swap_never_opens_its_gate`.
 
-What this gives. A null of the same size, same census and same frame, with the Atlas's uniformity removed. Any test where the decoy does as well as the Atlas shows the Atlas-specific structure is doing nothing.
+Run seal: [code-test-seal.json](work/code-test-seal.json), 2026-11-28 22:24, with the test script, the engine, the inputs and the candidate lists by address.
 
-What it costs. "96 vectors, tight frame, census 1, 20, 54, 20, 1" is not a definition of the Atlas. What singles the Atlas out is that all its cells are alike.
+## 3. Formal questions
 
-Search details (computed): 312 restarts found 6 solutions, all with the decoy's local structure. The search did not rediscover the Atlas, and nothing shows it found every type.
+**Q1. A decoy exists.** Proved.
+- `the_decoy_has_the_census_and_frame_of_the_atlas`: another set of 96 vectors with the same census (1, 20, 54, 20, 1) and the same tight frame.
+- `the_decoy_is_not_the_atlas_its_cells_are_not_all_alike`: a neighbour count is 168 at every Atlas cell and takes the values 162 and 172 in the decoy.
+- Consequence: the census does not define the Atlas. Its uniformity does.
 
-## Q2. Atlas symmetry says nothing in 8 dimensions
+**Q2. Atlas symmetry is empty in 8 dimensions.** Computed exactly, not proved.
+- The only maps of 8-dimensional space commuting with the four generators are multiples of the identity.
+- Blocker: needs the rank of a signed linear system, which the app cannot express in practice.
+- In the action on the 96 cells there are exactly 11 kinds of pairs: `seen_from_one_cell_there_are_eleven_kinds_of_pairs` (proved). A kind is the inner product plus the pattern of shared blocks (computed).
 
-- Computed, exactly: the only linear maps of 8-dimensional space that commute with the four generators are multiples of the identity. The space of such maps has dimension 1 ([exact.py](work/scripts/exact.py), exact fractions).
-- Consequence: a claim of the form "this 8-dimensional map respects the Atlas symmetry" can only be true of a scaling. Any hypothesis of that form is empty. The symmetry test must use the action on the 96 cells.
-- Not proved in LexLean. Blocker: it needs the rank of a system of signed linear equations, and the app has no practical signed arithmetic.
+**Q3. A class the claim can be a theorem about.** Proved.
+- A layer whose weight depends only on the kind of the pair commutes with each generator: four theorems, `a_layer_weighted_by_kind_commutes_with_...`.
+- `a_layer_that_reads_the_level_does_not_commute`: a layer using a chosen structure breaks the symmetry.
+- A separate session is extending this to a full exact layer on the 96 cells. Its work is not finished and is not reported here.
 
-The 96-cell action is where structure lives:
+**Q4, formal part.** Proved: `nearest_cell_coding_sends_every_cell_to_itself`.
 
-- Proved: `seen_from_one_cell_there_are_eleven_kinds_of_pairs`, with sizes 1, 12, 8, 24, 16, 6, 6, 2, 12, 8, 1.
-- Computed: a kind is exactly the inner product together with the pattern of shared blocks. This answers the open question from the self-study: the split of the 54 right-angle neighbours into 2, 6, 6, 16, 24 is explained entirely by the six block systems.
-- So a map on the 96-cell space that respects the symmetry has 11 free numbers, one per kind.
+## 4. Empirical questions
 
-## Q3. The class the claim can be a theorem about
+### The engine
 
-Definition. A layer on the 96 cells is Atlas-symmetric if its weight between two cells depends only on the kind of the pair.
+The models were run on an integer-only GPT-2 engine built for this round ([intengine/README.md](intengine/README.md)). No float in the engine (source audit, and every array is 64-bit integer). Its stages are pinned to LexLean definitions on recorded inputs (7 theorems). It chooses the same next token as the float model on 120 of 120 prompts (measured with a float instrument, marked as such).
 
-- Proved, one theorem per generator: `a_layer_weighted_by_kind_commutes_with_the_scope_rotation`, `..._the_context_rotation`, `..._the_first_involution`, `..._the_second_involution`. The toy layer uses 11 distinct weights, so these four theorems also show the generators preserve the kinds.
-- Proved: `a_layer_that_reads_the_level_does_not_commute`. A layer that also looks at the level (a chosen structure, not a forced one) breaks the symmetry, by explicit witness.
+Change from the brief: the test uses each model's own states, with no rotation between models. A rotation between two models is a real-valued fit, and this round was to be integers only. So the question became: does a model still behave correctly when its own state is replaced by a code of it?
 
-So "every LLM is a projection of the Atlas" has a precise form that can be a theorem: for models in this class, behaviour commutes with the symmetries. Whether a trained model is near the class is a measurement, and it is the symmetry hypothesis (Q6).
+Float tool, declared: a float model first listed facts each model probably knows, to shorten the list. The integer engine alone decided which facts count as known, and confirmed all 201 for GPT-2 small.
 
-One tool limit met: a single theorem covering all four generators made `prism-code` exit with an internal error (code 70) instead of a diagnostic. Split per generator, it passes.
+### Q0. The gate did not open
 
-## Q4, formal part. The coding map
+GPT-2 small, 201 known facts, 120 swaps over three splits. Measured. Intervals are exact 95 percent intervals.
 
-- Proved: `nearest_cell_coding_sends_every_cell_to_itself`. Coding is integer arithmetic: the cell with the largest inner product, lowest index on ties.
-- This is the map the code hypothesis will apply to a model's state, eight coordinates at a time.
+| Condition | Hits of 120 | Rate | Interval |
+| --- | --- | --- | --- |
+| The model's own state | 14 | 11.7% | 6.5% to 18.8% |
+| Scrambled state | 0 | 0.0% | 0.0% to 3.0% |
+| Atlas code | 12 | 10.0% | 5.3% to 16.8% |
+| Decoy code | 11 | 9.2% | 4.7% to 15.8% |
+| Turned Atlas | 11 | 9.2% | 4.7% to 15.8% |
+| Random code | 10 | 8.3% | 4.1% to 14.8% |
+| Fitted code | 10 | 8.3% | 4.1% to 14.8% |
 
-## Integers only: what is and is not float-free
+- The gate needs the first row at 30 percent. Its whole interval lies below that.
+- A layer scan on a separate half of the subjects, after the fact, shows this is not a matter of the block chosen: the own state transfers in 0 to 3 of 30 swaps at every block from 1 to 12 ([layer-scan-gpt2.json](work/layer-scan-gpt2.json)). The scan is protocol search, not part of the sealed test.
+- With the float run of the first round also failing its gate, the finding is consistent: on models of this size, replacing one position's state rarely moves the answer.
 
-Float-free now:
+### Q4. Verdict, computed by Lean's kernel
 
-- Every theorem (the kernel uses exact arithmetic).
-- This round's computations: [exact.py](work/scripts/exact.py) and [gen_applied.py](work/scripts/gen_applied.py) use integers and exact fractions.
-- Recomputed exactly this round: the rank of the vectors (8) and the 8-dimensional commuting maps (dimension 1).
+[CodeResults.lex.tex](prism-init/atlas-claim/app/src/CodeResults.lex.tex) holds only the raw counts.
 
-Earlier results that used floating point, and their standing:
+- `model_0_gate_support_and_emptiness`: gate closed, not supporting, not counted as empty.
+- `the_verdict_on_the_code_hypothesis`: 0 models counted; verdict: not interpreted.
 
-| Result | Where the float was | Standing |
-| --- | --- | --- |
-| Symmetry count 9,216 | Proposing each candidate symmetry | Each one was then accepted only by an exact integer test, so the list is exact |
-| Canonical address `d9735349...` | Rank decisions | Recomputed with exact rank ([canonical_int.py](work/scripts/canonical_int.py)): the same address |
-| Spectrum of the -1 relation | Eigenvalues | Float. Not yet redone exactly |
-| The decoy search | None in the acceptance test | The search used random numbers; the decoy itself is checked by the kernel |
-| The first LLM experiment | The whole pipeline | Float. Its verdict was computed by the kernel from integer counts |
+GPT-2 medium was still running when this was written. It cannot change the verdict: with the small model's gate closed at most one model can count, and `fewer_than_two_open_models_means_not_interpreted` is proved. Its counts will be added as description.
 
-The limit that cannot be removed on this machine: running a language model. PyTorch computes in floating point. The only integer-only engine in the UOR sources is the one in `prism-hologram-ai`, which is not built here and exposes no hidden states. So for Q0 and Q4 to Q7 there are two routes:
+### Q5, Q6, Q7. Not run
 
-- Route A. The model's forward pass is the single float step. Its hidden states are rounded once to fixed-point integers and content-addressed. Everything after that is integer: coding, counting, verdicts. Runs today.
-- Route B. Use the integer engine end to end. Needs that engine built on this machine and a way to read a hidden state out of it. Not available today.
+The brief says nothing is interpreted while the gate is closed, and to stop. Q6 could not use 8 dimensions in any case (Q2).
 
-## Not done in this round
+## 5. What the Atlas contributed that a null of the same size did not
 
-- Q0, the improved replication protocol: not sealed, not run.
-- Q4 to Q7: not run. They wait on Q0 and on the choice between routes A and B.
-- The exact symmetry count and the 8-dimensional result stay computed, not proved.
+On the measurements: nothing. Twelve hits for the Atlas, eleven for the decoy and for a turned copy, ten for a random code and for a fitted code, with intervals that overlap almost entirely. By rule these counts are not interpreted, and they should not be cited as evidence for or against.
 
-## What the Atlas contributed that a null of the same size did not
+One thing the counts do show, about the test and not about the Atlas: every two-stage code of 96 vectors kept nearly all of what the model's own state carried. At two stages the codes may be too fine to tell apart. A sharper test would use one stage.
 
-Nothing yet: no measurement has compared them. What exists now is the comparison itself, with its null built and proved.
+## 6. The next experiment that would most change the verdict
 
-## The next step that would most change the verdict
+A model in which the gate opens. Two ways to get one:
 
-Q4 on saved, integer-rounded keys: Atlas code against the decoy code, a rotated Atlas, random 96-point codes and a fitted code, at equal bits. If the decoy and the rotated Atlas do as well as the Atlas, the claim fails in its plainest sense.
+- Larger models. The published effect is on models of 1.5 billion parameters and up; the integer engine here runs GPT-2 only. That means either an integer engine for a larger architecture, or Hologram's engine with a way to write a hidden state.
+- A stronger intervention on the same model: replace the state at every position of the subject, not one. That is a different sealed protocol, to be fixed before measuring.
+
+Then the one-stage code test against the decoy, which is the plainest form of the claim.
+
+## Integer-only record
+
+| Item | Status |
+| --- | --- |
+| Theorems | Exact by construction |
+| Engine, code test, layer scan, exact intervals | No float: source audit on the engine and test; integer arrays throughout |
+| Candidate-finding tool | Float, declared; it only shortens a list |
+| Agreement measurement against the float model | Float instrument, declared |
+| Canonical address of the Atlas | Recomputed with exact rank: unchanged |
+| Symmetry count 9,216 | Candidates proposed with floats, each accepted by an exact integer test |
+| Spectrum in the self-description | Float; not redone |

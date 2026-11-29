@@ -13,7 +13,7 @@ cd prism-init/atlas-claim
 npx prism-code@0.11.8 check --json
 ```
 
-Expected: 117 theorems declared, 117 proved. `npx prism-code@0.11.8 build --json` then `verify --json` rebuild the holo and replay it.
+Expected: 119 theorems declared, 119 proved. `npx prism-code@0.11.8 build --json` then `verify --json` rebuild the holo and replay it.
 
 ## What is here
 

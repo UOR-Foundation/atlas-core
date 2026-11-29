@@ -1,0 +1,51 @@
+{
+ "self": {
+  "hits": 14,
+  "swaps": 120,
+  "rate_tenths_pct": 117,
+  "low_tenths_pct": 65,
+  "high_tenths_pct": 188
+ },
+ "scramble": {
+  "hits": 0,
+  "swaps": 120,
+  "rate_tenths_pct": 0,
+  "low_tenths_pct": 0,
+  "high_tenths_pct": 30
+ },
+ "atlas": {
+  "hits": 12,
+  "swaps": 120,
+  "rate_tenths_pct": 100,
+  "low_tenths_pct": 53,
+  "high_tenths_pct": 168
+ },
+ "decoy": {
+  "hits": 11,
+  "swaps": 120,
+  "rate_tenths_pct": 92,
+  "low_tenths_pct": 47,
+  "high_tenths_pct": 158
+ },
+ "turned": {
+  "hits": 11,
+  "swaps": 120,
+  "rate_tenths_pct": 92,
+  "low_tenths_pct": 47,
+  "high_tenths_pct": 158
+ },
+ "random": {
+  "hits": 10,
+  "swaps": 120,
+  "rate_tenths_pct": 83,
+  "low_tenths_pct": 41,
+  "high_tenths_pct": 148
+ },
+ "fitted": {
+  "hits": 10,
+  "swaps": 120,
+  "rate_tenths_pct": 83,
+  "low_tenths_pct": 41,
+  "high_tenths_pct": 148
+ }
+}

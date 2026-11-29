@@ -1,0 +1,25 @@
+{
+ "sealed_at": "2026-11-28 22:24:04",
+ "measurements_at_seal": 0,
+ "protocol": {
+  "models": [
+   "gpt2 (small): candidates 400, 40 swaps per split",
+   "gpt2-medium: candidates 250, 25 swaps per split"
+  ],
+  "splits": 3,
+  "stages_of_coding": 2,
+  "primary_and_only_stage_count": 2
+ },
+ "files": {
+  "intengine/code_test.py": "blake3:a02e8a637873e70011f9f3e21cdde54c695794e3d5da810177fe4b3cf7cc8099",
+  "intengine/stages.py": "blake3:fd08ea0310e81a3d34f4814a2e4e911bddff8ed6c326309bf3a6428d4ed6f329",
+  "intengine/intgpt2.py": "blake3:b35dd183283a909781e33b3a05f76ae3b86bb339e159a292076aa3eb7e21c106",
+  "intengine/run_code_test.sh": "blake3:0598f850476a42164c387d1b8dd4c16e2f50515a5d69f8a5201c6bd9cd966306",
+  "prism-init/atlas-claim/app/src/CodeRules.lex.tex": "blake3:ac3b3210d26f948f9df5df36f2b867c948cd972a13c3db30bf5cfc18e7c5dfc5",
+  "atlas-core.json": "blake3:95719c5c3ac075be5622c3fa8d643d21847283ec3b995bf36652161b48b34414",
+  "work/exact.json": "blake3:e8ed2fe915989ac0d2530b485fc397d8a8662af84b2bdf976a2e57aa6164b895",
+  "work/candidates-gpt2.json": "blake3:dac3b97a9567b4dc66c8dca5a91bc262f5129b481c724cc19dc78caa96d2b9de",
+  "work/candidates-gpt2-medium.json": "blake3:aea73075625083168f30a189f87f9ad0be4ba5df09a5820cee5e26520da4ff80"
+ },
+ "note": "candidates for gpt2-medium added when its float tool finished, before the medium model was measured"
+}

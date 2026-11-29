@@ -1,0 +1,38 @@
+\begin{lexlean}{CodeResults}
+\useglossary{lexlean.std.bool@1.2.0}
+\useglossary{lexlean.std.nat@1.2.0}
+\useglossary{prism.arch@1.0.0}
+\importmodule{CodeRules}
+\title{Text application model}
+\begin{semanticmodule}
+definition{name: gate0, parameters: [], result: Bool, body: (CodeRules::modelGate 14 0 120)}
+
+definition{name: supports0, parameters: [], result: Bool, body: ((gate0) && (CodeRules::modelSupports 12 11 11 10 10 120))}
+
+definition{name: empty0, parameters: [], result: Bool, body: ((gate0) && (CodeRules::modelEmpty 12 11 11 120))}
+
+definition{name: openModels, parameters: [], result: Nat, body: (if (gate0) then 1 else 0)}
+
+definition{name: supportingModels, parameters: [], result: Nat, body: (if (supports0) then 1 else 0)}
+
+definition{name: emptyModels, parameters: [], result: Nat, body: (if (empty0) then 1 else 0)}
+
+definition{name: outcome, parameters: [], result: Nat, body: (CodeRules::verdict (openModels) (supportingModels) (emptyModels))}
+
+theorem{
+  name: model_0_gate_support_and_emptiness,
+  parameters: [],
+  statement: ((((if (gate0) then 1 else 0) =? 0) && (((if (supports0) then 1 else 0) =? 0) && ((if (empty0) then 1 else 0) =? 0))) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: the_verdict_on_the_code_hypothesis,
+  parameters: [],
+  statement: (((((openModels) =? 0) && ((supportingModels) =? 0)) && (((emptyModels) =? 0) && ((outcome) =? 3))) = true),
+  proof: decide{},
+  axioms: []
+}
+\end{semanticmodule}
+\end{lexlean}

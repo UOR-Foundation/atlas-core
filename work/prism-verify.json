@@ -2,17 +2,17 @@
   "schema": "prism/report/1",
   "ok": true,
   "command": "verify",
-  "durationMs": 180974,
+  "durationMs": 243921,
   "summary": {
-    "modulesChecked": 17,
+    "modulesChecked": 18,
     "lexiconEntriesBound": 20,
-    "theoremsDeclared": 117,
-    "theoremsVerified": 117,
+    "theoremsDeclared": 119,
+    "theoremsVerified": 119,
     "contractViolations": 0,
     "contractRoot": ".",
     "spec": "template/2",
-    "idsRegistered": 18,
-    "scenarios": 18,
+    "idsRegistered": 19,
+    "scenarios": 19,
     "authorities": 0,
     "claims": 0,
     "designViolations": 0,
@@ -285,6 +285,16 @@
         },
         {
           "name": "PrismAtlasClaim.Classes.the_transforms_have_orders_four_eight_and_two",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.CodeResults.model_0_gate_support_and_emptiness",
+          "status": "proved",
+          "axioms": []
+        },
+        {
+          "name": "PrismAtlasClaim.CodeResults.the_verdict_on_the_code_hypothesis",
           "status": "proved",
           "axioms": []
         },
@@ -685,7 +695,7 @@
           ]
         }
       ],
-      "semantic_id": "f56c327be0921b6633fcad591f545c5065151d5fbf012763662196dabac9fc84",
+      "semantic_id": "ede171b71ca514d1827a5d8be4df04a47c2fbcba012f216bf07bbdb9d243197d",
       "kernel": "blake3:2f254140590074724ca1a8033080e0ae0834a018e06481ad7ccf7de9b80f175a",
       "library": "blake3:f5502e3d8e4fd563f8bd352b427883149abd5dca0e6c47002fe686a5ddeae995",
       "reason": null
@@ -693,11 +703,11 @@
     "sources": {
       "present": true,
       "matchesSnapshot": true,
-      "semantic_id": "f56c327be0921b6633fcad591f545c5065151d5fbf012763662196dabac9fc84",
+      "semantic_id": "ede171b71ca514d1827a5d8be4df04a47c2fbcba012f216bf07bbdb9d243197d",
       "lexlean": "blake3:4f302c18e02a46b0d015c57bd389a0754b301ec876aa7a637f786c4562274ecb",
       "reason": null
     },
-    "address": "blake3:22d81043f3ecb72bb5f48e232b9a69b0d7ff8067a03af468dd8191a373a9c3bf",
+    "address": "blake3:0cd3eba7319588e8b59386bc2a548643488ed4319536e6adf3af646e95708fa6",
     "page": "authored"
   },
   "diagnostics": []

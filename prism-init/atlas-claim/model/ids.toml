@@ -157,3 +157,10 @@ level = "build"
 suite = "app"
 statement = "The integer stages of the engine are defined here and the engine is pinned to them: on recorded inputs the Python engine and these definitions give the same integers for rounding, division, square root, the exponential, the hyperbolic tangent and the activation"
 theorems = ["Stages.the_engine_rounds_shifts_as_defined", "Stages.the_engine_rounds_divisions_as_defined", "Stages.the_engine_takes_integer_roots_as_defined", "Stages.the_engine_computes_the_exponential_as_defined", "Stages.the_engine_computes_the_hyperbolic_tangent_as_defined", "Stages.the_engine_computes_the_activation_as_defined_above_zero", "Stages.the_engine_computes_the_activation_as_defined_below_zero"]
+
+[[id]]
+id = "ATL-18"
+level = "build"
+suite = "app"
+statement = "Applied to the recorded counts of the code test on the integer engine, the sealed rules give: the model gate is closed, no model supports the Atlas code, and the code hypothesis is left uninterpreted"
+theorems = ["CodeResults.model_0_gate_support_and_emptiness", "CodeResults.the_verdict_on_the_code_hypothesis"]

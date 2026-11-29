@@ -1,0 +1,66 @@
+{
+ "model": "gpt2",
+ "weights": "blake3:985127dc9178fd6a15c22e9896b305b339705da6ebc217b3215a8eaa01675702",
+ "block": 4,
+ "facts": 201,
+ "known": 201,
+ "swaps": 120,
+ "hits": {
+  "self": 14,
+  "scramble": 0,
+  "atlas": 12,
+  "decoy": 11,
+  "turned": 11,
+  "random": 10,
+  "fitted": 10
+ },
+ "per_split": [
+  {
+   "split": 0,
+   "train": 120,
+   "test": 81,
+   "swaps": 40,
+   "hits": {
+    "self": 5,
+    "scramble": 0,
+    "atlas": 4,
+    "decoy": 2,
+    "turned": 2,
+    "random": 2,
+    "fitted": 2
+   }
+  },
+  {
+   "split": 1,
+   "train": 120,
+   "test": 81,
+   "swaps": 40,
+   "hits": {
+    "self": 2,
+    "scramble": 0,
+    "atlas": 1,
+    "decoy": 2,
+    "turned": 1,
+    "random": 1,
+    "fitted": 1
+   }
+  },
+  {
+   "split": 2,
+   "train": 120,
+   "test": 81,
+   "swaps": 40,
+   "hits": {
+    "self": 7,
+    "scramble": 0,
+    "atlas": 7,
+    "decoy": 7,
+    "turned": 8,
+    "random": 7,
+    "fitted": 7
+   }
+  }
+ ],
+ "cap": 400,
+ "swaps_per_split": 40
+}
