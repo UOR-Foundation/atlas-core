@@ -1,0 +1,63 @@
+\begin{lexlean}{StructureResults}
+\useglossary{lexlean.std.bool@1.2.0}
+\useglossary{lexlean.std.nat@1.2.0}
+\useglossary{prism.arch@1.0.0}
+\importmodule{CodeRules}
+\importmodule{StructureRules}
+\title{Text application model}
+\begin{semanticmodule}
+definition{name: configurationSupports0, parameters: [], result: Bool, body: (StructureRules::modelSupports 0 200 17 201)}
+
+definition{name: configurationOrdinary0, parameters: [], result: Bool, body: (StructureRules::modelOrdinary 0 200 17 201)}
+
+definition{name: configurationSupports1, parameters: [], result: Bool, body: (StructureRules::modelSupports 0 200 1 201)}
+
+definition{name: configurationOrdinary1, parameters: [], result: Bool, body: (StructureRules::modelOrdinary 0 200 1 201)}
+
+definition{name: configurationSupporting, parameters: [], result: Nat, body: ((if (configurationSupports0) then 1 else 0) + (if (configurationSupports1) then 1 else 0))}
+
+definition{name: configurationOrdinaryCount, parameters: [], result: Nat, body: ((if (configurationOrdinary0) then 1 else 0) + (if (configurationOrdinary1) then 1 else 0))}
+
+definition{name: configurationVerdict, parameters: [], result: Nat, body: (CodeRules::verdict 2 (configurationSupporting) (configurationOrdinaryCount))}
+
+definition{name: blocksSupports0, parameters: [], result: Bool, body: (StructureRules::modelSupports 0 200 49 200)}
+
+definition{name: blocksOrdinary0, parameters: [], result: Bool, body: (StructureRules::modelOrdinary 0 200 49 200)}
+
+definition{name: blocksSupports1, parameters: [], result: Bool, body: (StructureRules::modelSupports 0 200 116 200)}
+
+definition{name: blocksOrdinary1, parameters: [], result: Bool, body: (StructureRules::modelOrdinary 0 200 116 200)}
+
+definition{name: blocksSupporting, parameters: [], result: Nat, body: ((if (blocksSupports0) then 1 else 0) + (if (blocksSupports1) then 1 else 0))}
+
+definition{name: blocksOrdinaryCount, parameters: [], result: Nat, body: ((if (blocksOrdinary0) then 1 else 0) + (if (blocksOrdinary1) then 1 else 0))}
+
+definition{name: blocksVerdict, parameters: [], result: Nat, body: (CodeRules::verdict 2 (blocksSupporting) (blocksOrdinaryCount))}
+
+definition{name: symmetryRuns, parameters: [], result: Bool, body: (StructureRules::symmetryTestRuns (configurationVerdict))}
+
+theorem{
+  name: the_verdict_on_the_configuration_question,
+  parameters: [],
+  statement: (((((configurationSupporting) =? 1) && ((configurationOrdinaryCount) =? 0)) && ((configurationVerdict) =? 4)) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: the_verdict_on_the_blocks_question,
+  parameters: [],
+  statement: (((((blocksSupporting) =? 0) && ((blocksOrdinaryCount) =? 2)) && ((blocksVerdict) =? 1)) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: whether_the_symmetry_test_runs,
+  parameters: [],
+  statement: (((if (symmetryRuns) then 1 else 0) =? 0) = true),
+  proof: decide{},
+  axioms: []
+}
+\end{semanticmodule}
+\end{lexlean}

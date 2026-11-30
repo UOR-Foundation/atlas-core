@@ -1,0 +1,15 @@
+{
+ "sealed_at": "2026-11-30 18:24:59",
+ "swaps_run_at_seal": 0,
+ "note": "Second attempt. Parameters chosen after seeing the first run's fact counts and layer-selection hits, as declared in the design. A load check of StableLM (one prompt, no fact) was run before sealing.",
+ "files": {
+  "SCALE-TEST-2-DESIGN.md": "blake3:87b7bf681e133b431f9c76b6d8ff4aa48b22bb0d42dff4add8956fea33145495",
+  "SCALE-TEST-RESULT.md": "blake3:6c9f8129ae9ac5145ada4644dddd8199d313efabaaaea45a8c22f96075665b49",
+  "phase4/scale_test2.py": "blake3:3b967a45d32670d21998140b9913f01619813b016c74de72c9cfbe33bbb7a2fb",
+  "phase4/run_scale2.sh": "blake3:11720b70419a50330948db19588e275ab25fb8d50a8a04ccf6a709a6fee23a2b",
+  "phase4/facts.jsonl": "blake3:8a5c7d7787a51bc8eb814b8148cc236b5b8b018afdb1a5f6f4e3e8683afe70a8",
+  "prism-init/atlas-claim/app/src/CodeRules.lex.tex": "blake3:ac3b3210d26f948f9df5df36f2b867c948cd972a13c3db30bf5cfc18e7c5dfc5",
+  "atlas-core.json": "blake3:95719c5c3ac075be5622c3fa8d643d21847283ec3b995bf36652161b48b34414",
+  "work/exact.json": "blake3:e8ed2fe915989ac0d2530b485fc397d8a8662af84b2bdf976a2e57aa6164b895"
+ }
+}

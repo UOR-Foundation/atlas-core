@@ -143,6 +143,32 @@ Then the one-stage code test against the decoy, which is the plainest form of th
 
 **What would change it.** A larger model, or a test where the coding basis is aligned to the model by an exact, preregistered rule. Q5 to Q7 of the brief remain unrun; with the gate open they can now be interpreted.
 
+## 8. Configuration, blocks and symmetry (Q5 to Q7), 2026-11-30
+
+Design and rules sealed 10:52 before any model state was scored: [STRUCTURE-DESIGN.md](STRUCTURE-DESIGN.md), [structure-seal.json](work/structure-seal.json). Integers only. App after this section: 161 of 161 theorems; `build`, `verify`, `check` exit 0.
+
+"Ahead" counts the nulls that score at least as well as the Atlas. Supported in a model needs fewer than 1 in 100 ahead in both families; ordinary means at least 1 in 10 ahead in either.
+
+**Counts.** Measured.
+
+| Question | Null family | GPT-2 small, ahead | GPT-2 medium, ahead |
+| --- | --- | --- | --- |
+| Q5 configuration | Random tables of the same census | 0 of 200 | 0 of 200 |
+| Q5 configuration | Near copies of the Atlas table, and the decoy | 17 of 201 | 1 of 201 |
+| Q7 blocks | Random splits of the same cells | 0 of 200 | 0 of 200 |
+| Q7 blocks | Turned Atlases with their own scopes | 49 of 200 | 116 of 200 |
+
+**Verdicts, proved from the counts** ([StructureResults.lex.tex](prism-init/atlas-claim/app/src/StructureResults.lex.tex)).
+- `the_verdict_on_the_configuration_question`: one model supporting, none ordinary; verdict: inconclusive.
+- `the_verdict_on_the_blocks_question`: both models ordinary; verdict: refuted.
+- `whether_the_symmetry_test_runs`: it does not. Q6 was fixed to run only if the configuration came out supported.
+
+**Reading.**
+- Blocks: the forced scopes beat every random split, which shows only that scopes are geometrically coherent groups of cells. Turned copies of the Atlas do as well a quarter to a half of the time. The orientation carries nothing.
+- Configuration: in GPT-2 medium the exact Atlas table fits the states better than 200 of its 201 near copies; in GPT-2 small, better than 184 of 201. In both models it beats the decoy's table. This is the one result in the whole study that is not flat.
+- It is not yet evidence. A table with many symmetries has many equally good placements, so a search may find a good one more easily for the Atlas than for a rewired copy, whatever the data. On made-up data without structure the Atlas landed mid-pack, but with only 10 nulls. A control with 200 nulls on structureless data is running; if the Atlas ranks near the top there too, the signal is an artefact of the search.
+- Even if it survives, the rule gives inconclusive, and two models with two questions make one result at 1 in 200 unsurprising by itself.
+
 ## Integer-only record
 
 | Item | Status |

@@ -129,3 +129,9 @@ Feature: app
     Given the model in app/src/Anchors.lex.tex, which states the recovery identity in stored coordinates
     When prism-code check has Lean's kernel prove every theorem named for this claim
     Then each statement holds for the 96 cells exactly
+
+  @ATL-21 @build
+  Scenario: Applied to the recorded counts of the configuration and block tests on two models, the sealed rules give: the configuration question is inconclusive, the block question is refuted, and the symmetry test does not run
+    Given the model in app/src/StructureResults.lex.tex, which holds only raw counts
+    When prism-code check has Lean's kernel apply the sealed rules
+    Then the verdicts are the kernel's and the counts are measured, not proved
