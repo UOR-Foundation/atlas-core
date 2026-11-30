@@ -1,0 +1,85 @@
+{
+ "model": "../phase4/models/gpt2-medium",
+ "weights": "blake3:1a9d51f024287fdd6f5d7eb079f3663e8d2a8512e7d87c4824061fdb1c33b984",
+ "block": 21,
+ "stages": 1,
+ "choice": {
+  "block": 21,
+  "stages": 1,
+  "own_by_block": {
+   "3": 0,
+   "6": 0,
+   "9": 0,
+   "12": 0,
+   "15": 0,
+   "18": 5,
+   "21": 15
+  },
+  "fitted_by_stage": {
+   "1": 9,
+   "2": 12,
+   "3": 13
+  },
+  "selection_pairs": 20,
+  "address": "blake3:3920f049efd3ae3ca598ebf7138a91e77a8dd60d8f89c6f66532ecb4b90321ad"
+ },
+ "known_selection": 124,
+ "known_test": 126,
+ "swaps": 75,
+ "hits": {
+  "self": 49,
+  "scramble": 0,
+  "atlas": 26,
+  "decoy": 24,
+  "turned": 26,
+  "random": 22,
+  "fitted": 29
+ },
+ "per_split": [
+  {
+   "split": 0,
+   "fit": 76,
+   "rest": 50,
+   "swaps": 25,
+   "hits": {
+    "self": 18,
+    "scramble": 0,
+    "atlas": 9,
+    "decoy": 11,
+    "turned": 12,
+    "random": 7,
+    "fitted": 12
+   }
+  },
+  {
+   "split": 1,
+   "fit": 75,
+   "rest": 51,
+   "swaps": 25,
+   "hits": {
+    "self": 15,
+    "scramble": 0,
+    "atlas": 7,
+    "decoy": 9,
+    "turned": 7,
+    "random": 6,
+    "fitted": 8
+   }
+  },
+  {
+   "split": 2,
+   "fit": 76,
+   "rest": 50,
+   "swaps": 25,
+   "hits": {
+    "self": 16,
+    "scramble": 0,
+    "atlas": 10,
+    "decoy": 4,
+    "turned": 7,
+    "random": 9,
+    "fitted": 9
+   }
+  }
+ ]
+}

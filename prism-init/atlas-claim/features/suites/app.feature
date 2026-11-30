@@ -113,7 +113,7 @@ Feature: app
     Then a difference between the engine and the definitions fails the check
 
   @ATL-18 @build
-  Scenario: Applied to the recorded counts of the code test on the integer engine, the sealed rules give: the model gate is closed, no model supports the Atlas code, and the code hypothesis is left uninterpreted
+  Scenario: Applied to the recorded counts of round 2 of the code test on the integer engine, the sealed rules give: the gate is open in both models, the Atlas code is not ahead of the decoy or the turned copy in either, and the code hypothesis is refuted
     Given the model in app/src/CodeResults.lex.tex, which holds only raw counts
     When prism-code check has Lean's kernel apply the sealed rules
     Then the verdict is the kernel's and the counts are measured, not proved

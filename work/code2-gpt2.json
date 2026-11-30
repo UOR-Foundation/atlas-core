@@ -1,0 +1,89 @@
+{
+ "model": "gpt2",
+ "weights": "blake3:985127dc9178fd6a15c22e9896b305b339705da6ebc217b3215a8eaa01675702",
+ "block": 11,
+ "stages": 1,
+ "choice": {
+  "block": 11,
+  "stages": 1,
+  "own_by_block": {
+   "1": 0,
+   "2": 0,
+   "3": 0,
+   "4": 0,
+   "5": 0,
+   "6": 0,
+   "7": 0,
+   "8": 0,
+   "9": 0,
+   "10": 7,
+   "11": 21
+  },
+  "fitted_by_stage": {
+   "1": 12,
+   "2": 18,
+   "3": 19
+  },
+  "selection_pairs": 30,
+  "address": "blake3:1eac0407f4e4a199302121bdf2399b97e3f5b9b339d9748c55ecacf4006d45a7"
+ },
+ "known_selection": 100,
+ "known_test": 101,
+ "swaps": 120,
+ "hits": {
+  "self": 86,
+  "scramble": 0,
+  "atlas": 44,
+  "decoy": 49,
+  "turned": 42,
+  "random": 38,
+  "fitted": 44
+ },
+ "per_split": [
+  {
+   "split": 0,
+   "fit": 60,
+   "rest": 41,
+   "swaps": 40,
+   "hits": {
+    "self": 31,
+    "scramble": 0,
+    "atlas": 17,
+    "decoy": 18,
+    "turned": 19,
+    "random": 16,
+    "fitted": 20
+   }
+  },
+  {
+   "split": 1,
+   "fit": 60,
+   "rest": 41,
+   "swaps": 40,
+   "hits": {
+    "self": 25,
+    "scramble": 0,
+    "atlas": 9,
+    "decoy": 10,
+    "turned": 10,
+    "random": 9,
+    "fitted": 10
+   }
+  },
+  {
+   "split": 2,
+   "fit": 60,
+   "rest": 41,
+   "swaps": 40,
+   "hits": {
+    "self": 30,
+    "scramble": 0,
+    "atlas": 18,
+    "decoy": 21,
+    "turned": 13,
+    "random": 13,
+    "fitted": 14
+   }
+  }
+ ]
+}

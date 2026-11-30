@@ -1,0 +1,23 @@
+{
+ "sealed_at": "2026-11-29 11:27:51",
+ "measurements_at_seal": 0,
+ "note": "A smoke test on 60 candidates ran before sealing to check the script works. It produced no test-half swaps (all three splits were skipped for size) and its selection numbers are not used.",
+ "protocol": {
+  "gpt2": "candidates 400, every block scanned, 30 selection pairs, 40 swaps per split",
+  "gpt2-medium": "candidates 250, every third block scanned, 20 selection pairs, 25 swaps per split",
+  "splits": 3,
+  "rules": "CodeRules.lex.tex, unchanged from round 1"
+ },
+ "files": {
+  "ROUND2-DESIGN.md": "blake3:5be5416df7bba704dd0a8d36623b3acf8eb04d57e7efa5792dbcc608cdbe3fbd",
+  "intengine/code_test2.py": "blake3:2be16b96a96e7bb9248ac2e6e704ea21af6e645330b3f25e134fe6304c0bbd47",
+  "intengine/stages.py": "blake3:fd08ea0310e81a3d34f4814a2e4e911bddff8ed6c326309bf3a6428d4ed6f329",
+  "intengine/intgpt2.py": "blake3:b35dd183283a909781e33b3a05f76ae3b86bb339e159a292076aa3eb7e21c106",
+  "intengine/run_code_test2.sh": "blake3:331b4a9ba9666c18bd92a5f41bbda616d6737d2f29b29d4779862a5be35ef94a",
+  "prism-init/atlas-claim/app/src/CodeRules.lex.tex": "blake3:ac3b3210d26f948f9df5df36f2b867c948cd972a13c3db30bf5cfc18e7c5dfc5",
+  "atlas-core.json": "blake3:95719c5c3ac075be5622c3fa8d643d21847283ec3b995bf36652161b48b34414",
+  "work/exact.json": "blake3:e8ed2fe915989ac0d2530b485fc397d8a8662af84b2bdf976a2e57aa6164b895",
+  "work/candidates-gpt2.json": "blake3:dac3b97a9567b4dc66c8dca5a91bc262f5129b481c724cc19dc78caa96d2b9de",
+  "work/candidates-gpt2-medium.json": "blake3:aea73075625083168f30a189f87f9ad0be4ba5df09a5820cee5e26520da4ff80"
+ }
+}

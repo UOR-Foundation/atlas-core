@@ -2,7 +2,7 @@
 
 2026-11-29, local. Brief: [ATLAS-APPLIED.txt](ATLAS-APPLIED.txt). Integers only: every computation and every model run in this round used integer arithmetic, with two stated exceptions (a candidate-finding tool and a measuring instrument, both marked below).
 
-Status words: **Proved** means Lean's kernel accepted it in this run. **Computed** means an integer-only script produced it. **Measured** means it came from running a model. App: 119 of 119 theorems; `check`, `build`, `verify` exit 0; holo `blake3:0cd3eba7319588e8b59386bc2a548643488ed4319536e6adf3af646e95708fa6`.
+Status words: **Proved** means Lean's kernel accepted it in this run. **Computed** means an integer-only script produced it. **Measured** means it came from running a model. App after round 2 (2026-11-30): 120 of 120 theorems; `check`, `build`, `verify` exit 0; holo `blake3:78af0b70884c184bfa6f08809cf13bdf948c2df3873606bd0976d187d834c9a4`. Sections 1 to 6 describe round 1 as written on 2026-11-29; section 7 is round 2 and supersedes the answer in section 1.
 
 ## 1. Answer
 
@@ -96,6 +96,52 @@ A model in which the gate opens. Two ways to get one:
 - A stronger intervention on the same model: replace the state at every position of the subject, not one. That is a different sealed protocol, to be fixed before measuring.
 
 Then the one-stage code test against the decoy, which is the plainest form of the claim.
+
+## 7. Round 2 (2026-11-30): the gate opened, and the code hypothesis is refuted
+
+**Answer.** By the sealed rules, applied by Lean's kernel to the raw counts: refuted, in the code sense. In both models the gate opened, and in neither was the Atlas code five points ahead of the decoy or of the turned copy. This supersedes "not interpreted" from round 1. It is a statement about one family of models (GPT-2) and one kind of test; the limits are listed below.
+
+**What was sealed.** Design, script, engine, rules, inputs and candidate lists, by address, on 2026-11-29 11:27 with zero measurements ([code-test2-seal.json](work/code-test2-seal.json)). All ten sealed files were re-hashed after the run and are unchanged. Rules: the same `CodeRules.lex.tex` as round 1. Design: [ROUND2-DESIGN.md](ROUND2-DESIGN.md).
+
+**What was chosen on the selection half, before the test half was touched.** Measured.
+
+| | GPT-2 small | GPT-2 medium |
+| --- | --- | --- |
+| Own state transfers, by block | 0 of 30 at blocks 1 to 9; 7 at block 10; 21 at block 11 | 0 of 20 at blocks 3 to 15; 5 at block 18; 15 at block 21 |
+| Block chosen | 11 of 12 | 21 of 24 |
+| Stages chosen | 1 | 1 |
+| Address of the choice | `blake3:1eac0407...06d45a7` | `blake3:3920f049...0321ad` |
+
+**Counts on the test half.** Measured. Rates with exact 95 percent intervals ([round2_intervals.py](work/scripts/round2_intervals.py), exact fractions).
+
+| Condition | Small, hits of 120 | Rate (interval) | Medium, hits of 75 | Rate (interval) |
+| --- | --- | --- | --- | --- |
+| The model's own state | 86 | 71.7% (62.7 to 79.5) | 49 | 65.3% (53.5 to 76.0) |
+| Scrambled state | 0 | 0.0% (0.0 to 3.0) | 0 | 0.0% (0.0 to 4.8) |
+| Atlas code | 44 | 36.7% (28.1 to 45.9) | 26 | 34.7% (24.0 to 46.5) |
+| Decoy code | 49 | 40.8% (32.0 to 50.2) | 24 | 32.0% (21.7 to 43.8) |
+| Turned Atlas | 42 | 35.0% (26.5 to 44.2) | 26 | 34.7% (24.0 to 46.5) |
+| Random code | 38 | 31.7% (23.5 to 40.8) | 22 | 29.3% (19.4 to 41.0) |
+| Fitted code | 44 | 36.7% (28.1 to 45.9) | 29 | 38.7% (27.6 to 50.6) |
+
+**Verdict, proved from the counts** ([CodeResults.lex.tex](prism-init/atlas-claim/app/src/CodeResults.lex.tex); round 1's module is kept as [CodeResults-round1.lex.tex](work/CodeResults-round1.lex.tex)).
+- `model_0_gate_support_and_emptiness`: gate open, not supporting, empty.
+- `model_1_gate_support_and_emptiness`: gate open, not supporting, empty.
+- `the_verdict_on_the_code_hypothesis`: 2 models counted, 0 supporting, 2 empty; verdict: refuted.
+
+**What the counts show.**
+- The test now works: a model's own state moves the answer in about two thirds of swaps, a scrambled one never.
+- Any code of 96 vectors in 8-dimensional chunks, at one stage, keeps about half of that. Which 96 vectors hardly matters: Atlas, decoy, turned Atlas, random and fitted all land between 29 and 41 percent, inside each other's intervals.
+- In the small model the decoy scored above the Atlas (49 against 44). In the medium model the Atlas tied its own turned copy (26 and 26).
+- So what the Atlas code carries here is what any code of its size carries. Nothing specific to the Atlas was measured.
+
+**Limits. A skeptical reader should weigh these.**
+- The chosen blocks are late: 11 of 12 and 21 of 24. Before block 10 (small) and block 18 (medium) the own state does not transfer at all at the last position. The design said in advance that a late block makes the test say less, because the state there is close to the answer itself. It is not the final block in either model.
+- Samples are small. With 120 and 75 swaps an interval is about nine to eleven points either side, so a true advantage of a few points could not be seen. The rule asks for five points observed; it was not observed, and in the small model the difference had the wrong sign.
+- One family of models, one relation-swap task, one way of coding (nearest cell on consecutive 8-dimensional chunks, basis as stored). A code tied to a learned rotation of the state was not tested, because fitting one is not an integer operation.
+- "Refuted" is the sealed rule's word for "no advantage in any counted model". It refutes the code hypothesis as sealed. It does not touch the formal results about the Atlas as an object.
+
+**What would change it.** A larger model, or a test where the coding basis is aligned to the model by an exact, preregistered rule. Q5 to Q7 of the brief remain unrun; with the gate open they can now be interpreted.
 
 ## Integer-only record
 

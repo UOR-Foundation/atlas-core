@@ -1,0 +1,20 @@
+{
+ "block": 21,
+ "stages": 1,
+ "own_by_block": {
+  "3": 0,
+  "6": 0,
+  "9": 0,
+  "12": 0,
+  "15": 0,
+  "18": 5,
+  "21": 15
+ },
+ "fitted_by_stage": {
+  "1": 9,
+  "2": 12,
+  "3": 13
+ },
+ "selection_pairs": 20,
+ "address": "blake3:3920f049efd3ae3ca598ebf7138a91e77a8dd60d8f89c6f66532ecb4b90321ad"
+}
