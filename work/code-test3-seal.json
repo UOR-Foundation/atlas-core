@@ -1,0 +1,26 @@
+{
+ "sealed_at": "2026-11-30 10:12:32",
+ "measurements_at_seal": 0,
+ "note": "A smoke test (90 candidates, 12 swaps, GPT-2 small) ran before sealing and is declared in ROUND3-DESIGN.md with its numbers. It is not part of the result. No full-run output file existed at seal time.",
+ "protocol": {
+  "gpt2": "candidates 400, every block scanned, 30 selection pairs, 80 swaps per split",
+  "gpt2-medium": "candidates 250, every third block scanned, 20 selection pairs, 50 swaps per split",
+  "splits": 3,
+  "rules": "CodeRules.lex.tex, unchanged from round 1"
+ },
+ "expectation": "No difference between the turned Atlas and the turned decoy.",
+ "files": {
+  "ROUND3-DESIGN.md": "blake3:2b81dce6c5f379240ea8443494510b194fc6679a4f4f0d4ac2af76d9a270d753",
+  "intengine/code_test3.py": "blake3:50fe42e7f12f956fef39cd32cddc9eb31e027e6274a94eeb25b42e4a74a9ee58",
+  "intengine/align.py": "blake3:3c7ebb7c4ac44187246f518b060082e36501992d439a2298c5a364e497dfd95a",
+  "intengine/test_align.py": "blake3:77da4fe0a55f8b036f9821b45950625c53acf6f3ceca5d575c1bae60101798aa",
+  "intengine/stages.py": "blake3:fd08ea0310e81a3d34f4814a2e4e911bddff8ed6c326309bf3a6428d4ed6f329",
+  "intengine/intgpt2.py": "blake3:b35dd183283a909781e33b3a05f76ae3b86bb339e159a292076aa3eb7e21c106",
+  "intengine/run_code_test3.sh": "blake3:ce067aaeaaf52d14c380208eb7021ba1e8f8debbdc80a9a0a1d2f2b2df7aee51",
+  "prism-init/atlas-claim/app/src/CodeRules.lex.tex": "blake3:ac3b3210d26f948f9df5df36f2b867c948cd972a13c3db30bf5cfc18e7c5dfc5",
+  "atlas-core.json": "blake3:95719c5c3ac075be5622c3fa8d643d21847283ec3b995bf36652161b48b34414",
+  "work/exact.json": "blake3:e8ed2fe915989ac0d2530b485fc397d8a8662af84b2bdf976a2e57aa6164b895",
+  "work/candidates-gpt2.json": "blake3:dac3b97a9567b4dc66c8dca5a91bc262f5129b481c724cc19dc78caa96d2b9de",
+  "work/candidates-gpt2-medium.json": "blake3:aea73075625083168f30a189f87f9ad0be4ba5df09a5820cee5e26520da4ff80"
+ }
+}

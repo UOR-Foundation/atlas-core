@@ -1,0 +1,409 @@
+\begin{lexlean}{Anchors}
+\useglossary{lexlean.std.bool@1.2.0}
+\useglossary{lexlean.std.nat@1.2.0}
+\useglossary{prism.arch@1.0.0}
+\importmodule{E8}
+\importmodule{Equivariant}
+\title{Text application model}
+\begin{semanticmodule}
+definition{
+  name: weighted_a,
+  parameters: [x : Nat, fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply ((E8::product (Equivariant::image x) (Equivariant::image rest)) + 40) (project (Equivariant::image rest) a) : Nat) + (weighted_a x rest))),
+  recursive_argument: fuel
+}
+
+definition{name: recovered_a, parameters: [x : Nat], result: Bool, body: ((weighted_a x 96) =? (((prim multiply 96 (project (Equivariant::image x) a) : Nat) + (prim multiply 384 (E8::total (Equivariant::image x)) : Nat)) + 7680))}
+
+definition{
+  name: recoveredFrom_a,
+  parameters: [start : Nat, fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => ((recovered_a (start + rest)) && (recoveredFrom_a start rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: weighted_b,
+  parameters: [x : Nat, fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply ((E8::product (Equivariant::image x) (Equivariant::image rest)) + 40) (project (Equivariant::image rest) b) : Nat) + (weighted_b x rest))),
+  recursive_argument: fuel
+}
+
+definition{name: recovered_b, parameters: [x : Nat], result: Bool, body: ((weighted_b x 96) =? (((prim multiply 96 (project (Equivariant::image x) b) : Nat) + (prim multiply 384 (E8::total (Equivariant::image x)) : Nat)) + 7680))}
+
+definition{
+  name: recoveredFrom_b,
+  parameters: [start : Nat, fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => ((recovered_b (start + rest)) && (recoveredFrom_b start rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: weighted_c,
+  parameters: [x : Nat, fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply ((E8::product (Equivariant::image x) (Equivariant::image rest)) + 40) (project (Equivariant::image rest) c) : Nat) + (weighted_c x rest))),
+  recursive_argument: fuel
+}
+
+definition{name: recovered_c, parameters: [x : Nat], result: Bool, body: ((weighted_c x 96) =? (((prim multiply 96 (project (Equivariant::image x) c) : Nat) + (prim multiply 384 (E8::total (Equivariant::image x)) : Nat)) + 7680))}
+
+definition{
+  name: recoveredFrom_c,
+  parameters: [start : Nat, fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => ((recovered_c (start + rest)) && (recoveredFrom_c start rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: weighted_d,
+  parameters: [x : Nat, fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply ((E8::product (Equivariant::image x) (Equivariant::image rest)) + 40) (project (Equivariant::image rest) d) : Nat) + (weighted_d x rest))),
+  recursive_argument: fuel
+}
+
+definition{name: recovered_d, parameters: [x : Nat], result: Bool, body: ((weighted_d x 96) =? (((prim multiply 96 (project (Equivariant::image x) d) : Nat) + (prim multiply 384 (E8::total (Equivariant::image x)) : Nat)) + 7680))}
+
+definition{
+  name: recoveredFrom_d,
+  parameters: [start : Nat, fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => ((recovered_d (start + rest)) && (recoveredFrom_d start rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: weighted_e,
+  parameters: [x : Nat, fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply ((E8::product (Equivariant::image x) (Equivariant::image rest)) + 40) (project (Equivariant::image rest) e) : Nat) + (weighted_e x rest))),
+  recursive_argument: fuel
+}
+
+definition{name: recovered_e, parameters: [x : Nat], result: Bool, body: ((weighted_e x 96) =? (((prim multiply 96 (project (Equivariant::image x) e) : Nat) + (prim multiply 384 (E8::total (Equivariant::image x)) : Nat)) + 7680))}
+
+definition{
+  name: recoveredFrom_e,
+  parameters: [start : Nat, fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => ((recovered_e (start + rest)) && (recoveredFrom_e start rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: weighted_f,
+  parameters: [x : Nat, fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply ((E8::product (Equivariant::image x) (Equivariant::image rest)) + 40) (project (Equivariant::image rest) f) : Nat) + (weighted_f x rest))),
+  recursive_argument: fuel
+}
+
+definition{name: recovered_f, parameters: [x : Nat], result: Bool, body: ((weighted_f x 96) =? (((prim multiply 96 (project (Equivariant::image x) f) : Nat) + (prim multiply 384 (E8::total (Equivariant::image x)) : Nat)) + 7680))}
+
+definition{
+  name: recoveredFrom_f,
+  parameters: [start : Nat, fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => ((recovered_f (start + rest)) && (recoveredFrom_f start rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: weighted_g,
+  parameters: [x : Nat, fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply ((E8::product (Equivariant::image x) (Equivariant::image rest)) + 40) (project (Equivariant::image rest) g) : Nat) + (weighted_g x rest))),
+  recursive_argument: fuel
+}
+
+definition{name: recovered_g, parameters: [x : Nat], result: Bool, body: ((weighted_g x 96) =? (((prim multiply 96 (project (Equivariant::image x) g) : Nat) + (prim multiply 384 (E8::total (Equivariant::image x)) : Nat)) + 7680))}
+
+definition{
+  name: recoveredFrom_g,
+  parameters: [start : Nat, fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => ((recovered_g (start + rest)) && (recoveredFrom_g start rest))),
+  recursive_argument: fuel
+}
+
+definition{
+  name: weighted_h,
+  parameters: [x : Nat, fuel : Nat],
+  result: Nat,
+  body: (match fuel | Nat.zero => 0 | Nat.succ rest => ((prim multiply ((E8::product (Equivariant::image x) (Equivariant::image rest)) + 40) (project (Equivariant::image rest) h) : Nat) + (weighted_h x rest))),
+  recursive_argument: fuel
+}
+
+definition{name: recovered_h, parameters: [x : Nat], result: Bool, body: ((weighted_h x 96) =? (((prim multiply 96 (project (Equivariant::image x) h) : Nat) + (prim multiply 384 (E8::total (Equivariant::image x)) : Nat)) + 7680))}
+
+definition{
+  name: recoveredFrom_h,
+  parameters: [start : Nat, fuel : Nat],
+  result: Bool,
+  body: (match fuel | Nat.zero => true | Nat.succ rest => ((recovered_h (start + rest)) && (recoveredFrom_h start rest))),
+  recursive_argument: fuel
+}
+
+theorem{
+  name: coordinate_a_of_cells_0_to_23_is_recovered_from_the_96_inner_products,
+  parameters: [],
+  statement: ((recoveredFrom_a 0 24) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: coordinate_a_of_cells_24_to_47_is_recovered_from_the_96_inner_products,
+  parameters: [],
+  statement: ((recoveredFrom_a 24 24) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: coordinate_a_of_cells_48_to_71_is_recovered_from_the_96_inner_products,
+  parameters: [],
+  statement: ((recoveredFrom_a 48 24) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: coordinate_a_of_cells_72_to_95_is_recovered_from_the_96_inner_products,
+  parameters: [],
+  statement: ((recoveredFrom_a 72 24) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: coordinate_b_of_cells_0_to_23_is_recovered_from_the_96_inner_products,
+  parameters: [],
+  statement: ((recoveredFrom_b 0 24) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: coordinate_b_of_cells_24_to_47_is_recovered_from_the_96_inner_products,
+  parameters: [],
+  statement: ((recoveredFrom_b 24 24) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: coordinate_b_of_cells_48_to_71_is_recovered_from_the_96_inner_products,
+  parameters: [],
+  statement: ((recoveredFrom_b 48 24) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: coordinate_b_of_cells_72_to_95_is_recovered_from_the_96_inner_products,
+  parameters: [],
+  statement: ((recoveredFrom_b 72 24) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: coordinate_c_of_cells_0_to_23_is_recovered_from_the_96_inner_products,
+  parameters: [],
+  statement: ((recoveredFrom_c 0 24) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: coordinate_c_of_cells_24_to_47_is_recovered_from_the_96_inner_products,
+  parameters: [],
+  statement: ((recoveredFrom_c 24 24) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: coordinate_c_of_cells_48_to_71_is_recovered_from_the_96_inner_products,
+  parameters: [],
+  statement: ((recoveredFrom_c 48 24) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: coordinate_c_of_cells_72_to_95_is_recovered_from_the_96_inner_products,
+  parameters: [],
+  statement: ((recoveredFrom_c 72 24) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: coordinate_d_of_cells_0_to_23_is_recovered_from_the_96_inner_products,
+  parameters: [],
+  statement: ((recoveredFrom_d 0 24) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: coordinate_d_of_cells_24_to_47_is_recovered_from_the_96_inner_products,
+  parameters: [],
+  statement: ((recoveredFrom_d 24 24) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: coordinate_d_of_cells_48_to_71_is_recovered_from_the_96_inner_products,
+  parameters: [],
+  statement: ((recoveredFrom_d 48 24) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: coordinate_d_of_cells_72_to_95_is_recovered_from_the_96_inner_products,
+  parameters: [],
+  statement: ((recoveredFrom_d 72 24) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: coordinate_e_of_cells_0_to_23_is_recovered_from_the_96_inner_products,
+  parameters: [],
+  statement: ((recoveredFrom_e 0 24) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: coordinate_e_of_cells_24_to_47_is_recovered_from_the_96_inner_products,
+  parameters: [],
+  statement: ((recoveredFrom_e 24 24) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: coordinate_e_of_cells_48_to_71_is_recovered_from_the_96_inner_products,
+  parameters: [],
+  statement: ((recoveredFrom_e 48 24) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: coordinate_e_of_cells_72_to_95_is_recovered_from_the_96_inner_products,
+  parameters: [],
+  statement: ((recoveredFrom_e 72 24) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: coordinate_f_of_cells_0_to_23_is_recovered_from_the_96_inner_products,
+  parameters: [],
+  statement: ((recoveredFrom_f 0 24) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: coordinate_f_of_cells_24_to_47_is_recovered_from_the_96_inner_products,
+  parameters: [],
+  statement: ((recoveredFrom_f 24 24) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: coordinate_f_of_cells_48_to_71_is_recovered_from_the_96_inner_products,
+  parameters: [],
+  statement: ((recoveredFrom_f 48 24) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: coordinate_f_of_cells_72_to_95_is_recovered_from_the_96_inner_products,
+  parameters: [],
+  statement: ((recoveredFrom_f 72 24) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: coordinate_g_of_cells_0_to_23_is_recovered_from_the_96_inner_products,
+  parameters: [],
+  statement: ((recoveredFrom_g 0 24) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: coordinate_g_of_cells_24_to_47_is_recovered_from_the_96_inner_products,
+  parameters: [],
+  statement: ((recoveredFrom_g 24 24) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: coordinate_g_of_cells_48_to_71_is_recovered_from_the_96_inner_products,
+  parameters: [],
+  statement: ((recoveredFrom_g 48 24) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: coordinate_g_of_cells_72_to_95_is_recovered_from_the_96_inner_products,
+  parameters: [],
+  statement: ((recoveredFrom_g 72 24) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: coordinate_h_of_cells_0_to_23_is_recovered_from_the_96_inner_products,
+  parameters: [],
+  statement: ((recoveredFrom_h 0 24) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: coordinate_h_of_cells_24_to_47_is_recovered_from_the_96_inner_products,
+  parameters: [],
+  statement: ((recoveredFrom_h 24 24) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: coordinate_h_of_cells_48_to_71_is_recovered_from_the_96_inner_products,
+  parameters: [],
+  statement: ((recoveredFrom_h 48 24) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: coordinate_h_of_cells_72_to_95_is_recovered_from_the_96_inner_products,
+  parameters: [],
+  statement: ((recoveredFrom_h 72 24) = true),
+  proof: decide{},
+  axioms: []
+}
+\end{semanticmodule}
+\end{lexlean}

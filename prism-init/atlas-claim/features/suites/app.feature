@@ -117,3 +117,15 @@ Feature: app
     Given the model in app/src/CodeResults.lex.tex, which holds only raw counts
     When prism-code check has Lean's kernel apply the sealed rules
     Then the verdict is the kernel's and the counts are measured, not proved
+
+  @ATL-19 @build
+  Scenario: The rules for the configuration and block questions are total and fair: fewer nulls ahead never lose a place, a score cannot be both above and ordinary, with no nulls nothing is above, and the symmetry test runs only if the configuration is supported
+    Given the model in app/src/StructureRules.lex.tex, which holds the rules sealed before measuring
+    When prism-code check has Lean's kernel prove every theorem named for this claim
+    Then each statement holds for the 96 cells exactly
+
+  @ATL-20 @build
+  Scenario: With the 96 cells as anchors, a description by inner products is unchanged by the four generators and loses nothing: every cell is recovered exactly from its 96 inner products
+    Given the model in app/src/Anchors.lex.tex, which states the recovery identity in stored coordinates
+    When prism-code check has Lean's kernel prove every theorem named for this claim
+    Then each statement holds for the 96 cells exactly

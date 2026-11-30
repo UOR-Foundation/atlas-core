@@ -1,0 +1,75 @@
+\begin{lexlean}{StructureRules}
+\useglossary{lexlean.std.bool@1.2.0}
+\useglossary{lexlean.std.nat@1.2.0}
+\useglossary{prism.arch@1.0.0}
+\title{Text application model}
+\begin{semanticmodule}
+definition{name: above, parameters: [ahead : Nat, nulls : Nat], result: Bool, body: ((prim multiply 100 ahead : Nat) <? nulls)}
+
+definition{name: ordinary, parameters: [ahead : Nat, nulls : Nat], result: Bool, body: (nulls <=? (prim multiply 10 ahead : Nat))}
+
+definition{name: modelSupports, parameters: [aheadOne : Nat, nullsOne : Nat, aheadTwo : Nat, nullsTwo : Nat], result: Bool, body: ((above aheadOne nullsOne) && (above aheadTwo nullsTwo))}
+
+definition{name: modelOrdinary, parameters: [aheadOne : Nat, nullsOne : Nat, aheadTwo : Nat, nullsTwo : Nat], result: Bool, body: ((ordinary aheadOne nullsOne) || (ordinary aheadTwo nullsTwo))}
+
+definition{name: symmetryTestRuns, parameters: [configurationVerdict : Nat], result: Bool, body: (configurationVerdict =? 0)}
+
+definition{name: breaksFewerAhead, parameters: [ahead : Nat, nulls : Nat, extra : Nat], result: Bool, body: ((above (ahead + extra) nulls) && (not (above ahead nulls)))}
+
+definition{name: breaksExclusive, parameters: [ahead : Nat, nulls : Nat], result: Bool, body: ((above ahead nulls) && (ordinary ahead nulls))}
+
+definition{name: breaksModelExclusive, parameters: [aheadOne : Nat, nullsOne : Nat, aheadTwo : Nat, nullsTwo : Nat], result: Bool, body: ((modelSupports aheadOne nullsOne aheadTwo nullsTwo) && (modelOrdinary aheadOne nullsOne aheadTwo nullsTwo))}
+
+definition{name: breaksNoNulls, parameters: [ahead : Nat], result: Bool, body: (above ahead 0)}
+
+definition{name: breaksOneInHundred, parameters: [ahead : Nat, nulls : Nat], result: Bool, body: ((above ahead nulls) && (nulls <=? (prim multiply 100 ahead : Nat)))}
+
+theorem{
+  name: fewer_nulls_ahead_never_lose_a_place,
+  parameters: [ahead : Nat, nulls : Nat, extra : Nat],
+  statement: ((breaksFewerAhead ahead nulls extra) = false),
+  proof: linear_arithmetic{definitions: [above, breaksFewerAhead]},
+  axioms: [Quot.sound, propext]
+}
+
+theorem{
+  name: above_means_fewer_than_one_null_in_a_hundred_ahead,
+  parameters: [ahead : Nat, nulls : Nat],
+  statement: ((breaksOneInHundred ahead nulls) = false),
+  proof: linear_arithmetic{definitions: [above, breaksOneInHundred]},
+  axioms: [Quot.sound, propext]
+}
+
+theorem{
+  name: a_score_cannot_be_both_above_and_ordinary,
+  parameters: [ahead : Nat, nulls : Nat],
+  statement: ((breaksExclusive ahead nulls) = false),
+  proof: linear_arithmetic{definitions: [above, breaksExclusive, ordinary]},
+  axioms: [Quot.sound, propext]
+}
+
+theorem{
+  name: a_model_cannot_both_support_and_be_ordinary,
+  parameters: [aheadOne : Nat, nullsOne : Nat, aheadTwo : Nat, nullsTwo : Nat],
+  statement: ((breaksModelExclusive aheadOne nullsOne aheadTwo nullsTwo) = false),
+  proof: linear_arithmetic{definitions: [above, breaksModelExclusive, modelOrdinary, modelSupports, ordinary]},
+  axioms: [Quot.sound, propext]
+}
+
+theorem{
+  name: with_no_nulls_nothing_is_above,
+  parameters: [ahead : Nat],
+  statement: ((breaksNoNulls ahead) = false),
+  proof: linear_arithmetic{definitions: [above, breaksNoNulls]},
+  axioms: [Quot.sound, propext]
+}
+
+theorem{
+  name: the_symmetry_test_runs_only_if_the_configuration_is_supported,
+  parameters: [],
+  statement: (((symmetryTestRuns 0) && ((not (symmetryTestRuns 1)) && ((not (symmetryTestRuns 3)) && (not (symmetryTestRuns 4))))) = true),
+  proof: decide{},
+  axioms: []
+}
+\end{semanticmodule}
+\end{lexlean}
