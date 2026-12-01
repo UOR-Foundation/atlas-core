@@ -44,6 +44,7 @@ The three honesty levels (R2):
 | `ATL-21` | `build` | Applied to the recorded counts of the configuration and block tests on two models, the sealed rules give: the configuration question is inconclusive, the block question is refuted, and the symmetry test does not run | `StructureResults.the_verdict_on_the_configuration_question`, `StructureResults.the_verdict_on_the_blocks_question`, `StructureResults.whether_the_symmetry_test_runs` |
 | `ATL-22` | `build` | Compatibility above a bar is not an equivalence: two steps at 90 percent each pass a bar of 85 and their chain, at 81, does not; exact agreement always chains | `Relations.two_compatible_steps_can_chain_to_an_incompatible_one`, `Relations.exact_agreement_always_chains` |
 | `ATL-23` | `build` | Applied to the counts of the controlled signalling test, the sealed rules give: the claim that the Atlas's table is learned and transferred better than the decoy's is refuted in the first run and again in the replication on fresh seeds | `PodResults.the_verdict_of_the_first_pod_run`, `PodResults.the_verdict_of_the_pod_replication` |
+| `ATL-24` | `build` | Applied to the counts of the configuration replication on three new models, the sealed rules give refuted: in every model, tables as symmetric as the Atlas's that are not the Atlas fit the states as well; the same holds for the two earlier models | `ConfigReplication.the_verdict_of_the_configuration_replication`, `ConfigReplication.the_earlier_models_against_the_symmetric_tables` |
 
 ## Cited authorities
 

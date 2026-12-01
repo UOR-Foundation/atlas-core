@@ -199,3 +199,10 @@ level = "build"
 suite = "app"
 statement = "Applied to the counts of the controlled signalling test, the sealed rules give: the claim that the Atlas's table is learned and transferred better than the decoy's is refuted in the first run and again in the replication on fresh seeds"
 theorems = ["PodResults.the_verdict_of_the_first_pod_run", "PodResults.the_verdict_of_the_pod_replication"]
+
+[[id]]
+id = "ATL-24"
+level = "build"
+suite = "app"
+statement = "Applied to the counts of the configuration replication on three new models, the sealed rules give refuted: in every model, tables as symmetric as the Atlas's that are not the Atlas fit the states as well; the same holds for the two earlier models"
+theorems = ["ConfigReplication.the_verdict_of_the_configuration_replication", "ConfigReplication.the_earlier_models_against_the_symmetric_tables"]

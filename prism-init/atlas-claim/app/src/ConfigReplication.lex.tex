@@ -1,0 +1,51 @@
+\begin{lexlean}{ConfigReplication}
+\useglossary{lexlean.std.bool@1.2.0}
+\useglossary{lexlean.std.nat@1.2.0}
+\useglossary{prism.arch@1.0.0}
+\importmodule{CodeRules}
+\importmodule{StructureRules}
+\title{Text application model}
+\begin{semanticmodule}
+definition{name: supports0, parameters: [], result: Bool, body: ((StructureRules::modelSupports 0 200 5 201) && (StructureRules::above 75 200))}
+
+definition{name: ordinary0, parameters: [], result: Bool, body: ((StructureRules::modelOrdinary 0 200 5 201) || (StructureRules::ordinary 75 200))}
+
+definition{name: supports1, parameters: [], result: Bool, body: ((StructureRules::modelSupports 14 200 146 201) && (StructureRules::above 103 200))}
+
+definition{name: ordinary1, parameters: [], result: Bool, body: ((StructureRules::modelOrdinary 14 200 146 201) || (StructureRules::ordinary 103 200))}
+
+definition{name: supports2, parameters: [], result: Bool, body: ((StructureRules::modelSupports 0 200 11 201) && (StructureRules::above 66 200))}
+
+definition{name: ordinary2, parameters: [], result: Bool, body: ((StructureRules::modelOrdinary 0 200 11 201) || (StructureRules::ordinary 66 200))}
+
+definition{name: supports3, parameters: [], result: Bool, body: ((StructureRules::modelSupports 0 200 1 201) && (StructureRules::above 70 200))}
+
+definition{name: ordinary3, parameters: [], result: Bool, body: ((StructureRules::modelOrdinary 0 200 1 201) || (StructureRules::ordinary 70 200))}
+
+definition{name: supports4, parameters: [], result: Bool, body: ((StructureRules::modelSupports 0 200 17 201) && (StructureRules::above 57 200))}
+
+definition{name: ordinary4, parameters: [], result: Bool, body: ((StructureRules::modelOrdinary 0 200 17 201) || (StructureRules::ordinary 57 200))}
+
+definition{name: supporting, parameters: [], result: Nat, body: (((if (supports0) then 1 else 0) + (if (supports1) then 1 else 0)) + (if (supports2) then 1 else 0))}
+
+definition{name: ordinaryCount, parameters: [], result: Nat, body: (((if (ordinary0) then 1 else 0) + (if (ordinary1) then 1 else 0)) + (if (ordinary2) then 1 else 0))}
+
+definition{name: outcome, parameters: [], result: Nat, body: (CodeRules::verdict 3 (supporting) (ordinaryCount))}
+
+theorem{
+  name: the_verdict_of_the_configuration_replication,
+  parameters: [],
+  statement: (((((supporting) =? 0) && ((ordinaryCount) =? 3)) && ((outcome) =? 1)) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: the_earlier_models_against_the_symmetric_tables,
+  parameters: [],
+  statement: ((((if (ordinary3) then 1 else 0) =? 1) && ((if (ordinary4) then 1 else 0) =? 1)) = true),
+  proof: decide{},
+  axioms: []
+}
+\end{semanticmodule}
+\end{lexlean}

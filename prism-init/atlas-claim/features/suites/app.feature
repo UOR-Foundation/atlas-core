@@ -147,3 +147,9 @@ Feature: app
     Given the model in app/src/PodResults.lex.tex, which holds only raw counts
     When prism-code check has Lean's kernel apply the sealed rules
     Then the verdicts are the kernel's and the counts are measured, not proved
+
+  @ATL-24 @build
+  Scenario: Applied to the counts of the configuration replication on three new models, the sealed rules give refuted: in every model, tables as symmetric as the Atlas's that are not the Atlas fit the states as well; the same holds for the two earlier models
+    Given the model in app/src/ConfigReplication.lex.tex, which holds only raw counts
+    When prism-code check has Lean's kernel apply the sealed rules
+    Then the verdict is the kernel's and the counts are measured, not proved

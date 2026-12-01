@@ -29,3 +29,7 @@ At 23:55 the user had the four downloaded models deleted to free 10.7 GB: SmolLM
 ## Not committed
 
 `CONFIG-REPLICATION-DESIGN.md`, `intengine/config_replication.py`, the two runners, the replication seal and results, and this note.
+
+## Update, 1 December
+
+The configuration replication was resumed and finished on all five models: refuted (see FINAL-REPORT.md, section 5). The scale test's remaining directions and round 3 on GPT-2 medium were dropped, not resumed. Nothing is running.

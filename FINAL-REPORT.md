@@ -1,12 +1,12 @@
 # Is every LLM a projection of the Atlas? Final report of the round
 
-28 November to 1 December 2026. Repository: https://github.com/UOR-Foundation/atlas-core. One item is still running and is marked as such.
+28 November to 1 December 2026. Repository: https://github.com/UOR-Foundation/atlas-core. Every run that was started is finished or was deliberately dropped; section 9 says which.
 
-Status words: **Proved** means Lean's kernel accepted it (LexLean 1.2 through prism-code 0.11.8; app at 165 theorems). **Computed** means an exact integer script produced it. **Measured** means it came from running a model, under rules sealed by BLAKE3 before the run, with the verdict computed by the kernel from raw counts.
+Status words: **Proved** means Lean's kernel accepted it (LexLean 1.2 through prism-code 0.11.8; app at 167 theorems). **Computed** means an exact integer script produced it. **Measured** means it came from running a model, under rules sealed by BLAKE3 before the run, with the verdict computed by the kernel from raw counts.
 
 ## 1. Answer
 
-Not supported in any form tested, and refuted in three. As worded, the claim is ill-posed: it is true under any definition that hashing also satisfies, and such a definition says nothing about models. In every sharpened form where the Atlas met a null of the same size, it tied or lost. The Atlas itself holds up as a mathematical object.
+Not supported in any form tested, and refuted in four. As worded, the claim is ill-posed: it is true under any definition that hashing also satisfies, and such a definition says nothing about models. In every sharpened form where the Atlas met a null of the same size, it tied or lost. The Atlas itself holds up as a mathematical object.
 
 ## 2. Verdicts
 
@@ -18,7 +18,7 @@ Not supported in any form tested, and refuted in three. As worded, the claim is 
 | Atlas as a code for a model's state, GPT-2 small and medium | Refuted | Atlas 44, decoy 49 of 120; Atlas 26, decoy 24 of 75 |
 | Same, each code turned to fit the model | No advantage; one model only | GPT-2 small: Atlas 86, decoy 97 of 240. GPT-2 medium not run |
 | The forced blocks of 24 predict the relation of a fact | Refuted | Turned copies of the Atlas do as well in 49 and 116 of 200 cases |
-| The Atlas's table of inner products is present in the states | Inconclusive in the first test; replication running | Section 5 |
+| The Atlas's table of inner products is present in the states | Refuted in the replication | Section 5: in all five models, symmetric tables that are not the Atlas fit as well |
 | Symmetry test | Not run | By a rule fixed in advance it needs the configuration question supported first |
 | Controlled test: Atlas structure supplied in the task | Refuted, twice | Section 6 |
 | Shared space at 1.5 to 1.7 billion parameters | No verdict | Gate closed: 17 percent transfer against 30 needed. Atlas and decoy tied at 38 of 300 |
@@ -53,16 +53,17 @@ The first test asked whether 48 of a model's states match the Atlas's table of i
 
 "Ahead" counts nulls that fit at least as well as the Atlas. GPT-2 medium was the only result of the study that was not flat, and a control on structureless data came back clean. The sealed rule gave inconclusive.
 
-The replication adds a third null family, 200 highly symmetric tables that are not the Atlas, and three larger models.
+The replication added a third null family, 200 highly symmetric tables that are not the Atlas, and three larger models. Measured; verdict proved from the counts (`the_verdict_of_the_configuration_replication`).
 
 | Model | Symmetric tables ahead | Random tables ahead | Near copies ahead | By the rule |
 | --- | --- | --- | --- | --- |
 | SmolLM2-1.7B | 75 of 200 | 0 of 200 | 5 of 201 | Ordinary |
-| Qwen2.5-1.5B | running | running | running | |
-| StableLM 2 1.6B | pending | pending | pending | |
-| GPT-2 medium, GPT-2 small (description only) | pending | | | |
+| Qwen2.5-1.5B | 103 of 200 | 14 of 200 | 146 of 201 | Ordinary |
+| StableLM 2 1.6B | 66 of 200 | 0 of 200 | 11 of 201 | Ordinary |
+| GPT-2 medium (description) | 70 of 200 | 0 of 200 | 1 of 201 | Ordinary |
+| GPT-2 small (description) | 57 of 200 | 0 of 200 | 17 of 201 | Ordinary |
 
-A partial run on Qwen, lost when the work was paused, had 103 of 200 symmetric tables ahead. If that repeats, two of the three new models are ordinary and the replication cannot come out supported. The reading so far: symmetric tables in general fit these states as well as the Atlas does.
+All three new models are ordinary, so the replication is refuted. The reading is the same in all five models: a table as symmetric as the Atlas's, but not the Atlas, fits the states as well as the Atlas does in a quarter to a half of cases. The GPT-2 medium result was real as a measurement and is explained by symmetry: the Atlas table beats near copies of itself because rewiring breaks its symmetry, and other symmetric tables do as well.
 
 ## 6. The controlled test
 
@@ -95,7 +96,7 @@ Small networks invent an 8-number code for 96 objects. The table enters only thr
 ## 9. What is left
 
 - **The one test that could still change the verdict.** A hub test on models of 1.5 billion parameters or more, on a GPU, with several thousand shared facts and the decoy as the hub's null. Designed in [ATLAS-PROGRAMME.md](ATLAS-PROGRAMME.md); not runnable here.
-- **Unfinished here.** The configuration replication (running). Round 3 on GPT-2 medium and five scale-test directions were dropped: they need models that were deleted to free the disk, and they would confirm what other runs already show.
+- **Dropped here.** Round 3 on GPT-2 medium and five scale-test directions: they need models that were deleted to free the disk, and they would confirm what other runs already show.
 
 ## 10. What held up
 
