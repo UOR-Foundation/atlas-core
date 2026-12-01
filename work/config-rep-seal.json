@@ -1,0 +1,19 @@
+{
+ "sealed_at": "2026-11-30 22:27:02",
+ "states_scored_against_family_three_at_seal": 0,
+ "note": "Designed after seeing the first configuration result and its control, as declared. Only made-up data was scored by this script before sealing. Keys of StableLM did not yet exist; the sealed scale-test script writes them.",
+ "files": {
+  "CONFIG-REPLICATION-DESIGN.md": "blake3:c3fa95ec3abd31b52fc42048e6fd6bd8f8680fee9545452bbdd7b8cc18bf6740",
+  "intengine/config_replication.py": "blake3:d0d0de73b46efd090bfa27245bafd3e51a4cab4335936d2bd764ee42612714fe",
+  "intengine/structure_tests.py": "blake3:e6c9452014f14a5e51895cf7ea523d96e57ec1a1c94c414bbe82c2871eebf369",
+  "intengine/run_config_replication.sh": "blake3:230ff68330c4fa56921d41c3268c7a6aeb1ec7f66e3b04aef6bd0175224e49ec",
+  "prism-init/atlas-claim/app/src/StructureRules.lex.tex": "blake3:a9b3a971e73c160c8fa2d2a87ad27e534d5aeb7b1b12a48f21340e0fb71abe3f",
+  "prism-init/atlas-claim/app/src/CodeRules.lex.tex": "blake3:ac3b3210d26f948f9df5df36f2b867c948cd972a13c3db30bf5cfc18e7c5dfc5",
+  "atlas-core.json": "blake3:95719c5c3ac075be5622c3fa8d643d21847283ec3b995bf36652161b48b34414",
+  "work/exact.json": "blake3:e8ed2fe915989ac0d2530b485fc397d8a8662af84b2bdf976a2e57aa6164b895",
+  "work/states-gpt2.npy": "blake3:159708451be536e1c4f4a58eff2a3c3147fab9046146290e04fb54d8be8960da",
+  "work/states-gpt2-medium.npy": "blake3:7d7096c216c8111052903931e03bd406d1d3ad15813346e5aeb515b5d3f250aa",
+  "work/scale2/keys-SmolLM2-1.7B.npz": "blake3:2be7482736ab57db0d2e6637f805f150ffebcb50d8e044011afb89381bad1164",
+  "work/scale2/keys-Qwen2.5-1.5B.npz": "blake3:7648d5ebafad99f32c40cac4d4f487228d71732723621133034054d68ded42aa"
+ }
+}

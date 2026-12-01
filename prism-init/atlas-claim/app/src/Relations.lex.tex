@@ -1,0 +1,31 @@
+\begin{lexlean}{Relations}
+\useglossary{lexlean.std.bool@1.2.0}
+\useglossary{lexlean.std.nat@1.2.0}
+\useglossary{prism.arch@1.0.0}
+\title{Text application model}
+\begin{semanticmodule}
+definition{name: compatible, parameters: [score : Nat, bar : Nat], result: Bool, body: (bar <=? score)}
+
+definition{name: chained, parameters: [stepOne : Nat, stepTwo : Nat], result: Nat, body: (prim multiply stepOne stepTwo : Nat)}
+
+definition{name: chainCompatible, parameters: [stepOne : Nat, stepTwo : Nat, bar : Nat], result: Bool, body: ((prim multiply 100 bar : Nat) <=? (chained stepOne stepTwo))}
+
+definition{name: breaksExactChain, parameters: [bar : Nat], result: Bool, body: ((bar <=? 100) && (not (chainCompatible 100 100 bar)))}
+
+theorem{
+  name: two_compatible_steps_can_chain_to_an_incompatible_one,
+  parameters: [],
+  statement: ((((compatible 90 85) && (compatible 90 85)) && (not (chainCompatible 90 90 85))) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: exact_agreement_always_chains,
+  parameters: [bar : Nat],
+  statement: ((breaksExactChain bar) = false),
+  proof: linear_arithmetic{definitions: [breaksExactChain, chainCompatible, chained]},
+  axioms: [Quot.sound, propext]
+}
+\end{semanticmodule}
+\end{lexlean}

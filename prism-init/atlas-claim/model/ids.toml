@@ -185,3 +185,10 @@ level = "build"
 suite = "app"
 statement = "Applied to the recorded counts of the configuration and block tests on two models, the sealed rules give: the configuration question is inconclusive, the block question is refuted, and the symmetry test does not run"
 theorems = ["StructureResults.the_verdict_on_the_configuration_question", "StructureResults.the_verdict_on_the_blocks_question", "StructureResults.whether_the_symmetry_test_runs"]
+
+[[id]]
+id = "ATL-22"
+level = "build"
+suite = "app"
+statement = "Compatibility above a bar is not an equivalence: two steps at 90 percent each pass a bar of 85 and their chain, at 81, does not; exact agreement always chains"
+theorems = ["Relations.two_compatible_steps_can_chain_to_an_incompatible_one", "Relations.exact_agreement_always_chains"]

@@ -135,3 +135,9 @@ Feature: app
     Given the model in app/src/StructureResults.lex.tex, which holds only raw counts
     When prism-code check has Lean's kernel apply the sealed rules
     Then the verdicts are the kernel's and the counts are measured, not proved
+
+  @ATL-22 @build
+  Scenario: Compatibility above a bar is not an equivalence: two steps at 90 percent each pass a bar of 85 and their chain, at 81, does not; exact agreement always chains
+    Given the model in app/src/Relations.lex.tex, with scores in whole percent
+    When prism-code check has Lean's kernel prove both theorems
+    Then measured compatibility is recorded as a measurement and never as an equivalence
