@@ -1,0 +1,13 @@
+{
+ "sealed_at": "2026-12-01 01:00:05",
+ "atlas_or_decoy_runs_at_seal": 0,
+ "note": "One run on a tuning table that is neither the Atlas nor the decoy preceded the seal; settings unchanged after it.",
+ "files": {
+  "ATLAS-PROGRAMME.md": "blake3:32f4150f917a87f9d5a1269f220077f9e412700e4e38bd1e5d1fda55933a5731",
+  "pods/atlas_pods.py": "blake3:db8120ec952a08d8dd98f15dc458a69d244c2441c1b8aecbbd7b27c8905ea9e9",
+  "handoff/atlas-tables.json": "blake3:2df500ab89d4a9dc3c2ebe4026277b4da9781182fbbe6e28eac4fe64a1ebc07b",
+  "work/scripts/make_tables.py": "blake3:20d02b7d7d3d5943a4e41dc2f711b4a9590ceeae31aed35b2f02d779d1f5fcb6",
+  "prism-init/atlas-claim/app/src/StructureRules.lex.tex": "blake3:a9b3a971e73c160c8fa2d2a87ad27e534d5aeb7b1b12a48f21340e0fb71abe3f",
+  "work/pods-tuning.json": "blake3:a38680e96849a39679b279bac03e36f2d32f54080308c2977cd606746d7e2da9"
+ }
+}

@@ -1,0 +1,38 @@
+\begin{lexlean}{PodResults}
+\useglossary{lexlean.std.bool@1.2.0}
+\useglossary{lexlean.std.nat@1.2.0}
+\useglossary{prism.arch@1.0.0}
+\importmodule{StructureRules}
+\title{Text application model}
+\begin{semanticmodule}
+definition{name: gateFirst, parameters: [], result: Bool, body: ((5 <=? 6) && (5 <=? 6))}
+
+definition{name: gateSecond, parameters: [], result: Bool, body: ((5 <=? 6) && (5 <=? 6))}
+
+definition{name: firstSupports, parameters: [], result: Bool, body: (StructureRules::modelSupports 6 36 0 36)}
+
+definition{name: firstOrdinary, parameters: [], result: Bool, body: (StructureRules::modelOrdinary 6 36 0 36)}
+
+definition{name: secondSupports, parameters: [], result: Bool, body: (StructureRules::above 36 36)}
+
+definition{name: secondOrdinary, parameters: [], result: Bool, body: (StructureRules::ordinary 36 36)}
+
+definition{name: outcome, parameters: [gate : Bool, supports : Bool, plain : Bool], result: Nat, body: (if gate then (if supports then 0 else (if plain then 1 else 4)) else 3)}
+
+theorem{
+  name: the_verdict_of_the_first_pod_run,
+  parameters: [],
+  statement: (((outcome (gateFirst) (firstSupports) (firstOrdinary)) =? 1) = true),
+  proof: decide{},
+  axioms: []
+}
+
+theorem{
+  name: the_verdict_of_the_pod_replication,
+  parameters: [],
+  statement: (((outcome (gateSecond) (secondSupports) (secondOrdinary)) =? 1) = true),
+  proof: decide{},
+  axioms: []
+}
+\end{semanticmodule}
+\end{lexlean}

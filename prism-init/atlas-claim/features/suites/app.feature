@@ -141,3 +141,9 @@ Feature: app
     Given the model in app/src/Relations.lex.tex, with scores in whole percent
     When prism-code check has Lean's kernel prove both theorems
     Then measured compatibility is recorded as a measurement and never as an equivalence
+
+  @ATL-23 @build
+  Scenario: Applied to the counts of the controlled signalling test, the sealed rules give: the claim that the Atlas's table is learned and transferred better than the decoy's is refuted in the first run and again in the replication on fresh seeds
+    Given the model in app/src/PodResults.lex.tex, which holds only raw counts
+    When prism-code check has Lean's kernel apply the sealed rules
+    Then the verdicts are the kernel's and the counts are measured, not proved
