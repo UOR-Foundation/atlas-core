@@ -1,19 +1,23 @@
+![Atlas Core — unified Atlas research](assets/readme-banner.webp)
+
 # atlas-core
 
-One kernel-checked Atlas object that ties several UOR sources together.
+A research repository linking 96 byte classes, graph vertices and E8 roots into one formally specified Atlas object.
 
-Status: research in progress. The formal part is proved. The claim about language models is not established.
+**Status:** The formal finite-object results are kernel-checked in the recorded model. The language-model hypothesis is not supported by the recorded experiments; several sharpened forms were refuted. The [final report](FINAL-REPORT.md) records the later results and [paused-work record](PAUSED.md) records the stop. This is not a released language model or a demonstrated general theory of LLMs.
+
+[Verify the formal model](#verify-it-yourself) · [Repository map](#what-is-here) · [Final results](FINAL-REPORT.md) · [Historical note](#the-note) · [Provenance](#provenance)
 
 ## Verify it yourself
 
-Needs Node.js 22 or later. Nothing else is installed and nothing is sent anywhere.
+From a local checkout, use Node.js 22 or later. `npx` may fetch the pinned package if it is not cached; this check is for the formal model and does not restart the language-model experiments.
 
 ```bash
 cd prism-init/atlas-claim
 npx prism-code@0.11.8 check --json
 ```
 
-Expected: 167 theorems declared, 167 proved. `npx prism-code@0.11.8 build --json` then `verify --json` rebuild the holo and replay it.
+The recorded final report states 167 theorems. A successful check should report the declared and proved totals; record the actual output rather than assuming that the historical count still holds. `npx prism-code@0.11.8 build --json` then `verify --json` rebuild the holo and replay it.
 
 ## What is here
 
@@ -21,12 +25,16 @@ Expected: 167 theorems declared, 167 proved. `npx prism-code@0.11.8 build --json
   `E8.lex.tex` (the instance), `Bridge.lex.tex`, `Classes.lex.tex`, `Equivariant.lex.tex` (the unified object and its symmetries),
   `Atlas.lex.tex` (a toy definition of projection), `Limits.lex.tex`, `Verdict.lex.tex` (the sealed rules for the experiment).
 - `atlas-core.json`: the 96 cells, each with its structural coordinate and the BLAKE3 address of that record.
-- `REPORT.md`: the full report, including what was checked and found negative.
+- [`REPORT.md`](REPORT.md): the initial report, including the failed replication gate.
+- [`FINAL-REPORT.md`](FINAL-REPORT.md): the later results, negative findings and final verdicts.
+- [`PAUSED.md`](PAUSED.md): explicit stop, dropped runs and resource constraints.
 - `work/scripts/`: the generators. Each simulates its theorems in Python before writing the LexLean source, and the searches that found the maps.
 - `work/`: verification records and content addresses.
-- `phase4/`: the script for the language-model experiment. No results yet.
+- `phase4/`: language-model experiment scripts; consult the final report for measured outcomes and dropped runs.
 
 ## The note
+
+The following is the historical initial note, not the current experiment verdict. Its theorem counts, addresses, ongoing-work statements and open questions describe that checkpoint; see [FINAL-REPORT.md](FINAL-REPORT.md) for superseding results.
 
 **Summary.** Several UOR sources use the name "Atlas" for different objects. Three of them are now joined in one structure whose properties are proved by Lean's kernel (LexLean 1.2 through `prism-code` 0.11.8; 53 theorems; `check`, `build` and `verify` pass). This note records what is joined, what is not, and where each repository fits, so later work can cite one object.
 
