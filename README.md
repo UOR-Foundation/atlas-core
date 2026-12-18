@@ -98,4 +98,4 @@ One issue in each open source repository records how it fits:
 
 ## Provenance
 
-Produced in an agent session (Claude Code) for the UOR Foundation, 2026-11-28. Source repositories were read, not modified. The files under `prism-init/atlas-claim/` that come from the Prism template keep the template's licences; no licence has been chosen yet for the rest.
+Produced in an agent session (Claude Code) for the UOR Foundation, 2026-11-28. Source repositories were read, not modified. The files under `prism-init/atlas-claim/` that come from the Prism template keep the template's licences. Everything else is under the [Apache License 2.0](LICENSE), chosen by its author, Kevin Knapp, on 2026-12-18.
