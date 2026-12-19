@@ -6,6 +6,8 @@ A research repository linking 96 byte classes, graph vertices and E8 roots into 
 
 **Status:** The formal finite-object results are kernel-checked in the recorded model. The language-model hypothesis is not supported by the recorded experiments; several sharpened forms were refuted. The [final report](FINAL-REPORT.md) records the later results and [paused-work record](PAUSED.md) records the stop. This is not a released language model or a demonstrated general theory of LLMs.
 
+**Archived.** This repository accepts no further changes. The reference Atlas model lives in LexLean at [`examples/uor-atlas`](https://github.com/UOR-Foundation/lexlean/tree/main/examples/uor-atlas), the complete Atlas proof graph that LexLean's example check verifies on every run. The Prism app, the 167-theorem model and the experiment records here stay readable. The decision is recorded in the [organization decision log](https://github.com/UOR-Foundation/.github/blob/main/toc/decisions.md).
+
 [Verify the formal model](#verify-it-yourself) · [Repository map](#what-is-here) · [Final results](FINAL-REPORT.md) · [Historical note](#the-note) · [Provenance](#provenance)
 
 ## Verify it yourself
